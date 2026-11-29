@@ -1,4 +1,4 @@
-/* Caccia ai Premi - Registro scontrini v1.0, elaborazione e archivio sul dispositivo. */
+/* Caccia ai Premi - Registro scontrini v1.1, estrazione prudente, elaborazione e archivio sul dispositivo. */
 (function () {
   'use strict';
   const DB_NAME = 'caccia-ai-premi-scontrini-v1';
@@ -67,7 +67,7 @@
     if($('rcStyles'))return;
     const style=document.createElement('style');style.id='rcStyles';style.textContent=`
 #receiptsPanel[hidden],#resultsBar[hidden],#results[hidden],#rcRemovePhoto[hidden]{display:none!important}
-#receiptsPanel{padding:10px 0 25px}.rc-card{background:#fff;border:1px solid #dfe8df;border-radius:17px;padding:17px;margin:12px 0;box-shadow:0 4px 16px #163a2010}.rc-card h3{margin:0 0 10px;font-size:19px;color:#234c38}.rc-intro{font-size:13px;color:#596e61;line-height:1.55}.rc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.rc-grid .wide{grid-column:1/-1}.rc-grid label,.rc-label{display:block;font-weight:650;font-size:12px;color:#3c5a48;margin:5px 0}.rc-grid input,.rc-grid textarea,.rc-grid select,.rc-search{width:100%;border:1px solid #c8d8ca;border-radius:11px;padding:11px;background:white;color:#1c3025;font-size:15px;box-sizing:border-box}.rc-grid textarea{resize:vertical;min-height:84px;font-family:inherit;font-size:13px}.rc-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.rc-actions button,.rc-actions label{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:10px;padding:10px 12px;border:1px solid #aac3b0;background:white;color:#215136;font-weight:750;font-size:13px;cursor:pointer}.rc-actions .rc-primary{background:#1b6140;color:white;border-color:#1b6140}.rc-actions button:disabled{opacity:.5;cursor:wait}.rc-actions .rc-danger{color:#a03939;border-color:#e5b7b7}.rc-file{position:absolute;left:-10000px;opacity:0;width:1px;height:1px}.rc-tip{border:1px solid #e4e6cc;background:#fdfdef;border-radius:10px;padding:10px 12px;margin:12px 0;font-size:12px;line-height:1.5;color:#575c39}.rc-message{font-size:13px;min-height:18px;color:#365b47;font-weight:600}.rc-message.error{color:#9e3535}.rc-photo{display:block;max-width:100%;max-height:300px;object-fit:contain;margin:9px auto;border-radius:10px;border:1px solid #dae4d8}.rc-photo[hidden]{display:none}.rc-choice{display:flex;gap:9px;align-items:flex-start;margin:8px 0;padding:10px 11px;background:#f5f8f4;border-radius:10px;font-size:13px;line-height:1.4}.rc-choice input{width:18px;height:18px;margin:1px 0 0;flex-shrink:0}.rc-choice small{display:block;color:#6b796e;margin-top:3px}.rc-choice .rc-checktext{min-width:0}.rc-muted{color:#647568;font-size:12px}.rc-matches{margin-top:7px;max-height:360px;overflow:auto}.rc-status{display:inline-flex;padding:4px 8px;border-radius:30px;font-size:11px;font-weight:700;background:#e8f5e8;color:#30673b}.rc-status.warn{background:#fff0d9;color:#875b15}.rc-status.gray{background:#eeeeee;color:#666}.rc-entry{border:1px solid #dde7dc;border-radius:13px;padding:13px;margin:10px 0;background:#fff}.rc-entry h4{margin:5px 0;font-size:16px;color:#294c37}.rc-entry p{margin:7px 0;font-size:13px}.rc-entry .rc-entries-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.rc-entry button{border:1px solid #c4d5c6;background:white;padding:7px 9px;border-radius:8px;font-size:12px;color:#235338;font-weight:700}.rc-entry .rc-entries-actions button.danger{color:#aa3b3b;border-color:#e5bcbc}.rc-associated{border-top:1px dashed #dde6df;padding:7px 0;display:flex;gap:6px;align-items:flex-start;justify-content:space-between;font-size:12px}.rc-associated button{white-space:nowrap;flex-shrink:0}.rc-statline{margin:9px 0;color:#58665c;font-size:13px}.rc-checkbox-group{font-size:13px}.rc-detect{display:inline-block;font-size:11px;background:#edf1fb;color:#364f83;border-radius:7px;padding:3px 6px;margin-left:4px}.rc-heading{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.rc-heading small{color:#68786c}.rc-filter{max-width:100%;display:flex;gap:7px;flex-wrap:wrap;margin:9px 0}.rc-filter .rc-search{flex:2;min-width:130px}.rc-filter select{flex:1;min-width:140px;border-radius:10px;border:1px solid #bdcebf;background:#fff;padding:10px}.rc-placeholder{padding:18px;background:#f1f5f0;color:#58685a;border-radius:12px;text-align:center}.rc-smallbtn{background:transparent!important;border:0!important;text-decoration:underline;padding:4px!important;font-weight:600!important}.rc-previewstatus{margin-top:7px;font-size:12px;color:#37664a}.rc-footnote{font-size:12px;color:#617361;line-height:1.55}.rc-summary{font-weight:750;margin:10px 0 0;color:#2a5237}.rc-savedline{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.rc-savedline b{font-size:14px}.rc-selected{background:#ecf7ee}.rc-newhint{padding:9px;border-radius:9px;background:#edf7f0;font-size:12px;margin-top:7px}
+#receiptsPanel{padding:10px 0 25px}.rc-card{background:#fff;border:1px solid #dfe8df;border-radius:17px;padding:17px;margin:12px 0;box-shadow:0 4px 16px #163a2010}.rc-card h3{margin:0 0 10px;font-size:19px;color:#234c38}.rc-intro{font-size:13px;color:#596e61;line-height:1.55}.rc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.rc-grid .wide{grid-column:1/-1}.rc-grid label,.rc-label{display:block;font-weight:650;font-size:12px;color:#3c5a48;margin:5px 0}.rc-grid input,.rc-grid textarea,.rc-grid select,.rc-search{width:100%;border:1px solid #c8d8ca;border-radius:11px;padding:11px;background:white;color:#1c3025;font-size:15px;box-sizing:border-box}.rc-grid textarea{resize:vertical;min-height:84px;font-family:inherit;font-size:13px}.rc-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.rc-actions button,.rc-actions label{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:10px;padding:10px 12px;border:1px solid #aac3b0;background:white;color:#215136;font-weight:750;font-size:13px;cursor:pointer}.rc-actions .rc-primary{background:#1b6140;color:white;border-color:#1b6140}.rc-actions button:disabled{opacity:.5;cursor:wait}.rc-actions .rc-danger{color:#a03939;border-color:#e5b7b7}.rc-file{position:absolute;left:-10000px;opacity:0;width:1px;height:1px}.rc-tip{border:1px solid #e4e6cc;background:#fdfdef;border-radius:10px;padding:10px 12px;margin:12px 0;font-size:12px;line-height:1.5;color:#575c39}.rc-message{font-size:13px;min-height:18px;color:#365b47;font-weight:600}.rc-message.error{color:#9e3535}.rc-photo{display:block;max-width:100%;max-height:300px;object-fit:contain;margin:9px auto;border-radius:10px;border:1px solid #dae4d8}.rc-photo[hidden]{display:none}.rc-choice{display:flex;gap:9px;align-items:flex-start;margin:8px 0;padding:10px 11px;background:#f5f8f4;border-radius:10px;font-size:13px;line-height:1.4}.rc-choice input{width:18px;height:18px;margin:1px 0 0;flex-shrink:0}.rc-choice small{display:block;color:#6b796e;margin-top:3px}.rc-choice .rc-checktext{min-width:0}.rc-muted{color:#647568;font-size:12px}.rc-matches{margin-top:7px;max-height:360px;overflow:auto}.rc-status{display:inline-flex;padding:4px 8px;border-radius:30px;font-size:11px;font-weight:700;background:#e8f5e8;color:#30673b}.rc-status.warn{background:#fff0d9;color:#875b15}.rc-status.gray{background:#eeeeee;color:#666}.rc-entry{border:1px solid #dde7dc;border-radius:13px;padding:13px;margin:10px 0;background:#fff}.rc-entry h4{margin:5px 0;font-size:16px;color:#294c37}.rc-entry p{margin:7px 0;font-size:13px}.rc-entry .rc-entries-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.rc-entry button{border:1px solid #c4d5c6;background:white;padding:7px 9px;border-radius:8px;font-size:12px;color:#235338;font-weight:700}.rc-entry .rc-entries-actions button.danger{color:#aa3b3b;border-color:#e5bcbc}.rc-associated{border-top:1px dashed #dde6df;padding:7px 0;display:flex;gap:6px;align-items:flex-start;justify-content:space-between;font-size:12px}.rc-associated button{white-space:nowrap;flex-shrink:0}.rc-statline{margin:9px 0;color:#58665c;font-size:13px}.rc-checkbox-group{font-size:13px}.rc-detect{display:inline-block;font-size:11px;background:#edf1fb;color:#364f83;border-radius:7px;padding:3px 6px;margin-left:4px}.rc-heading{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.rc-heading small{color:#68786c}.rc-filter{max-width:100%;display:flex;gap:7px;flex-wrap:wrap;margin:9px 0}.rc-filter .rc-search{flex:2;min-width:130px}.rc-filter select{flex:1;min-width:140px;border-radius:10px;border:1px solid #bdcebf;background:#fff;padding:10px}.rc-placeholder{padding:18px;background:#f1f5f0;color:#58685a;border-radius:12px;text-align:center}.rc-smallbtn{background:transparent!important;border:0!important;text-decoration:underline;padding:4px!important;font-weight:600!important}.rc-previewstatus{margin-top:7px;font-size:12px;color:#37664a}.rc-footnote{font-size:12px;color:#617361;line-height:1.55}.rc-summary{font-weight:750;margin:10px 0 0;color:#2a5237}.rc-savedline{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.rc-savedline b{font-size:14px}.rc-selected{background:#ecf7ee}.rc-review{padding:11px 12px;border:1px solid #e8c78b;background:#fff9e9;border-radius:11px;margin:12px 0;font-size:13px;color:#64491c;line-height:1.55}.rc-review button{margin:5px 5px 5px 0;border:1px solid #d5ab72;border-radius:8px;background:#fff;padding:6px 10px;color:#67471c;font-weight:700;cursor:pointer}.rc-review strong{display:block}.rc-uncertain{border-color:#ce9656!important;background:#fffdf6!important}.rc-newhint{padding:9px;border-radius:9px;background:#edf7f0;font-size:12px;margin-top:7px}
 @media(max-width:510px){.rc-card{padding:12px}.rc-grid{grid-template-columns:1fr}.rc-grid .wide{grid-column:auto}.rc-actions button,.rc-actions label{flex-grow:1}.rc-associated{flex-direction:column}.rc-associated button{align-self:flex-end}}
 `;document.head.appendChild(style);
   }
@@ -88,6 +88,7 @@
  <div class="wide"><label for="rcProducts">Prodotti promozionati acquistati (uno per riga)</label><textarea id="rcProducts" rows="3" placeholder="Es. Aperol 70 cl&#10;Valdo Prosecco&#10;Tonno Consorcio"></textarea></div>
  <div class="wide"><label for="rcText">Testo letto dalla foto (modificabile prima del salvataggio)</label><textarea id="rcText" rows="4" placeholder="Premi Leggi testo oppure incolla qui i dati dello scontrino. Anche senza OCR puoi compilare i campi a mano."></textarea></div>
 </div>
+<div id="rcReview" class="rc-review wide" hidden aria-live="polite"></div>
 <div class="rc-summary">Concorsi collegati a questo scontrino</div><div class="rc-muted">I suggerimenti non certificano la validità. Controlla prodotti, quantità, date, insegna e regolamento. È possibile scegliere più concorsi.</div>
 <div id="rcSuggestions" class="rc-matches" aria-live="polite"></div>
 <label class="rc-label" for="rcContestSearch">Aggiungi manualmente un concorso (cerca nome, marca o EAN)</label><input id="rcContestSearch" class="rc-search" type="search" placeholder="Cerca fra i concorsi Acquista e Vinci"><div id="rcManual" class="rc-matches"></div>
@@ -104,13 +105,85 @@
     else{const x=s.match(/^(20\d{2})[\/.\-](\d{2})[\/.\-](\d{2})$/);if(!x)return null;y=+x[1];mo=+x[2];day=+x[3];}
     const d=new Date(Date.UTC(y,mo-1,day));return d.getUTCFullYear()===y&&d.getUTCMonth()+1===mo&&d.getUTCDate()===day&&y>=2020&&y<=2040 ? [y,String(mo).padStart(2,'0'),String(day).padStart(2,'0')].join('-') : null;
   }
+  /* Riconosce date, orari e numeri fiscali senza scambiare intestazioni e prezzi per dati dello scontrino. */
+  function receiptTimeCandidates(lines, dateLines) {
+    const found=new Map();
+    const rx=/(^|[^\d])([01]?\d|2[0-3])([:.])([0-5]\d)(?!\d)/g;
+    for (let i=0;i<lines.length;i++) {
+      const line=lines[i];
+      const before=(lines[i-1]||'');
+      const labeled=/\b(?:ORA|ORE|TIME|HOUR|HR)\s*[:=\-]?\s*(?:[01]?\d|2[0-3])\s*[:.]\s*[0-5]\d\b/i.test(line);
+      const dateSame=dateLines.includes(i);
+      const nearDate=dateLines.some(j=>Math.abs(i-j)<=2);
+      const header=/\b(?:DATA|ORA|ORE|DOCUMENTO\s+COMMERCIALE)\b/i.test(before);
+      const opening=/\b(?:ORARIO|APERTURA|CHIUSURA|NEGOZIO\s+APERTO|LUN\s*[-/]\s*SAB|LUNEDI|DOMENICA|SERVIZIO\s+CLIENTI|TEL(?:EFONO)?|ASSISTENZA|PAGAMENTO|TRANSAZIONE|AUTORIZZAZIONE|CONTATTI|POS)\b/i.test(line);
+      const money=/\b(?:TOTALE|IMPORTO|PREZZO|SCONTO|RISPARMIO|RESTO|PAGATO|EUR|EURO|IVA|ARTICOLO|PRODOTTO|COSTO)\b/i.test(line);
+      let m;
+      while((m=rx.exec(line))) {
+        const h=Number(m[2]),mi=Number(m[4]);
+        if(h>=24||mi>=60)continue;
+        const v=String(h).padStart(2,'0')+':'+m[4];
+        /* Un importo 19.30, isolato fra i prodotti, NON e' un orario. */
+        if(m[3]==='.'&&!labeled&&!nearDate&&!header)continue;
+        let score=15+(m[3]===':'?12:0)+(labeled?85:0)+(dateSame?75:0)+(nearDate&&!dateSame?42:0)+(header?18:0);
+        if(opening)score-=95;
+        if(money&&!labeled&&!dateSame)score-=70;
+        if(/\b(?:DALLE|ALLE)\b/i.test(line)&&!dateSame&&!labeled)score-=40;
+        if(score<=0)continue;
+        const reason=labeled?'Vicino alla dicitura Ora':dateSame?'Accanto alla data':nearDate?'Vicino alla data':'Orario nel testo';
+        if(!found.has(v)||found.get(v).score<score)found.set(v,{value:v,score,reason});
+      }
+    }
+    return [...found.values()].sort((a,b)=>b.score-a.score||a.value.localeCompare(b.value));
+  }
+  function receiptNumberCandidates(lines) {
+    const found=new Map();
+    const add=(raw,score,reason)=>{
+      const v=String(raw||'').trim().replace(/\s*[-/]\s*/g,'-').replace(/\s+/g,' ');
+      if(!/\d/.test(v)||v.length>26||v.length<1)return;
+      /* Escludere date, ore, partite IVA, telefoni e codici EAN. */
+      if(/^(?:\d{1,2}[\/.\-]){2}\d{2,4}$/.test(v)||/^\d{1,2}[:.]\d{2}$/.test(v))return;
+      if(/^\d{11,}$/.test(v)||/\b(?:COMMERCIALE|DOCUMENTO|SCONTRINO)\b/i.test(v))return;
+      if(!found.has(v)||found.get(v).score<score)found.set(v,{value:v,score,reason});
+    };
+    const code='(\\d{1,9}(?:\\s*[-/]\\s*\\d{1,12}|\\s+\\d{1,9})?|[A-Z]{1,3}[-/]\\d{1,12})';
+    const pats=[
+      [new RegExp('\\b(?:DOCUMENTO|SCONTRINO|DOC\\.?)(?:\\s+COMMERCIALE)?\\s+(?:N(?:UMERO)?\\s*[\\u00b0\\u00ba.]?|NR\\.?|NUM(?:ERO)?\\.?|#)\\s*[:=\\-]?\\s*'+code,'gi'),115,'Numero documento esplicito'],
+      [new RegExp('\\b(?:NUM(?:ERO)?\\s+(?:DOC(?:UMENTO)?|SCONTRINO)|N\\.?\\s*(?:DOC(?:UMENTO)?|SCONTRINO))\\s*[:=\\-]?\\s*'+code,'gi'),105,'Numero documento esplicito'],
+      [new RegExp('\\b(?:RT|REGISTRATORE)\\s*[:#-]?\\s*(?:N[\\u00b0\\u00ba.]?\\s*)?'+code,'gi'),75,'Riferimento RT'],
+      [new RegExp('(?:^|\\s)(?:N[\\u00b0\\u00ba.]|NR\\.?|NUM(?:ERO)?\\.?|#)\\s*[:=\\-]?\\s*'+code,'gi'),0,'Numero vicino alla dicitura fiscale']
+    ];
+    for(let i=0;i<lines.length;i++){
+      const line=lines[i];
+      const context=lines.slice(Math.max(0,i-3),i+1).join(' ');
+      const fiscal=/\b(?:DOCUMENTO|SCONTRINO|COMMERCIALE|FISCALE|REGISTRATORE|RT)\b/i.test(context);
+      const bad=/\b(?:P\.?(?:IVA)|PARTITA\s+IVA|TELEFONO|CELLULARE|FAX|CASSA\s*N|CLIENTE\s*N|ARTICOLO\s*N|PUNTI\s*N|CARTA\s*N)\b/i.test(line);
+      for(let pi=0;pi<pats.length;pi++){
+        const [rx,base,reason]=pats[pi];rx.lastIndex=0;let m;
+        while((m=rx.exec(line))){
+          const score=base||(fiscal?75:25);
+          if(bad)continue;
+          add(m[1],score,reason);
+        }
+      }
+    }
+    return [...found.values()].sort((a,b)=>b.score-a.score||a.value.localeCompare(b.value));
+  }
   function parseText(raw) {
     const lines=String(raw||'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
     let date=null,time='',number='',total='',store='';
-    for (const l of lines){const matches=l.match(/\b(?:20\d{2}[-\/.]\d{1,2}[-\/.]\d{1,2}|\d{1,2}[-\/.]\d{1,2}[-\/.](?:20)?\d{2})\b/g)||[];
-      for(const m of matches){const v=isoDate(m);if(v){date=v;break;}}if(date)break;}
-    for(const l of lines){const m=l.match(/\b(?:ORE?|TIME|ORA|H)\s*[:=\-]?\s*(\d{1,2})[:.](\d{2})\b/i);if(m&&+m[1]<24&&+m[2]<60){time=m[1].padStart(2,'0')+':'+m[2];break;}}
-    if(!time){const li=lines.find(l=>/\b\d{1,2}[\/.\-]\d{1,2}[\/.\-]\d{2,4}\b/.test(l)&&/\b\d{1,2}:\d{2}\b/.test(l));const m=li?.match(/\b(\d{1,2}):(\d{2})\b/);if(m&&+m[1]<24)time=m[1].padStart(2,'0')+':'+m[2];}
+    const dateLines=[];
+    for(let i=0;i<lines.length;i++){
+      const matches=lines[i].match(/\b(?:20\d{2}[-\/.]\d{1,2}[-\/.]\d{1,2}|\d{1,2}[-\/.]\d{1,2}[-\/.](?:20)?\d{2})\b/g)||[];
+      for(const m of matches){const v=isoDate(m);if(v){dateLines.push(i);if(!date)date=v;break;}}
+    }
+    const timeCandidates=receiptTimeCandidates(lines,dateLines);
+    const numberCandidates=receiptNumberCandidates(lines);
+    /* Se due letture sono plausibili, chiediamo all'utente invece di indovinare. */
+    if(timeCandidates.length&&timeCandidates[0].score>=62&&
+       (timeCandidates.length===1||timeCandidates.filter(x=>x.score>=70).length===1))time=timeCandidates[0].value;
+    if(numberCandidates.length&&numberCandidates[0].score>=70&&
+       (numberCandidates.length===1||numberCandidates[0].score-numberCandidates[1].score>=20))number=numberCandidates[0].value;
     const amt=/\b(?:\d{1,3}(?:[.\s]\d{3})*,\d{2}|\d+[.,]\d{2})\b/g;
     for(const line of lines.slice().reverse()){
       if(/\b(?:SUBTOTALE|TOTALE\s*IVA|TOTALE\s*SCONTO|RISPARMIO)\b/i.test(line))continue;
@@ -118,11 +191,14 @@
         const vals=line.match(amt);if(vals?.length){total=vals[vals.length-1].replace(/\s/g,'');break;}
       }
     }
-    for(const line of lines){const m=line.match(/(?:SCONTRINO|DOCUMENTO|DOC\s*\.?|NUM(?:ERO)?\s*SCONTRINO|N\s*\.?\s*DOC\.?)[^A-Z0-9]{0,8}(?:N\s*[°.]?\s*)?([A-Z0-9][A-Z0-9\/-]{3,24})/i);if(m){number=m[1];break;}}
     const known=['IPER TRISCOUNT','CONAD','COOP','ESSELUNGA','CARREFOUR','LIDL','EUROSPIN','TIGOTA','ACQUA E SAPONE','ACQUA & SAPONE','MD','PENNY','ALDI','IPERAL','BASKO','BENNET','FAMILA','CRAI','DESPAR','PAM','TIGROS','RISPARMIO CASA'];
     const top=norm(lines.slice(0,14).join(' '));const merchant=known.find(t=>new RegExp('(?:^| )'+norm(t)+'(?: |$)').test(top));if(merchant)store=merchant;
-    const products=lines.filter(x=>x.length>=5&&x.length<=75&&/[A-Za-zÀ-ÿ]{3}/.test(x)&&!/(?:\b\d{1,2}[\/.\-]\d{1,2}[\/.\-]\d{2,4}\b|\bIPER\s+TRISCOUNT\b)/i.test(x)&&!/P[\.\s]*IVA|PARTITA|C\.?\s*FISCALE|\bCASSA\b|\bORA\b|\bTOTALE\b|\bIMPORTO\b|\bPAGATO\b|\bPAGAMENTO\b|\bCARTA\b|\bRESTO\b|\bBANCOMAT\b|\bCONTANTI\b|\bCREDITO\b|DOCUMENTO|SCONTRINO|FISCALE|RIFERIMENTO|\bPUNTO VENDITA\b|\bARRIVEDERCI\b|\bGRAZIE\b/i.test(x)).slice(0,42);
-    return {date,time,number,total,store,products:products.filter(x=>!store||norm(x)!==norm(store)).join('\n')};
+    const products=lines.filter(x=>x.length>=5&&x.length<=75&&/[A-Za-z\u00c0-\u00ff]{3}/.test(x)&&!/(?:\b\d{1,2}[\/.\-]\d{1,2}[\/.\-]\d{2,4}\b|\bIPER\s+TRISCOUNT\b)/i.test(x)&&!/P[\.\s]*IVA|PARTITA|C\.?\s*FISCALE|\bCASSA\b|\bORA\b|\bTOTALE\b|\bIMPORTO\b|\bPAGATO\b|\bPAGAMENTO\b|\bCARTA\b|\bRESTO\b|\bBANCOMAT\b|\bCONTANTI\b|\bCREDITO\b|DOCUMENTO|SCONTRINO|FISCALE|RIFERIMENTO|\bPUNTO VENDITA\b|\bARRIVEDERCI\b|\bGRAZIE\b/i.test(x)).slice(0,42);
+    const warnings=[];
+    if(!date)warnings.push('Data non riconosciuta: verificala sulla foto.');
+    if(!time)warnings.push(timeCandidates.length?'Ora incerta: scegli un orario tra quelli letti.':'Ora non riconosciuta: inseriscila a mano.');
+    if(!number)warnings.push(numberCandidates.length?'Numero incerto: scegli il numero stampato sul documento.':'Numero non riconosciuto: cerca il numero fiscale, non la scritta DOCUMENTO COMMERCIALE.');
+    return {date,time,number,total,store,products:products.filter(x=>!store||norm(x)!==norm(store)).join('\n'),timeCandidates,numberCandidates,warnings};
   }
   function receiptText(){return [$('rcProducts')?.value||'', $('rcText')?.value||''].join(' ');}
   function hasTerm(text,word){const w=norm(word);return w.length>=4&&(' '+text+' ').includes(' '+w+' ');}
@@ -209,7 +285,7 @@
     $('rcRemovePhoto').hidden=!blob&&!savedPhotoId;
   }
   function clearForm(){editingId=null;savedPhotoId=null;removePhotoRequested=false;releasePhoto();selected.clear();suggestions=[];suggestionText='';
-    $('rcForm').reset();$('rcFormTitle').textContent='Aggiungi scontrino';$('rcDate').value=todayISO();$('rcTime').value=timeNow();$('rcContestSearch').value='';setOcrStatus('');preview(null);renderAssociations();
+    $('rcForm').reset();$('rcFormTitle').textContent='Aggiungi scontrino';$('rcDate').value='';$('rcTime').value='';$('rcContestSearch').value='';setOcrStatus('');const review=$('rcReview');if(review){review.hidden=true;review.innerHTML='';}for(const id of ['rcTime','rcNumber']){$(id).classList.remove('rc-uncertain');delete $(id).dataset.manualCorrected;}preview(null);renderAssociations();
   }
   async function imageFromFile(file){
     if(!file?.type?.startsWith('image/'))throw Error('Seleziona un’immagine valida (JPG, PNG o HEIC supportato dal dispositivo).');
@@ -253,9 +329,25 @@
     }catch(e){setOcrStatus('OCR non riuscito: '+(e.message||e)+'. Puoi compilare tutto manualmente.');}
     finally{if(worker)try{await worker.terminate()}catch(_){ }ocrBusy=false;$('rcOcr').disabled=false;}
   }
+  function renderExtractionReview(p){
+    const el=$('rcReview');if(!el)return;
+    const parts=[];
+    if(!p.time){
+      const opts=p.timeCandidates.slice(0,5).map(x=>`<button type="button" data-rc-pick="time" data-value="${esc(x.value)}" title="${esc(x.reason)}">${esc(x.value)}</button>`).join('');
+      parts.push('<strong>Ora non confermata</strong>'+ (opts?'Possibili orari letti: '+opts:'Non ho trovato un orario affidabile. Scrivilo guardando la foto.'));
+    }
+    if(!p.number){
+      const opts=p.numberCandidates.slice(0,5).map(x=>`<button type="button" data-rc-pick="number" data-value="${esc(x.value)}" title="${esc(x.reason)}">${esc(x.value)}</button>`).join('');
+      parts.push('<strong>Numero documento non confermato</strong>'+ (opts?'Possibili numeri letti: '+opts:'La scritta DOCUMENTO COMMERCIALE non e\' il numero: controlla la parte fiscale dello scontrino.'));
+    }
+    el.hidden=parts.length===0;el.innerHTML=parts.join('<div style="margin-top:9px"></div>');
+    for(const [id,val] of [['rcTime',p.time],['rcNumber',p.number]])$(id).classList.toggle('rc-uncertain',!val);
+  }
   function applyExtraction(){const p=parseText($('rcText').value);const map=[['rcDate','date'],['rcTime','time'],['rcStore','store'],['rcNumber','number'],['rcTotal','total'],['rcProducts','products']];
-    for(const [el,k] of map){if(p[k]){$(el).value=p[k];}}
-    suggestNow();setMessage('Dati estratti come proposta: verifica data, ora, numero, totale, prodotti e concorsi.');
+    for(const [el,k] of map){if(p[k]&&(!$(el).dataset.manualCorrected||!$(el).value)){$(el).value=p[k];}
+      else if((k==='time'||k==='number')&&!editingId&&!$(el).dataset.manualCorrected){$(el).value='';}}
+    renderExtractionReview(p);suggestNow();
+    setMessage(p.warnings.length?'OCR: '+p.warnings.join(' ')+' Puoi scegliere i valori proposti qui sopra.':'Dati estratti: controlla sempre la foto e il regolamento.');
   }
   function matchesChanged(e){const input=e.target.closest('[data-rc-match]');if(!input)return;const id=input.dataset.rcMatch;
     if(input.checked){const c=getContest(id);const old=selected.get(id)||{};selected.set(id,{...old,name:c?.name||id,end:c?.end||'',playEnd:c?.playEnd||'',played:!!old.played});}
@@ -322,6 +414,7 @@
   function attachEvents(){
     $('rcImage').addEventListener('change',photoChanged);$('rcOcr').addEventListener('click',runOCR);
     $('rcExtract').addEventListener('click',applyExtraction);$('rcForm').addEventListener('submit',saveForm);
+    $('rcReview').addEventListener('click',event=>{const btn=event.target.closest('button[data-rc-pick]');if(!btn)return;const field=btn.dataset.rcPick==='time'?'rcTime':'rcNumber';$(field).value=btn.dataset.value;$(field).dataset.manualCorrected='yes';$(field).classList.remove('rc-uncertain');btn.parentElement?.querySelectorAll('button[data-rc-pick="'+btn.dataset.rcPick+'"]').forEach(x=>x.disabled=x===btn);setMessage('Valore selezionato: controlla che corrisponda esattamente alla foto.');});
     $('rcNew').addEventListener('click',()=>{clearForm();setMessage('Nuovo scontrino pronto.');});
     $('rcRemovePhoto').addEventListener('click',()=>{releasePhoto();removePhotoRequested=true;savedPhotoId=null;preview(null);setOcrStatus('Foto rimossa dalla modifica: la cancellazione sarà effettiva quando premi Salva.');});
     $('rcSuggestions').addEventListener('change',matchesChanged);$('rcManual').addEventListener('change',matchesChanged);
@@ -329,6 +422,7 @@
     $('rcFilterSearch').addEventListener('input',renderRegister);$('rcStatusFilter').addEventListener('change',renderRegister);
     $('rcList').addEventListener('click',handleEntryClick);
     $('rcExport').addEventListener('click',exportBackup);$('rcImport').addEventListener('change',e=>{importBackup(e.target.files?.[0]);e.target.value='';});
+    for(const id of ['rcTime','rcNumber'])$(id).addEventListener('input',()=>{$(id).dataset.manualCorrected='yes';$(id).classList.remove('rc-uncertain');});
     $('rcText').addEventListener('input',()=>{suggestionText='';});$('rcProducts').addEventListener('input',()=>{suggestionText='';});
   }
   async function init(){const panel=$('receiptsPanel');if(!panel)return;css();panel.innerHTML=panelHTML();attachEvents();clearForm();
