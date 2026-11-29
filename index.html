@@ -46,8 +46,8 @@ details.notice{display:block} details.notice summary{display:flex;justify-conten
 </head>
 <body>
 <header><div class="wrap">
-<div class="headrow"><div class="brand"><div class="logo" aria-hidden="true">&#127942;</div><div><span class="labeltiny">La tua guida da supermercato</span><h1>Caccia ai Premi</h1><p class="subtitle">Tutti i dettagli dei concorsi Acquista e Vinci, in tasca.</p></div></div>
-<div class="version"><span>DATI DELLA MASTER LIST</span><b id="updatedLabel">24/11/2026</b><span>Versione 1.7 · pronta per online</span></div></div>
+<div class="headrow"><div class="brand"><div class="logo" aria-hidden="true">&#127942;</div><div><span class="labeltiny">La tua guida da supermercato</span><h1>Caccia ai Premi</h1><p class="subtitle">Acquista e Vinci, concorsi gratuiti e Radar sempre a portata di mano.</p></div></div>
+<div class="version"><span>DATI DELLA MASTER LIST</span><b id="updatedLabel">24/11/2026</b><span>Versione 1.8 · sincronizzazione HTTPS</span></div></div>
 <div class="statusbar"><div class="stat"><strong id="activeN">--</strong><span>Nei termini*</span></div><div class="stat"><strong id="soonN">--</strong><span>Entro 7 giorni</span></div><div class="stat"><strong id="favN">0</strong><span>Salvati</span></div><div class="stat"><strong id="gameN">0</strong><span>Solo gioco</span></div></div>
 </div></header>
 <main class="wrap">
@@ -288,7 +288,10 @@ function init(){const selector=$('store');selector.innerHTML='<option value="">T
  $('fileImport').addEventListener('change',e=>{reloadFromFile(e.target.files?.[0]);e.target.value=''});
  $('checkUpdates').addEventListener('click',()=>checkForUpdates(false));
  $('restore').addEventListener('click',()=>{if(confirm('Ripristinare i dati inclusi in questa versione ('+prettyDate(BOOT.updated)+')? Preferiti, concorsi nascosti e appunti restano invariati.')){data=BOOT;try{localStorage.removeItem('premi_dataset_v1')}catch(e){}render()}});
- if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+ if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')){
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{try{if(!sessionStorage.getItem('premi_sw_v18_reloaded')){sessionStorage.setItem('premi_sw_v18_reloaded','1');location.reload()}}catch(e){}});
+  navigator.serviceWorker.register('./sw.js').then(reg=>reg.update().catch(()=>{})).catch(()=>{});
+ }
  render();checkForUpdates(true);}
 init();
 </script>
