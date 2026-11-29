@@ -1,4 +1,4 @@
-const CACHE='caccia-ai-premi-v19';
+const CACHE='caccia-ai-premi-v191-ocr';
 const ASSETS=['./','./index.html','./receipts.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./data/latest.json'];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)));
