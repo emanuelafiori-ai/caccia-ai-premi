@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#15372e">
 <meta name="description" content="La tua master list Acquista e Vinci, facile da consultare al supermercato.">
 <link rel="manifest" href="./manifest.webmanifest">
-<title>Caccia ai Premi | Master List mobile v1.9</title>
+<title>Caccia ai Premi | Master List mobile v1.9.1</title>
 <style>
 :root{--bg:#f6f7f3;--card:#fff;--ink:#19352d;--muted:#64736d;--main:#175a46;--mainlight:#e1f0e9;--gold:#efbd66;--goldbg:#fff0d0;--line:#dfe6df;--danger:#a74941;--shadow:0 12px 34px rgba(24,54,42,.085)}
 *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font:15px/1.48 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
@@ -47,7 +47,7 @@ details.notice{display:block} details.notice summary{display:flex;justify-conten
 <body>
 <header><div class="wrap">
 <div class="headrow"><div class="brand"><div class="logo" aria-hidden="true">&#127942;</div><div><span class="labeltiny">La tua guida da supermercato</span><h1>Caccia ai Premi</h1><p class="subtitle">Acquista e Vinci, concorsi gratuiti e Radar sempre a portata di mano.</p></div></div>
-<div class="version"><span>DATI DELLA MASTER LIST</span><b id="updatedLabel">24/11/2026</b><span>Versione 1.9 · scontrini privati</span></div></div>
+<div class="version"><span>DATI DELLA MASTER LIST</span><b id="updatedLabel">24/11/2026</b><span>Versione 1.9.1 · OCR migliorato</span></div></div>
 <div class="statusbar"><div class="stat"><strong id="activeN">--</strong><span>Nei termini*</span></div><div class="stat"><strong id="soonN">--</strong><span>Entro 7 giorni</span></div><div class="stat"><strong id="favN">0</strong><span>Salvati</span></div><div class="stat"><strong id="gameN">0</strong><span>Solo gioco</span></div></div>
 </div></header>
 <main class="wrap">
@@ -292,7 +292,7 @@ function init(){const selector=$('store');selector.innerHTML='<option value="">T
  $('checkUpdates').addEventListener('click',()=>checkForUpdates(false));
  $('restore').addEventListener('click',()=>{if(confirm('Ripristinare i dati inclusi in questa versione ('+prettyDate(BOOT.updated)+')? Preferiti, concorsi nascosti e appunti restano invariati.')){data=BOOT;try{localStorage.removeItem('premi_dataset_v1')}catch(e){}render()}});
  if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')){
-  navigator.serviceWorker.addEventListener('controllerchange',()=>{try{if(!sessionStorage.getItem('premi_sw_v19_reloaded')){sessionStorage.setItem('premi_sw_v19_reloaded','1');location.reload()}}catch(e){}});
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{try{if(!sessionStorage.getItem('premi_sw_v191_reloaded')){sessionStorage.setItem('premi_sw_v19_reloaded','1');location.reload()}}catch(e){}});
   navigator.serviceWorker.register('./sw.js').then(reg=>reg.update().catch(()=>{})).catch(()=>{});
  }
  render();checkForUpdates(true);}
