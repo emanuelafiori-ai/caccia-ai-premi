@@ -1,4 +1,4 @@
-/* Caccia ai Premi - Registro scontrini v1.1, estrazione prudente, elaborazione e archivio sul dispositivo. */
+/* Caccia ai Premi - Registro scontrini v1.2, OCR di dettaglio e foto piu nitide, elaborazione e archivio sul dispositivo. */
 (function () {
   'use strict';
   const DB_NAME = 'caccia-ai-premi-scontrini-v1';
@@ -13,6 +13,7 @@
   const timeNow = () => new Date().toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'});
   let dbPromise, receiptList = [], ready = false, editingId = null, photoBlob = null, photoUrl = null;
   let savedPhotoId = null, selected = new Map(), suggestions = [], suggestionText = '', ocrBusy = false, saveBusy = false;
+  let cropObjectURL = null, cropRect = null, cropDrag = null, cropImageBlob = null;
 
   function openDB() {
     if (!dbPromise) dbPromise = new Promise((resolve,reject) => {
@@ -66,8 +67,8 @@
   function css() {
     if($('rcStyles'))return;
     const style=document.createElement('style');style.id='rcStyles';style.textContent=`
-#receiptsPanel[hidden],#resultsBar[hidden],#results[hidden],#rcRemovePhoto[hidden]{display:none!important}
-#receiptsPanel{padding:10px 0 25px}.rc-card{background:#fff;border:1px solid #dfe8df;border-radius:17px;padding:17px;margin:12px 0;box-shadow:0 4px 16px #163a2010}.rc-card h3{margin:0 0 10px;font-size:19px;color:#234c38}.rc-intro{font-size:13px;color:#596e61;line-height:1.55}.rc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.rc-grid .wide{grid-column:1/-1}.rc-grid label,.rc-label{display:block;font-weight:650;font-size:12px;color:#3c5a48;margin:5px 0}.rc-grid input,.rc-grid textarea,.rc-grid select,.rc-search{width:100%;border:1px solid #c8d8ca;border-radius:11px;padding:11px;background:white;color:#1c3025;font-size:15px;box-sizing:border-box}.rc-grid textarea{resize:vertical;min-height:84px;font-family:inherit;font-size:13px}.rc-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.rc-actions button,.rc-actions label{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:10px;padding:10px 12px;border:1px solid #aac3b0;background:white;color:#215136;font-weight:750;font-size:13px;cursor:pointer}.rc-actions .rc-primary{background:#1b6140;color:white;border-color:#1b6140}.rc-actions button:disabled{opacity:.5;cursor:wait}.rc-actions .rc-danger{color:#a03939;border-color:#e5b7b7}.rc-file{position:absolute;left:-10000px;opacity:0;width:1px;height:1px}.rc-tip{border:1px solid #e4e6cc;background:#fdfdef;border-radius:10px;padding:10px 12px;margin:12px 0;font-size:12px;line-height:1.5;color:#575c39}.rc-message{font-size:13px;min-height:18px;color:#365b47;font-weight:600}.rc-message.error{color:#9e3535}.rc-photo{display:block;max-width:100%;max-height:300px;object-fit:contain;margin:9px auto;border-radius:10px;border:1px solid #dae4d8}.rc-photo[hidden]{display:none}.rc-choice{display:flex;gap:9px;align-items:flex-start;margin:8px 0;padding:10px 11px;background:#f5f8f4;border-radius:10px;font-size:13px;line-height:1.4}.rc-choice input{width:18px;height:18px;margin:1px 0 0;flex-shrink:0}.rc-choice small{display:block;color:#6b796e;margin-top:3px}.rc-choice .rc-checktext{min-width:0}.rc-muted{color:#647568;font-size:12px}.rc-matches{margin-top:7px;max-height:360px;overflow:auto}.rc-status{display:inline-flex;padding:4px 8px;border-radius:30px;font-size:11px;font-weight:700;background:#e8f5e8;color:#30673b}.rc-status.warn{background:#fff0d9;color:#875b15}.rc-status.gray{background:#eeeeee;color:#666}.rc-entry{border:1px solid #dde7dc;border-radius:13px;padding:13px;margin:10px 0;background:#fff}.rc-entry h4{margin:5px 0;font-size:16px;color:#294c37}.rc-entry p{margin:7px 0;font-size:13px}.rc-entry .rc-entries-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.rc-entry button{border:1px solid #c4d5c6;background:white;padding:7px 9px;border-radius:8px;font-size:12px;color:#235338;font-weight:700}.rc-entry .rc-entries-actions button.danger{color:#aa3b3b;border-color:#e5bcbc}.rc-associated{border-top:1px dashed #dde6df;padding:7px 0;display:flex;gap:6px;align-items:flex-start;justify-content:space-between;font-size:12px}.rc-associated button{white-space:nowrap;flex-shrink:0}.rc-statline{margin:9px 0;color:#58665c;font-size:13px}.rc-checkbox-group{font-size:13px}.rc-detect{display:inline-block;font-size:11px;background:#edf1fb;color:#364f83;border-radius:7px;padding:3px 6px;margin-left:4px}.rc-heading{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.rc-heading small{color:#68786c}.rc-filter{max-width:100%;display:flex;gap:7px;flex-wrap:wrap;margin:9px 0}.rc-filter .rc-search{flex:2;min-width:130px}.rc-filter select{flex:1;min-width:140px;border-radius:10px;border:1px solid #bdcebf;background:#fff;padding:10px}.rc-placeholder{padding:18px;background:#f1f5f0;color:#58685a;border-radius:12px;text-align:center}.rc-smallbtn{background:transparent!important;border:0!important;text-decoration:underline;padding:4px!important;font-weight:600!important}.rc-previewstatus{margin-top:7px;font-size:12px;color:#37664a}.rc-footnote{font-size:12px;color:#617361;line-height:1.55}.rc-summary{font-weight:750;margin:10px 0 0;color:#2a5237}.rc-savedline{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.rc-savedline b{font-size:14px}.rc-selected{background:#ecf7ee}.rc-review{padding:11px 12px;border:1px solid #e8c78b;background:#fff9e9;border-radius:11px;margin:12px 0;font-size:13px;color:#64491c;line-height:1.55}.rc-review button{margin:5px 5px 5px 0;border:1px solid #d5ab72;border-radius:8px;background:#fff;padding:6px 10px;color:#67471c;font-weight:700;cursor:pointer}.rc-review strong{display:block}.rc-uncertain{border-color:#ce9656!important;background:#fffdf6!important}.rc-newhint{padding:9px;border-radius:9px;background:#edf7f0;font-size:12px;margin-top:7px}
+#receiptsPanel[hidden],#resultsBar[hidden],#results[hidden],#rcRemovePhoto[hidden],#rcCropPanel[hidden],#rcDetailResults[hidden]{display:none!important}
+#receiptsPanel{padding:10px 0 25px}.rc-card{background:#fff;border:1px solid #dfe8df;border-radius:17px;padding:17px;margin:12px 0;box-shadow:0 4px 16px #163a2010}.rc-card h3{margin:0 0 10px;font-size:19px;color:#234c38}.rc-intro{font-size:13px;color:#596e61;line-height:1.55}.rc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.rc-grid .wide{grid-column:1/-1}.rc-grid label,.rc-label{display:block;font-weight:650;font-size:12px;color:#3c5a48;margin:5px 0}.rc-grid input,.rc-grid textarea,.rc-grid select,.rc-search{width:100%;border:1px solid #c8d8ca;border-radius:11px;padding:11px;background:white;color:#1c3025;font-size:15px;box-sizing:border-box}.rc-grid textarea{resize:vertical;min-height:84px;font-family:inherit;font-size:13px}.rc-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.rc-actions button,.rc-actions label{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:10px;padding:10px 12px;border:1px solid #aac3b0;background:white;color:#215136;font-weight:750;font-size:13px;cursor:pointer}.rc-actions .rc-primary{background:#1b6140;color:white;border-color:#1b6140}.rc-actions button:disabled{opacity:.5;cursor:wait}.rc-actions .rc-danger{color:#a03939;border-color:#e5b7b7}.rc-file{position:absolute;left:-10000px;opacity:0;width:1px;height:1px}.rc-tip{border:1px solid #e4e6cc;background:#fdfdef;border-radius:10px;padding:10px 12px;margin:12px 0;font-size:12px;line-height:1.5;color:#575c39}.rc-message{font-size:13px;min-height:18px;color:#365b47;font-weight:600}.rc-message.error{color:#9e3535}.rc-photo{display:block;max-width:100%;max-height:300px;object-fit:contain;margin:9px auto;border-radius:10px;border:1px solid #dae4d8}.rc-photo[hidden]{display:none}.rc-choice{display:flex;gap:9px;align-items:flex-start;margin:8px 0;padding:10px 11px;background:#f5f8f4;border-radius:10px;font-size:13px;line-height:1.4}.rc-choice input{width:18px;height:18px;margin:1px 0 0;flex-shrink:0}.rc-choice small{display:block;color:#6b796e;margin-top:3px}.rc-choice .rc-checktext{min-width:0}.rc-muted{color:#647568;font-size:12px}.rc-matches{margin-top:7px;max-height:360px;overflow:auto}.rc-status{display:inline-flex;padding:4px 8px;border-radius:30px;font-size:11px;font-weight:700;background:#e8f5e8;color:#30673b}.rc-status.warn{background:#fff0d9;color:#875b15}.rc-status.gray{background:#eeeeee;color:#666}.rc-entry{border:1px solid #dde7dc;border-radius:13px;padding:13px;margin:10px 0;background:#fff}.rc-entry h4{margin:5px 0;font-size:16px;color:#294c37}.rc-entry p{margin:7px 0;font-size:13px}.rc-entry .rc-entries-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.rc-entry button{border:1px solid #c4d5c6;background:white;padding:7px 9px;border-radius:8px;font-size:12px;color:#235338;font-weight:700}.rc-entry .rc-entries-actions button.danger{color:#aa3b3b;border-color:#e5bcbc}.rc-associated{border-top:1px dashed #dde6df;padding:7px 0;display:flex;gap:6px;align-items:flex-start;justify-content:space-between;font-size:12px}.rc-associated button{white-space:nowrap;flex-shrink:0}.rc-statline{margin:9px 0;color:#58665c;font-size:13px}.rc-checkbox-group{font-size:13px}.rc-detect{display:inline-block;font-size:11px;background:#edf1fb;color:#364f83;border-radius:7px;padding:3px 6px;margin-left:4px}.rc-heading{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.rc-heading small{color:#68786c}.rc-filter{max-width:100%;display:flex;gap:7px;flex-wrap:wrap;margin:9px 0}.rc-filter .rc-search{flex:2;min-width:130px}.rc-filter select{flex:1;min-width:140px;border-radius:10px;border:1px solid #bdcebf;background:#fff;padding:10px}.rc-placeholder{padding:18px;background:#f1f5f0;color:#58685a;border-radius:12px;text-align:center}.rc-smallbtn{background:transparent!important;border:0!important;text-decoration:underline;padding:4px!important;font-weight:600!important}.rc-previewstatus{margin-top:7px;font-size:12px;color:#37664a}.rc-footnote{font-size:12px;color:#617361;line-height:1.55}.rc-summary{font-weight:750;margin:10px 0 0;color:#2a5237}.rc-savedline{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.rc-savedline b{font-size:14px}.rc-selected{background:#ecf7ee}.rc-review{padding:11px 12px;border:1px solid #e8c78b;background:#fff9e9;border-radius:11px;margin:12px 0;font-size:13px;color:#64491c;line-height:1.55}.rc-review button{margin:5px 5px 5px 0;border:1px solid #d5ab72;border-radius:8px;background:#fff;padding:6px 10px;color:#67471c;font-weight:700;cursor:pointer}.rc-review strong{display:block}.rc-uncertain{border-color:#ce9656!important;background:#fffdf6!important}.rc-newhint{padding:9px;border-radius:9px;background:#edf7f0;font-size:12px;margin-top:7px}.rc-crop{border:1px solid #bacfbf;padding:12px;border-radius:12px;background:#f6faf5;margin:10px 0}.rc-crop-wrap{position:relative;max-width:560px;margin:9px auto;cursor:crosshair;touch-action:none;border:1px solid #c9d9c8;border-radius:7px;overflow:hidden}.rc-crop-wrap img{width:100%;height:auto;display:block;touch-action:none;user-select:none;-webkit-user-drag:none}.rc-crop-selection{pointer-events:none;position:absolute;border:3px dashed #1d7147;background:#30b45e34;box-sizing:border-box}.rc-detail-readings{border:1px solid #bed3c2;padding:12px;border-radius:10px;background:#f2faf3;margin:10px 0}.rc-detail-readings strong{display:block;color:#264c36;font-size:14px}.rc-detail-readings button{display:inline-block;margin:4px;padding:8px 12px;border:1px solid #9dbba7;border-radius:8px;background:#fff;color:#24563c;font-weight:750}.rc-detail-readings pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:180px;overflow:auto;font-size:11px}.rc-detail-readings p{font-size:12px;margin:6px 0}.rc-image-help{color:#4b6c56;font-size:12px;margin:4px 0 10px}
 @media(max-width:510px){.rc-card{padding:12px}.rc-grid{grid-template-columns:1fr}.rc-grid .wide{grid-column:auto}.rc-actions button,.rc-actions label{flex-grow:1}.rc-associated{flex-direction:column}.rc-associated button{align-self:flex-end}}
 `;document.head.appendChild(style);
   }
@@ -78,6 +79,10 @@
 <form id="rcForm" autocomplete="off">
 <div class="rc-actions"><label for="rcImage">📷 Fotografa o scegli uno scontrino</label><input id="rcImage" class="rc-file" type="file" accept="image/*" capture="environment"><button type="button" id="rcOcr">🔍 Leggi testo dalla foto (OCR)</button><button type="button" id="rcExtract">✨ Estrai dati e suggerisci concorsi</button></div>
 <img id="rcPreview" class="rc-photo" alt="Anteprima foto dello scontrino" hidden><div id="rcOcrStatus" class="rc-previewstatus" role="status" aria-live="polite"></div>
+<div class="rc-actions"><button type="button" id="rcCropLaunch">✂️ Ritaglia ora/numero dalla foto</button><label for="rcDetailImage">📷 Fotografa soltanto ora e numero</label><input id="rcDetailImage" class="rc-file" type="file" accept="image/*" capture="environment"></div>
+<div class="rc-image-help">Se la foto intera è difficile da leggere, ingrandisci la zona con data, ora e numero fiscale oppure fai un primo piano nitido. La foto principale resta salvata; il primo piano serve soltanto per la lettura.</div>
+<div id="rcCropPanel" class="rc-crop" hidden><strong>Seleziona il pezzo di scontrino da leggere</strong><p class="rc-muted">Trascina un rettangolo intorno alla zona che contiene la data, l’ora o il numero documento. Puoi selezionare anche una zona alla volta. Se il testo è davvero minuscolo, il primo piano fotografico può dare un risultato migliore.</p><div id="rcCropWrap" class="rc-crop-wrap"><img id="rcCropImage" alt="Foto da ritagliare" draggable="false"><div id="rcCropSelection" class="rc-crop-selection" hidden></div></div><div class="rc-actions"><button type="button" id="rcCropRead" disabled class="rc-primary">🔎 Leggi la zona selezionata</button><button type="button" id="rcCropClose">Chiudi ritaglio</button></div></div>
+<div id="rcDetailResults" class="rc-detail-readings" hidden aria-live="polite"></div>
 <div class="rc-grid">
  <div><label for="rcDate">Data acquisto *</label><input id="rcDate" type="date" required></div>
  <div><label for="rcTime">Ora acquisto</label><input id="rcTime" type="time"></div>
@@ -150,7 +155,7 @@
     const pats=[
       [new RegExp('\\b(?:DOCUMENTO|SCONTRINO|DOC\\.?)(?:\\s+COMMERCIALE)?\\s+(?:N(?:UMERO)?\\s*[\\u00b0\\u00ba.]?|NR\\.?|NUM(?:ERO)?\\.?|#)\\s*[:=\\-]?\\s*'+code,'gi'),115,'Numero documento esplicito'],
       [new RegExp('\\b(?:NUM(?:ERO)?\\s+(?:DOC(?:UMENTO)?|SCONTRINO)|N\\.?\\s*(?:DOC(?:UMENTO)?|SCONTRINO))\\s*[:=\\-]?\\s*'+code,'gi'),105,'Numero documento esplicito'],
-      [new RegExp('\\b(?:RT|REGISTRATORE)\\s*[:#-]?\\s*(?:N[\\u00b0\\u00ba.]?\\s*)?'+code,'gi'),75,'Riferimento RT'],
+      [new RegExp('\\b(?:RT|REGISTRATORE)\\s*[:#-]?\\s*(?:N[\\u00b0\\u00ba.]?\\s*)?'+code,'gi'),35,'Riferimento registratore (non necessariamente scontrino)'],
       [new RegExp('(?:^|\\s)(?:N[\\u00b0\\u00ba.]|NR\\.?|NUM(?:ERO)?\\.?|#)\\s*[:=\\-]?\\s*'+code,'gi'),0,'Numero vicino alla dicitura fiscale']
     ];
     for(let i=0;i<lines.length;i++){
@@ -167,6 +172,14 @@
         }
       }
     }
+    for (let i=0;i<lines.length-1;i++) {
+      const label=lines[i].toUpperCase();
+      const next=lines[i+1].trim();
+      const hasFiscalLabel=/(?:\b(?:NUM(?:ERO)?|N[°º.]?|NR\.?)\s*(?:DOCUMENTO|DOC\.?|SCONTRINO)|\b(?:DOCUMENTO|DOC\.?|SCONTRINO)\s*(?:COMM(?:ERCIALE)?\s*)?(?:N[°º.]?|NUM(?:ERO)?|NR\.?))/i.test(label);
+      if(!hasFiscalLabel)continue;
+      const match=next.match(/^\s*(\d{1,7}(?:\s*[-/]\s*\d{1,10}){0,2})\s*$/);
+      if(match)add(match[1],93,'Numero nella riga sotto l’intestazione fiscale');
+    }
     return [...found.values()].sort((a,b)=>b.score-a.score||a.value.localeCompare(b.value));
   }
   function parseText(raw) {
@@ -182,7 +195,7 @@
     /* Se due letture sono plausibili, chiediamo all'utente invece di indovinare. */
     if(timeCandidates.length&&timeCandidates[0].score>=62&&
        (timeCandidates.length===1||timeCandidates.filter(x=>x.score>=70).length===1))time=timeCandidates[0].value;
-    if(numberCandidates.length&&numberCandidates[0].score>=70&&
+    if(numberCandidates.length&&numberCandidates[0].score>=90&&
        (numberCandidates.length===1||numberCandidates[0].score-numberCandidates[1].score>=20))number=numberCandidates[0].value;
     const amt=/\b(?:\d{1,3}(?:[.\s]\d{3})*,\d{2}|\d+[.,]\d{2})\b/g;
     for(const line of lines.slice().reverse()){
@@ -284,7 +297,7 @@
     else{img.hidden=true;img.removeAttribute('src');$('rcPhotoInfo').value='Nessuna foto';}
     $('rcRemovePhoto').hidden=!blob&&!savedPhotoId;
   }
-  function clearForm(){editingId=null;savedPhotoId=null;removePhotoRequested=false;releasePhoto();selected.clear();suggestions=[];suggestionText='';
+  function clearForm(){closeCrop();$('rcDetailResults').hidden=true;$('rcDetailResults').innerHTML='';editingId=null;savedPhotoId=null;removePhotoRequested=false;releasePhoto();selected.clear();suggestions=[];suggestionText='';
     $('rcForm').reset();$('rcFormTitle').textContent='Aggiungi scontrino';$('rcDate').value='';$('rcTime').value='';$('rcContestSearch').value='';setOcrStatus('');const review=$('rcReview');if(review){review.hidden=true;review.innerHTML='';}for(const id of ['rcTime','rcNumber']){$(id).classList.remove('rc-uncertain');delete $(id).dataset.manualCorrected;}preview(null);renderAssociations();
   }
   async function imageFromFile(file){
@@ -293,15 +306,147 @@
     const url=URL.createObjectURL(file);
     try{
       const img=new Image();img.src=url;await img.decode();
-      const maxDim=1900;const ratio=Math.min(1,maxDim/Math.max(img.naturalWidth,img.naturalHeight));
+      /* Le foto lunghe non vanno appiattite a 1900 px d'altezza: cifre fiscali illeggibili. */
+      const W=img.naturalWidth,H=img.naturalHeight;
+      const ratio=Math.min(1,1900/W,5300/H,Math.sqrt(7000000/(W*H)));
       const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(img.naturalWidth*ratio));canvas.height=Math.max(1,Math.round(img.naturalHeight*ratio));
       canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);
-      return await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('Impossibile comprimere la foto.')),'image/jpeg',.84));
+      return await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('Impossibile comprimere la foto.')),'image/jpeg',.88));
     }finally{URL.revokeObjectURL(url);}
   }
   async function photoChanged(event){const f=event.target.files?.[0];event.target.value='';if(!f)return;
-    try{setMessage('');setOcrStatus('Ottimizzo la foto per conservarla sul telefono...');const b=await imageFromFile(f);photoBlob=b;savedPhotoId=null;removePhotoRequested=false;preview(b);setOcrStatus('Foto pronta. Premi «Leggi testo» per il riconoscimento automatico, oppure compila i campi a mano.');}
+    try{setMessage('');closeCrop();$('rcDetailResults').hidden=true;setOcrStatus('Ottimizzo la foto per conservarla sul telefono...');const b=await imageFromFile(f);photoBlob=b;savedPhotoId=null;removePhotoRequested=false;preview(b);setOcrStatus('Foto pronta. Premi «Leggi testo» per il riconoscimento automatico, oppure compila i campi a mano.');}
     catch(e){setOcrStatus('Errore foto: '+(e.message||e));}
+  }
+  /* Secondo livello OCR: ingrandimento di una zona dello scontrino o primo piano fotografico.
+     Il primo piano non rimpiazza la foto originale e non viene caricato sul server. */
+  function closeCrop(){
+    const pane=$('rcCropPanel');if(pane)pane.hidden=true;
+    if(cropObjectURL){URL.revokeObjectURL(cropObjectURL);cropObjectURL=null;}
+    cropRect=null;cropDrag=null;cropImageBlob=null;
+    const selection=$('rcCropSelection');if(selection)selection.hidden=true;
+    const btn=$('rcCropRead');if(btn)btn.disabled=true;
+    const image=$('rcCropImage');if(image)image.removeAttribute('src');
+  }
+  async function launchCrop(){
+    const blob=photoBlob||(savedPhotoId?await getPhoto(savedPhotoId):null);
+    if(!blob){setOcrStatus('Prima fotografa o apri uno scontrino con foto salvata.');return;}
+    closeCrop();cropImageBlob=blob;
+    cropObjectURL=URL.createObjectURL(blob);
+    const image=$('rcCropImage');image.src=cropObjectURL;
+    $('rcCropPanel').hidden=false;
+    try{await image.decode();}catch(e){closeCrop();setOcrStatus('Non riesco ad aprire la foto per il ritaglio.');return;}
+    $('rcCropPanel').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function positionOnImage(e){
+    const bounds=$('rcCropImage').getBoundingClientRect();
+    if(!bounds.width||!bounds.height)return null;
+    const x=Math.max(0,Math.min(1,(e.clientX-bounds.left)/bounds.width));
+    const y=Math.max(0,Math.min(1,(e.clientY-bounds.top)/bounds.height));
+    return {x,y};
+  }
+  function drawCropBox(){
+    const area=$('rcCropSelection');
+    if(!cropRect){area.hidden=true;return;}
+    const r=cropRect;
+    area.hidden=false;area.style.left=(r.x*100)+'%';area.style.top=(r.y*100)+'%';
+    area.style.width=(r.w*100)+'%';area.style.height=(r.h*100)+'%';
+  }
+  function cropPointerDown(e){
+    if(!cropImageBlob||e.button!==0)return;
+    e.preventDefault();const p=positionOnImage(e);if(!p)return;
+    cropDrag=p;cropRect=null;$('rcCropRead').disabled=true;
+    e.currentTarget.setPointerCapture?.(e.pointerId);
+  }
+  function cropPointerMove(e){
+    if(!cropDrag)return;
+    e.preventDefault();const p=positionOnImage(e);if(!p)return;
+    cropRect={x:Math.min(cropDrag.x,p.x),y:Math.min(cropDrag.y,p.y),w:Math.abs(cropDrag.x-p.x),h:Math.abs(cropDrag.y-p.y)};
+    drawCropBox();
+  }
+  function cropPointerUp(e){
+    if(!cropDrag)return;
+    cropPointerMove(e);cropDrag=null;
+    const okay=!!cropRect&&cropRect.w>=0.02&&cropRect.h>=0.01;
+    if(!okay)cropRect=null;drawCropBox();$('rcCropRead').disabled=!okay;
+  }
+  async function photoToCanvas(blob,region=null){
+    const url=URL.createObjectURL(blob);
+    try{
+      const image=new Image();image.src=url;await image.decode();
+      const rect=region||{x:0,y:0,w:1,h:1};
+      const sx=Math.max(0,Math.floor(rect.x*image.naturalWidth));
+      const sy=Math.max(0,Math.floor(rect.y*image.naturalHeight));
+      const sw=Math.max(1,Math.min(image.naturalWidth-sx,Math.round(rect.w*image.naturalWidth)));
+      const sh=Math.max(1,Math.min(image.naturalHeight-sy,Math.round(rect.h*image.naturalHeight)));
+      const scale=Math.min(4,Math.max(1,1350/sw),2000/sw,2800/sh,Math.sqrt(4200000/(sw*sh)));
+      const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(sw*scale));canvas.height=Math.max(1,Math.round(sh*scale));
+      const ctx=canvas.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,canvas.width,canvas.height);
+      ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(image,sx,sy,sw,sh,0,0,canvas.width,canvas.height);
+      return canvas;
+    }finally{URL.revokeObjectURL(url);}
+  }
+  function highContrast(canvas){
+    const out=document.createElement('canvas');out.width=canvas.width;out.height=canvas.height;
+    const ctx=out.getContext('2d',{willReadFrequently:true});ctx.drawImage(canvas,0,0);
+    const image=ctx.getImageData(0,0,out.width,out.height);const pixels=image.data;
+    for(let i=0;i<pixels.length;i+=4){
+      const gray=pixels[i]*.299+pixels[i+1]*.587+pixels[i+2]*.114;
+      const v=Math.max(0,Math.min(255,(gray-170)*1.55+170));
+      pixels[i]=pixels[i+1]=pixels[i+2]=v;
+    }
+    ctx.putImageData(image,0,0);return out;
+  }
+  function detailOptions(texts){
+    const candTime=new Map(),candNumber=new Map();
+    for(const raw of texts){const p=parseText(raw);
+      for(const x of p.timeCandidates){if(!candTime.has(x.value)||candTime.get(x.value).score<x.score)candTime.set(x.value,x);}
+      for(const x of p.numberCandidates){if(!candNumber.has(x.value)||candNumber.get(x.value).score<x.score)candNumber.set(x.value,x);}
+    }
+    const section=(kind,title,m)=>{
+      const options=[...m.values()].sort((a,b)=>b.score-a.score).slice(0,8);
+      return `<div><strong>${esc(title)}</strong>${options.length?options.map(x=>`<button type="button" data-rc-pick="${kind}" data-value="${esc(x.value)}">${esc(x.value)}</button>`).join(''):'<p>Non riconosciuto. Inseriscilo a mano controllando la foto.</p>'}</div>`;
+    };
+    $('rcDetailResults').hidden=false;
+    $('rcDetailResults').innerHTML='<p><b>Lettura ravvicinata:</b> scegli i valori che corrispondono alla stampa. I pulsanti non modificano lo scontrino finché non li tocchi.</p>'+
+       section('time','Ora letta',candTime)+section('number','Numero fiscale letto',candNumber)+
+       `<details><summary>Mostra il testo riconosciuto nella zona</summary><pre>${esc(texts.join('\n--- secondo controllo ---\n').slice(0,2500))}</pre></details>`;
+  }
+  async function runDetailOCR(blob,region=null){
+    if(ocrBusy)return;
+    ocrBusy=true;$('rcOcr').disabled=true;$('rcCropRead').disabled=true;
+    let worker;
+    try{
+      setOcrStatus('Preparo l’ingrandimento del dettaglio...');
+      const input=await photoToCanvas(blob,region);
+      const T=await loadOCR();
+      worker=await T.createWorker('ita',1,{logger:m=>{
+        if(m.status==='recognizing text'&&Number.isFinite(m.progress))setOcrStatus('Lettura dettaglio: '+Math.round(100*m.progress)+'%');
+      }});
+      try{await worker.setParameters({tessedit_pageseg_mode:6,preserve_interword_spaces:'1'});}catch(e){}
+      const one=await worker.recognize(input);
+      const t1=String(one?.data?.text||'').trim();
+      const texts=t1?[t1]:[];
+      /* Sul dettaglio ripetere sempre con contrasto diverso: anche un valore plausibile può essere sbagliato. */
+      setOcrStatus('Secondo controllo della stessa zona, con più contrasto...');
+      const two=await worker.recognize(highContrast(input));
+      const t2=String(two?.data?.text||'').trim();if(t2&&t2!==t1)texts.push(t2);
+      if(!texts.length)throw Error('Non riesco a leggere questa zona: fai un primo piano più nitido.');
+      detailOptions(texts);
+      const words=texts.join(' ').slice(0,1700);
+      const raw=$('rcText').value;
+      if(words&&!raw.includes(words)&&raw.length+words.length<35000)$('rcText').value=(raw?raw+'\n':'')+'[DETTAGLIO OCR]\n'+words;
+      setOcrStatus('Zona letta. Scegli l’ora e il numero dai pulsanti, oppure inseriscili manualmente.');
+      $('rcDetailResults').scrollIntoView({behavior:'smooth',block:'nearest'});
+    }catch(e){setOcrStatus('Lettura del dettaglio non riuscita: '+(e.message||e)+'. Puoi compilare ora e numero manualmente.');}
+    finally{if(worker)try{await worker.terminate();}catch(e){}ocrBusy=false;$('rcOcr').disabled=false;$('rcCropRead').disabled=!cropRect;}
+  }
+  async function croppedOCR(){if(!cropImageBlob||!cropRect)return;await runDetailOCR(cropImageBlob,cropRect);}
+  async function detailPhotoChanged(event){
+    const file=event.target.files?.[0];event.target.value='';if(!file)return;
+    if(!file.type.startsWith('image/')){setOcrStatus('Serve una fotografia in JPG o PNG.');return;}
+    if(file.size>35*1024*1024){setOcrStatus('Immagine troppo grande: riprova con una foto più piccola.');return;}
+    await runDetailOCR(file);
   }
   let ocrScriptPromise;
   function loadOCR(){if(window.Tesseract?.createWorker)return Promise.resolve(window.Tesseract);
@@ -331,17 +476,13 @@
   }
   function renderExtractionReview(p){
     const el=$('rcReview');if(!el)return;
-    const parts=[];
-    if(!p.time){
-      const opts=p.timeCandidates.slice(0,5).map(x=>`<button type="button" data-rc-pick="time" data-value="${esc(x.value)}" title="${esc(x.reason)}">${esc(x.value)}</button>`).join('');
-      parts.push('<strong>Ora non confermata</strong>'+ (opts?'Possibili orari letti: '+opts:'Non ho trovato un orario affidabile. Scrivilo guardando la foto.'));
-    }
-    if(!p.number){
-      const opts=p.numberCandidates.slice(0,5).map(x=>`<button type="button" data-rc-pick="number" data-value="${esc(x.value)}" title="${esc(x.reason)}">${esc(x.value)}</button>`).join('');
-      parts.push('<strong>Numero documento non confermato</strong>'+ (opts?'Possibili numeri letti: '+opts:'La scritta DOCUMENTO COMMERCIALE non e\' il numero: controlla la parte fiscale dello scontrino.'));
-    }
-    el.hidden=parts.length===0;el.innerHTML=parts.join('<div style="margin-top:9px"></div>');
-    for(const [id,val] of [['rcTime',p.time],['rcNumber',p.number]])$(id).classList.toggle('rc-uncertain',!val);
+    const choices=(key,caption,list,current)=>{
+      const opts=(list||[]).slice(0,6).map(x=>`<button type="button" data-rc-pick="${key}" data-value="${esc(x.value)}" title="${esc(x.reason)}">${esc(x.value)}${x.value===current?' ✓':''}</button>`).join('');
+      return `<div><strong>${esc(caption)} — controlla la foto</strong>`+(opts?'Valori letti (scegli quello stampato): '+opts:'Non riconosciuto in modo affidabile. Scrivilo guardando la foto.')+'</div>';
+    };
+    el.hidden=false;
+    el.innerHTML=choices('time','Ora',p.timeCandidates,p.time)+'<div style="margin-top:9px"></div>'+choices('number','Numero documento',p.numberCandidates,p.number);
+    for(const [id,val] of [['rcTime',p.time],['rcNumber',p.number]])$(id).classList.toggle('rc-uncertain',!val&&!$(id).dataset.manualCorrected);
   }
   function applyExtraction(){const p=parseText($('rcText').value);const map=[['rcDate','date'],['rcTime','time'],['rcStore','store'],['rcNumber','number'],['rcTotal','total'],['rcProducts','products']];
     for(const [el,k] of map){if(p[k]&&(!$(el).dataset.manualCorrected||!$(el).value)){$(el).value=p[k];}
@@ -413,10 +554,15 @@
   }
   function attachEvents(){
     $('rcImage').addEventListener('change',photoChanged);$('rcOcr').addEventListener('click',runOCR);
+    $('rcCropLaunch').addEventListener('click',()=>launchCrop().catch(e=>setOcrStatus('Ritaglio non disponibile: '+(e.message||e))));
+    $('rcCropClose').addEventListener('click',closeCrop);$('rcCropRead').addEventListener('click',croppedOCR);
+    $('rcCropImage').addEventListener('pointerdown',cropPointerDown);$('rcCropImage').addEventListener('pointermove',cropPointerMove);
+    $('rcCropImage').addEventListener('pointerup',cropPointerUp);$('rcCropImage').addEventListener('pointercancel',cropPointerUp);
+    $('rcDetailImage').addEventListener('change',detailPhotoChanged);
     $('rcExtract').addEventListener('click',applyExtraction);$('rcForm').addEventListener('submit',saveForm);
-    $('rcReview').addEventListener('click',event=>{const btn=event.target.closest('button[data-rc-pick]');if(!btn)return;const field=btn.dataset.rcPick==='time'?'rcTime':'rcNumber';$(field).value=btn.dataset.value;$(field).dataset.manualCorrected='yes';$(field).classList.remove('rc-uncertain');btn.parentElement?.querySelectorAll('button[data-rc-pick="'+btn.dataset.rcPick+'"]').forEach(x=>x.disabled=x===btn);setMessage('Valore selezionato: controlla che corrisponda esattamente alla foto.');});
+    for(const listId of ['rcReview','rcDetailResults'])$(listId).addEventListener('click',event=>{const btn=event.target.closest('button[data-rc-pick]');if(!btn)return;const field=btn.dataset.rcPick==='time'?'rcTime':'rcNumber';$(field).value=btn.dataset.value;$(field).dataset.manualCorrected='yes';$(field).classList.remove('rc-uncertain');btn.parentElement?.querySelectorAll('button[data-rc-pick="'+btn.dataset.rcPick+'"]').forEach(x=>x.disabled=x===btn);setMessage('Valore selezionato: confrontalo con il numero stampato sulla foto.');});
     $('rcNew').addEventListener('click',()=>{clearForm();setMessage('Nuovo scontrino pronto.');});
-    $('rcRemovePhoto').addEventListener('click',()=>{releasePhoto();removePhotoRequested=true;savedPhotoId=null;preview(null);setOcrStatus('Foto rimossa dalla modifica: la cancellazione sarà effettiva quando premi Salva.');});
+    $('rcRemovePhoto').addEventListener('click',()=>{closeCrop();releasePhoto();removePhotoRequested=true;savedPhotoId=null;preview(null);setOcrStatus('Foto rimossa dalla modifica: la cancellazione sarà effettiva quando premi Salva.');});
     $('rcSuggestions').addEventListener('change',matchesChanged);$('rcManual').addEventListener('change',matchesChanged);
     $('rcContestSearch').addEventListener('input',renderManual);
     $('rcFilterSearch').addEventListener('input',renderRegister);$('rcStatusFilter').addEventListener('change',renderRegister);
