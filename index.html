@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#15372e">
 <meta name="description" content="La tua master list Acquista e Vinci, facile da consultare al supermercato.">
 <link rel="manifest" href="./manifest.webmanifest">
-<title>Caccia ai Premi | Master List mobile v2.0</title>
+<title>Caccia ai Premi | Master List mobile v2.1</title>
 <style>
 :root{--bg:#f6f7f3;--card:#fff;--ink:#19352d;--muted:#64736d;--main:#175a46;--mainlight:#e1f0e9;--gold:#efbd66;--goldbg:#fff0d0;--line:#dfe6df;--danger:#a74941;--shadow:0 12px 34px rgba(24,54,42,.085)}
 *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font:15px/1.48 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
@@ -47,7 +47,7 @@ details.notice{display:block} details.notice summary{display:flex;justify-conten
 <body>
 <header><div class="wrap">
 <div class="headrow"><div class="brand"><div class="logo" aria-hidden="true">&#127942;</div><div><span class="labeltiny">La tua guida da supermercato</span><h1>Caccia ai Premi</h1><p class="subtitle">Acquista e Vinci, concorsi gratuiti e Radar sempre a portata di mano.</p></div></div>
-<div class="version"><span>DATI DELLA MASTER LIST</span><b id="updatedLabel">24/11/2026</b><span>Versione 2.0 · giocate gratuite per famiglia</span></div></div>
+<div class="version"><span>DATI DELLA MASTER LIST</span><b id="updatedLabel">24/11/2026</b><span>Versione 2.1 · Calendari dell’Avvento</span></div></div>
 <div class="statusbar"><div class="stat"><strong id="activeN">--</strong><span>Nei termini*</span></div><div class="stat"><strong id="soonN">--</strong><span>Entro 7 giorni</span></div><div class="stat"><strong id="favN">0</strong><span>Salvati</span></div><div class="stat"><strong id="gameN">0</strong><span>Solo gioco</span></div></div>
 </div></header>
 <main class="wrap">
@@ -56,6 +56,7 @@ details.notice{display:block} details.notice summary{display:flex;justify-conten
 <button type="button" class="tab" data-tab="concorsi" role="tab" aria-selected="true">&#127873; Da acquistare <small id="tabCount1">141</small></button>
 <button type="button" class="tab" data-tab="gioco" role="tab" aria-selected="false">&#127919; Solo gioco <small id="tabCountGame">1</small></button>
 <button type="button" class="tab" data-tab="gratuiti" role="tab" aria-selected="false">&#127873; Gratuiti <small id="tabCountFree">0</small></button>
+<button type="button" class="tab" data-tab="avvento" role="tab" aria-selected="false">&#127876; Calendari dell’Avvento <small id="tabCountAdvent">0</small></button>
 <button type="button" class="tab" data-tab="radargratuiti" role="tab" aria-selected="false">&#128269; Radar gratuiti <small id="tabCountFreeRadar">0</small></button>
 <button type="button" class="tab" data-tab="scontrini" role="tab" aria-selected="false">&#129534; Scontrini <small id="tabCountReceipts">0</small></button>
 <button type="button" class="tab" data-tab="prodotti" role="tab" aria-selected="false">&#128722; Prodotti ed EAN</button>
@@ -157,7 +158,7 @@ function productsFor(c){return data.products.filter(p=>p.contestId===c.id)}
 function fullSearch(c){return norm([c.name,c.products,c.category,c.qty,...productsFor(c).flatMap(p=>[p.product,p.format,p.note])].join(' '))}
 const resultElem=$('results');
 function setTab(which){tab=which;shown=32;document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===which)));
- const isReceipt=which==='scontrini',isProd=which==='prodotti',isFree=which==='gratuiti',isRadar=which==='radar'||which==='radargratuiti',isArchive=which==='storico',isUserList=which==='salvati'||which==='spesa'||which==='nascosti'||which==='gioco';
+ const isReceipt=which==='scontrini',isProd=which==='prodotti',isFree=which==='gratuiti'||which==='avvento',isRadar=which==='radar'||which==='radargratuiti',isArchive=which==='storico',isUserList=which==='salvati'||which==='spesa'||which==='nascosti'||which==='gioco';
  $('deadline').disabled=isRadar||isProd||isArchive||isUserList;$('store').disabled=isRadar||isProd||isArchive||isUserList||isFree;
  $('filterPanel').style.display=isReceipt?'none':'';$('quickChips').style.display=isProd||isRadar||isArchive||isUserList||isFree?'none':'';
  $('printBtn').style.display=isRadar?'none':'';$('storeHint').style.display=isProd||isRadar||isArchive||isUserList||isFree?'none':'';
@@ -197,7 +198,10 @@ function countStats(){
  const favTotal=[...viewable,...(data.freeContests||[]).filter(c=>isBuyable(c)&&!isHidden(c))].filter(c=>favorites.has(c.id)).length,shopTotal=viewable.filter(c=>shopping.has(c.id)).length;
  $('favN').textContent=favTotal;$('tabCountFav').textContent=favTotal;$('tabCountShop').textContent=shopTotal;
  $('tabCount1').textContent=viewable.length;$('tabCountHidden').textContent=[...data.contests,...(data.freeContests||[])].filter(c=>isLive(c)&&isHidden(c)).length;
- $('tabCountFree').textContent=(data.freeContests||[]).filter(c=>isBuyable(c)&&!isHidden(c)).length;$('tabCountFreeRadar').textContent=(data.freeRadar||[]).length;
+ const freeActive=(data.freeContests||[]).filter(c=>isBuyable(c)&&!isHidden(c));
+ $('tabCountFree').textContent=freeActive.filter(c=>!window.FreePlayTracker?.isAdventContest(c)).length;
+ $('tabCountAdvent').textContent=freeActive.filter(c=>window.FreePlayTracker?.isAdventContest(c)).length;
+ $('tabCountFreeRadar').textContent=(data.freeRadar||[]).length;
  $('radarN').textContent=data.radar.length;$('updatedLabel').textContent=prettyDate(data.updated);$('sourceDate').textContent=prettyDate(data.updated);
  renderExcludedStores();
  updateStoreAvailability();
@@ -229,11 +233,20 @@ function render(){countStats();if(tab==='scontrini'){window.ReceiptsApp?.render(
   total=ps.length;content=ps.slice(0,shown).map(p=>{let c=cm.get(p.contestId),valid=c&&isBuyable(c);return `<div class="productrow"><div><div class="prod-name">${escapeHTML(p.product)}</div><div class="prod-note">${escapeHTML(p.format)} ${p.note?'&middot; '+escapeHTML(excerpt(p.note,115)):''}</div><div class="prod-con">${escapeHTML(c?c.name:p.contest)}</div><div class="prod-status">${valid?'Scheda del concorso nei termini*':'Verificare la data sul regolamento'}</div></div>${c?`<button type="button" class="secondary" data-open="${escapeHTML(c.id)}">Apri</button>`:''}</div>`}).join('')||empty('Nessun prodotto trovato','Prova un termine o EAN differente');
   $('resultsTitle').textContent='Catalogo prodotti, formati ed EAN';$('resultNote').textContent=`${total} righe prodotto collegate a concorsi ancora nei termini (archivio escluso)`;
  }else if(tab==='gratuiti'){
-  let cs=(data.freeContests||[]).filter(c=>isBuyable(c)&&!isHidden(c));
+  let cs=(data.freeContests||[]).filter(c=>isBuyable(c)&&!isHidden(c)&&!window.FreePlayTracker?.isAdventContest(c));
   cs=cs.filter(c=>(!q||norm([c.brand,c.name,c.prize,c.how,c.where].join(' ')).includes(q))&&(!$('deadline').value||c.end<=$('deadline').value));
   cs.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'));
   total=cs.length;content=total?cs.slice(0,shown).map(freeCard).join(''):empty('Nessun gratuito attualmente nei termini','Controlla il Radar gratuiti oppure cancella i filtri.');
   $('resultsTitle').textContent='Concorsi gratuiti, senza acquisto';$('resultNote').textContent=total+' gratuiti giocabili. Verifica sempre requisiti e orario.';
+
+ }else if(tab==='avvento'){
+  let cs=[...(data.freeContests||[]),...(data.freeArchived||[])].filter(c=>window.FreePlayTracker?.isAdventContest(c)&&!isHidden(c));
+  cs=cs.filter(c=>!q||norm([c.brand,c.name,c.how,c.limits,c.prize].join(' ')).includes(q));
+  cs.sort((a,b)=>(isBuyable(a)?0:1)-(isBuyable(b)?0:1)||(a.end||'').localeCompare(b.end||'')||(a.name||'').localeCompare(b.name||'','it'));
+  total=cs.length;
+  content=cs.length?cs.slice(0,shown).map(c=>window.FreePlayTracker?.adventCard(c)||'').join(''):empty('Nessun calendario dell’Avvento trovato','I calendari verificati compaiono qui quando iniziano. Quelli ancora da verificare rimangono nel Radar gratuiti.');
+  $('resultsTitle').textContent='Calendari dell’Avvento · 24 giorni × 6 persone';
+  $('resultNote').textContent=total+' calendari nel registro. Spunta le giornate effettivamente giocate, anche per date precedenti.';
  }else if(tab==='radargratuiti'){
   const rr=(data.freeRadar||[]).filter(c=>!q||norm([c.name,c.status,c.pending].join(' ')).includes(q));
   total=rr.length;content=rr.slice(0,shown).map(c=>`<article class="card"><div class="tagrow"><span class="tag urgent">Da verificare / in partenza</span></div><h3>${escapeHTML(c.name)}</h3><div class="littlelabel">Stato</div><p>${escapeHTML(c.status)}</p><div class="littlelabel">Da controllare</div><p>${escapeHTML(c.pending)}</p><div class="cardbottom"><span class="spacer"></span>${safeUrl(c.source)?`<a class="secondary" target="_blank" rel="noopener" href="${escapeHTML(safeUrl(c.source))}">Apri fonte</a>`:''}</div></article>`).join('')||empty('Nessun candidato nel Radar gratuito','Prova un altro termine');
@@ -244,7 +257,7 @@ function render(){countStats();if(tab==='scontrini'){window.ReceiptsApp?.render(
   $('resultsTitle').textContent='Radar da verificare';$('resultNote').textContent=`${total} segnalazioni non conteggiate come concorsi attivi`;
  }
  resultElem.className=(tab==='prodotti'?'':'grid');resultElem.innerHTML=content;
- const fpToolbar=$('fpToolbar');if(fpToolbar){fpToolbar.hidden=tab!=='gratuiti';fpToolbar.innerHTML=tab==='gratuiti'?(window.FreePlayTracker?.toolbar()||''):''}
+ const fpToolbar=$('fpToolbar');if(fpToolbar){const isAdvent=tab==='avvento';fpToolbar.dataset.fpView=isAdvent?'avvento':'gratuiti';fpToolbar.hidden=!(isAdvent||tab==='gratuiti');fpToolbar.innerHTML=isAdvent?(window.FreePlayTracker?.adventToolbar()||''):tab==='gratuiti'?(window.FreePlayTracker?.toolbar()||''):''}
  showMore(total);
 }
 function detail(c){if(isFreeContest(c)){freeDetail(c);return}selected=c.id;$('modalTitle').textContent=c.name;const days=diffDays(c.end);$('modalTag').textContent=isOnlyPlay(c)?'Solo gioco - niente nuovi acquisti':days<0?'Scadenza da file superata':days<=7?'In scadenza':'Scheda concorso';
@@ -297,7 +310,7 @@ function init(){const selector=$('store');selector.innerHTML='<option value="">T
  $('checkUpdates').addEventListener('click',()=>checkForUpdates(false));
  $('restore').addEventListener('click',()=>{if(confirm('Ripristinare i dati inclusi in questa versione ('+prettyDate(BOOT.updated)+')? Preferiti, concorsi nascosti e appunti restano invariati.')){data=BOOT;try{localStorage.removeItem('premi_dataset_v1')}catch(e){}render()}});
  if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')){
-  navigator.serviceWorker.addEventListener('controllerchange',()=>{try{if(!sessionStorage.getItem('premi_sw_v20_reloaded')){sessionStorage.setItem('premi_sw_v20_reloaded','1');location.reload()}}catch(e){}});
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{try{if(!sessionStorage.getItem('premi_sw_v21_reloaded')){sessionStorage.setItem('premi_sw_v21_reloaded','1');location.reload()}}catch(e){}});
   navigator.serviceWorker.register('./sw.js').then(reg=>reg.update().catch(()=>{})).catch(()=>{});
  }
  render();checkForUpdates(true);}
