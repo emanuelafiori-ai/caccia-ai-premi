@@ -103,6 +103,7 @@
   return `<section class="fp-toolbar"><div class="fp-toolbar-title"><div><strong>👨‍👩‍👧‍👦 Registro giocate gratuite</strong><p>Ogni spunta vale per una persona, un concorso e un giorno. Le registrazioni dei giorni passati restano disponibili.</p></div><span class="fp-counter">${total} spunte · ${checked.length} concorsi</span></div>
    <div class="fp-date-row"><label>Giornata da controllare <input type="date" data-fp-day="1" value="${esc(selectedDay)}" max="${dayNow()}"></label><button type="button" class="fp-small-button" data-fp-today="1">Oggi</button></div>
    <details class="fp-settings"><summary>⚙️ Imposta i nomi dei 6 partecipanti ${state.configured?'':'(da configurare)'}</summary><div class="fp-name-grid">${inputs}</div><button type="button" class="fp-small-button fp-save" data-fp-save-names="1">Salva i nominativi</button><p class="fp-note">I nomi e le giocate rimangono soltanto su questo dispositivo; sono inclusi nel backup «Esporta le mie scelte».</p></details>
+   <div class="fp-date-row"><button type="button" class="fp-small-button" data-fp-export="1">⬇️ Esporta giocate e preferenze</button><button type="button" class="fp-small-button" data-fp-import="1">⬆️ Importa backup</button></div>
    <div class="fp-note">Le partecipazioni non sono inviate dall'app. Alcuni regolamenti prevedono una sola giocata per persona o per nucleo familiare, o richiedono un account individuale. ${storageOK?'':'⚠️ Il salvataggio locale non è disponibile: verifica il browser.'}</div>
   </section>`;
  }
@@ -166,8 +167,11 @@
    else if(el?.matches?.('[data-fp-day]'))setDay(el.value);
   });
   document.addEventListener('click',event=>{
-   const b=event.target?.closest?.('[data-fp-today],[data-fp-save-names]');if(!b)return;
-   if(b.hasAttribute('data-fp-today'))setDay(dayNow());else setNames(b);
+   const b=event.target?.closest?.('[data-fp-today],[data-fp-save-names],[data-fp-export],[data-fp-import]');if(!b)return;
+   if(b.hasAttribute('data-fp-today'))setDay(dayNow());
+   else if(b.hasAttribute('data-fp-export')){if(typeof window.exportChoices==='function')window.exportChoices();else alert('Esportazione non disponibile. Apri Da acquistare > Le tue scelte.');}
+   else if(b.hasAttribute('data-fp-import')){const input=document.getElementById('importChoices');if(input)input.click();else alert('Importazione non disponibile.');}
+   else setNames(b);
   });
   window.addEventListener('storage',event=>{if(event.key===KEY){try{state=cleanState(JSON.parse(event.newValue||'null'));refreshVisible()}catch(e){}}});
  }
