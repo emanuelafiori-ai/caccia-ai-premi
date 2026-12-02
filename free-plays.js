@@ -6,6 +6,7 @@
  const IDS=['io','familiare1','familiare2','familiare3','familiare4','familiare5'];
  const DEFAULT_NAMES=['Io','Familiare 1','Familiare 2','Familiare 3','Familiare 4','Familiare 5'];
  const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const upper=value=>String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
  const dayNow=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
  const formatDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||'')?s.slice(8)+'/'+s.slice(5,7)+'/'+s.slice(0,4):'—';
  const validDate=s=>{if(typeof s!=='string'||!/^20\d\d-\d\d-\d\d$/.test(s))return false;const d=new Date(s+'T12:00:00');return d.getFullYear()===Number(s.slice(0,4))&&d.getMonth()+1===Number(s.slice(5,7))&&d.getDate()===Number(s.slice(8,10))};
@@ -89,7 +90,7 @@
   return `<section id="fpDetail" class="fp-detail" data-fp-detail="${esc(c.id)}">
    <div class="fp-heading"><strong>🗓️ Per chi hai giocato?</strong><span>${ever.size}/6 persone almeno una volta · ${entries.length}/6 nel giorno scelto</span></div>
    <div class="fp-date-row"><label>Giorno da consultare o compilare <input type="date" data-fp-day="1" value="${esc(selectedDay)}" max="${dayNow()}"></label><button type="button" class="fp-small-button" data-fp-today="1">Oggi</button></div>
-   ${tickHTML(c)}
+   ${isAdventContest(c)?'<p class="fp-note">Per il calendario dell’Avvento puoi spuntare le 24 giornate direttamente qui sotto.</p>'+adventRuleNote(c)+adventMatrix(c):tickHTML(c)}
    <p class="fp-note"><strong>Attenzione:</strong> questa è soltanto una lista personale, non invia partecipazioni. Ogni concorso può consentire una sola giocata complessiva, giornaliera o per nucleo familiare; rispetta il regolamento. ${c.limits?'<strong>Limiti indicati:</strong> '+esc(c.limits):''}</p>
    <details class="fp-history"><summary>📚 Storico giocate di questo concorso (${list.length} ${list.length===1?'giorno':'giorni'})</summary>${hist||'<p class="fp-note">Nessuna partecipazione registrata.</p>'}${list.length>35?'<p class="fp-note">Gli altri giorni rimangono salvati nel registro e nel backup.</p>':''}</details>
    ${valid?'':'<p class="fp-note"><strong>Data fuori periodo:</strong> puoi consultare lo storico, ma non aggiungere spunte.</p>'}
@@ -107,6 +108,88 @@
    <div class="fp-note">Le partecipazioni non sono inviate dall'app. Alcuni regolamenti prevedono una sola giocata per persona o per nucleo familiare, o richiedono un account individuale. ${storageOK?'':'⚠️ Il salvataggio locale non è disponibile: verifica il browser.'}</div>
   </section>`;
  }
+
+ /* Calendari 1-24 dicembre: catalogo pubblico, matrice privata con la STESSA
+    struttura plays[concorso][giorno] dei Gratuiti, senza duplicare i dati. */
+ function isAdventContest(c){
+  if(!c||typeof c.id!=='string'||!/^G\d{3,5}$/.test(c.id))return false;
+  if(!/^20\d{2}-12-\d{2}$/.test(String(c.end||'')))return false;
+  const title=upper(c.name||'');
+  return /(?:AVVENTO|ADVENT|CALENDARIO DI NATALE|HOLIDAY VILLAGE|CHRISTMAS COUNTDOWN|XMAS FACTORY|XMAS COUNTDOWN|24 GIORNI)/.test(title);
+ }
+ function adventIsSpecial(c){
+  const rules=upper([c.limits||'',c.how||'',c.notes||''].join(' '));
+  return /(?:GIORNI SELEZIONATI|14 GIORNI|DOPO LA PRIMA VINCITA|DOPO UNA VINCITA|SOLO ALCUNI GIORNI)/.test(rules);
+ }
+ function adventDates(c){
+  const year=String(c.start||c.end||'').slice(0,4);
+  return Array.from({length:24},(_,i)=>year+'-12-'+String(i+1).padStart(2,'0'));
+ }
+ function adventCatalog(){
+  try{return [...(data.freeContests||[]),...(data.freeArchived||[])].filter(isAdventContest)}catch(e){return []}
+ }
+ function adventNumbers(c){
+  const days=adventDates(c),current=dayNow(),valid=days.filter(d=>d>=c.start&&d<=c.end),personCounts=state.people.map(p=>days.filter(d=>playedList(c.id,d).includes(p.id)).length);
+  const done=personCounts.reduce((a,b)=>a+b,0);
+  const toDate=valid.filter(d=>d<=current);
+  const pastPossible=toDate.length*state.people.length;
+  const todayCount=playedList(c.id,current).length;
+  return {days,valid,done,personCounts,pastPossible,todayCount,todayExpected:allowedOn(c,current)?state.people.length:0,totalPossible:valid.length*state.people.length};
+ }
+ function adventMatrix(c){
+  const days=adventDates(c),current=dayNow();
+  const headers=state.people.map(p=>`<th scope="col" title="${esc(p.name)}">${esc(p.name)}</th>`).join('');
+  const rows=days.map(date=>{
+   const allowed=allowedOn(c,date),todayRow=date===current,day=date.slice(8,10),entries=playedList(c.id,date);
+   const cells=state.people.map(p=>{
+    const checked=entries.includes(p.id);
+    const kind=checked?'fp-advent-done':date>current?'fp-advent-future':!allowed?'fp-advent-off':'fp-advent-empty';
+    const label='Giorno '+day+' dicembre, '+p.name+(checked?', partecipazione segnata':', non segnata');
+    return `<td class="${kind}"><input type="checkbox" data-fp-advent-check="1" data-fp-advent-contest="${esc(c.id)}" data-fp-advent-person="${esc(p.id)}" data-fp-advent-day="${esc(date)}" aria-label="${esc(label)}" ${checked?'checked':''} ${allowed?'':'disabled'}></td>`;
+   }).join('');
+   return `<tr class="${todayRow?'fp-advent-today':''}"><th scope="row" class="fp-advent-day">${esc(day)}${todayRow?' <small>oggi</small>':''}</th>${cells}</tr>`;
+  }).join('');
+  return `<div class="fp-advent-helper">Scorri la tabella verso destra per vedere tutti e sei i nomi. <strong>✓</strong> = hai registrato la giocata, casella vuota = non risulta registrata.</div>
+  <div class="fp-advent-scroll" tabindex="0" role="region" aria-label="Giocate dal primo al 24 dicembre per ${esc(c.name)}">
+   <table class="fp-advent-table"><thead><tr><th scope="col" class="fp-advent-day">Dic.</th>${headers}</tr></thead><tbody>${rows}</tbody></table>
+  </div>`;
+ }
+ function adventRuleNote(c){
+  let msg='Spunta soltanto le partecipazioni realmente effettuate. Verifica nel regolamento quante giocate sono ammesse per persona o nucleo familiare.';
+  if(adventIsSpecial(c))msg='ATTENZIONE: per questo concorso non tutti i 24 giorni sono necessariamente giocabili, oppure una vincita può interrompere le giocate. Le 24 righe sono un diario, non 24 giocate obbligatorie. Controlla prima il regolamento.';
+  if(c.limits)msg+=' Limiti riportati: '+c.limits;
+  return `<p class="fp-advent-rule">${esc(msg)}</p>`;
+ }
+ function adventCard(c){
+  const m=adventNumbers(c),special=adventIsSpecial(c),isPast=c.end<dayNow(),isFuture=c.start>dayNow(),progress=Math.max(0,Math.min(100,Math.round(m.done/Math.max(1,m.totalPossible)*100)));
+  const people=state.people.map((p,i)=>`<span class="fp-advent-stat"><b>${esc(p.name)}</b> ${m.personCounts[i]}${special?' spunte':'/24'}</span>`).join('');
+  const summary=special?`${m.done} spunte registrate · giorni validi da verificare`:`${m.done}/${m.totalPossible} caselle spuntate`;
+  const currentLabel=isPast?'Concorso concluso':isFuture?'In partenza':`Oggi: ${m.todayCount}/${m.todayExpected} persone segnate`;
+  const isFav=(typeof favorites!=='undefined'&&favorites.has(c.id));
+  return `<article class="card fp-advent-card" data-fp-advent-card="${esc(c.id)}">
+   <div class="cardtop"><div class="tagrow"><span class="tag green">🎄 Calendario dell’Avvento</span><span class="tag">${esc(formatDate(c.end))}</span></div><div class="cardactions"><button class="hidebtn" type="button" data-hide="${esc(c.id)}">× Non mi interessa</button><button type="button" class="save ${isFav?'saved':''}" data-save="${esc(c.id)}" title="Preferito">${isFav?'★':'☆'}</button></div></div>
+   <div class="littlelabel">${esc(c.brand||'Concorso gratuito')}</div><h3>${esc(c.name)}</h3>
+   <p class="fp-advent-intro">${esc(c.how||'Controlla come partecipare nel regolamento.')}</p>
+   <div class="fp-advent-progress-head"><strong>${esc(summary)}</strong><span>${esc(currentLabel)}</span></div>
+   ${special?'':`<div class="fp-advent-track"><div style="width:${progress}%"></div></div>`}
+   <div class="fp-advent-stats">${people}</div>
+   <details class="fp-advent-details"><summary>🗓️ Apri la tabella dei 24 giorni × 6 persone</summary>${adventRuleNote(c)}${adventMatrix(c)}</details>
+   <div class="cardbottom"><span class="small">${esc(formatDate(c.start))} – ${esc(formatDate(c.end))}${special?' · calendario con eccezioni':''}</span><span class="spacer"></span><button type="button" class="primary" data-open="${esc(c.id)}">Dettagli e regolamento</button></div>
+  </article>`;
+ }
+ function adventToolbar(){
+  const live=adventCatalog().filter(c=>allowedOn(c,dayNow()));
+  const regular=live.filter(c=>!adventIsSpecial(c));
+  const n=regular.reduce((sum,c)=>sum+playedList(c.id,dayNow()).length,0);
+  const names=state.people.map((p,i)=>`<label class="fp-name-input">${i===0?'Tu':'Familiare '+i}<input type="text" data-fp-name="${esc(p.id)}" maxlength="42" value="${esc(p.name)}" autocomplete="off" required></label>`).join('');
+  return `<section class="fp-toolbar fp-advent-toolbar">
+   <div class="fp-toolbar-title"><div><strong>🎄 Calendari dell’Avvento · 1–24 dicembre</strong><p>Una tabella per concorso: 24 giorni per 6 persone. Le spunte sono indipendenti e rimangono salvate nei Gratuiti.</p></div><span class="fp-counter">${n}/${regular.length*state.people.length} spunte oggi · ${live.length} calendari in corso</span></div>
+   <p class="fp-note">Il conteggio odierno esclude i calendari che hanno giorni selezionati o si interrompono dopo una vincita. La tabella mostra comunque tutti i 24 giorni, ma non garantisce che ogni giornata sia giocabile.</p>
+   <details class="fp-settings"><summary>⚙️ Imposta i nomi dei 6 partecipanti ${state.configured?'':'(da configurare)'}</summary><div class="fp-name-grid">${names}</div><button type="button" class="fp-small-button fp-save" data-fp-save-names="1">Salva i nominativi</button><p class="fp-note">Nomi e spunte restano sul dispositivo: non sono pubblicati nel catalogo online.</p></details>
+   <div class="fp-date-row"><button type="button" class="fp-small-button" data-fp-export="1">⬇️ Esporta registro e preferenze</button><button type="button" class="fp-small-button" data-fp-import="1">⬆️ Importa backup</button></div>
+  </section>`;
+ }
+
  function refreshVisible(){
   const blocks=[...document.querySelectorAll('[data-fp-card]')].map(x=>({old:x,cid:x.getAttribute('data-fp-card'),open:x.querySelector('details')?.open||false}));
   blocks.forEach(({old,cid,open})=>{
@@ -115,17 +198,25 @@
    old.replaceWith(replacement);
    const details=replacement.querySelector('details');if(details)details.open=open;
   });
+  const grids=[...document.querySelectorAll('[data-fp-advent-card]')].map(x=>({old:x,cid:x.getAttribute('data-fp-advent-card'),open:x.querySelector('.fp-advent-details')?.open||false,left:x.querySelector('.fp-advent-scroll')?.scrollLeft||0,top:x.querySelector('.fp-advent-scroll')?.scrollTop||0}));
+  grids.forEach(({old,cid,open,left,top})=>{
+   const c=contestById(cid);if(!c)return;
+   const temp=document.createElement('div');temp.innerHTML=adventCard(c);const replacement=temp.firstElementChild;
+   old.replaceWith(replacement);
+   const details=replacement.querySelector('.fp-advent-details');if(details)details.open=open;
+   const scroller=replacement.querySelector('.fp-advent-scroll');if(scroller){scroller.scrollLeft=left;scroller.scrollTop=top;}
+  });
   const modal=document.querySelector('[data-fp-detail]');
   if(modal){const c=contestById(modal.getAttribute('data-fp-detail'));if(c){const opened=modal.querySelector('.fp-history')?.open;const temp=document.createElement('div');temp.innerHTML=detail(c);const replacement=temp.firstElementChild;modal.replaceWith(replacement);if(opened)replacement.querySelector('.fp-history').open=true;}}
-  const tb=document.getElementById('fpToolbar');if(tb&&!tb.hidden)tb.innerHTML=toolbar();
+  const tb=document.getElementById('fpToolbar');if(tb&&!tb.hidden)tb.innerHTML=tb.dataset.fpView==='avvento'?adventToolbar():toolbar();
  }
- function mark(cid,pid,checked){
+ function mark(cid,pid,checked,date=selectedDay){
   if(!/^G\d{3,5}$/.test(cid)||!IDS.includes(pid))return;
-  const c=contestById(cid);if(!c||!allowedOn(c,selectedDay))return;
-  const next=cleanState(state),entries=new Set((next.plays[cid]||{})[selectedDay]||[]);
+  const c=contestById(cid);if(!c||!allowedOn(c,date))return;
+  const next=cleanState(state),entries=new Set((next.plays[cid]||{})[date]||[]);
   if(checked)entries.add(pid);else entries.delete(pid);
   if(!next.plays[cid])next.plays[cid]={};
-  if(entries.size)next.plays[cid][selectedDay]=[...entries];else delete next.plays[cid][selectedDay];
+  if(entries.size)next.plays[cid][date]=[...entries];else delete next.plays[cid][date];
   if(!Object.keys(next.plays[cid]).length)delete next.plays[cid];
   if(persist(next))refreshVisible();
  }
@@ -158,12 +249,16 @@
 .fp-history{border-top:1px solid #d5e5d7;padding-top:10px;margin-top:16px;font-size:12px}.fp-history summary,.fp-settings summary{font-weight:750;color:#285a3e;cursor:pointer}.fp-history-row{display:grid;grid-template-columns:95px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid #e0e9e1;color:#395849}.fp-history-row span:last-child{overflow-wrap:anywhere}
 .fp-settings{border:1px solid #dae8dc;background:white;border-radius:12px;padding:12px;margin:14px 0}.fp-name-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.fp-name-input{font-size:12px;font-weight:700;color:#43634e}.fp-name-input input{width:100%;min-width:0;box-sizing:border-box;margin-top:4px;padding:10px;border:1px solid #bfcebf;border-radius:9px;font:inherit;font-weight:500}.fp-save{background:#235e40!important;color:#fff!important}
 @media(max-width:480px){.fp-toolbar{padding:12px}.fp-card{padding:9px}.fp-ticks{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.fp-person{padding:7px 5px;gap:6px}.fp-person strong{font-size:12px}.fp-name-grid{grid-template-columns:1fr}.fp-counter{white-space:normal}}
+
+.fp-advent-toolbar{background:#f9fbf5}.fp-advent-card{min-width:0}.fp-advent-intro{font-size:13px;color:#516c5a;line-height:1.55}.fp-advent-progress-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12px;padding:8px 0}.fp-advent-progress-head strong{font-size:13px;color:#285d40}.fp-advent-progress-head span{color:#607862}.fp-advent-track{width:100%;height:8px;overflow:hidden;background:#e4e9e3;border-radius:10px}.fp-advent-track>div{height:100%;background:#368457;border-radius:10px}.fp-advent-stats{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}.fp-advent-stat{font-size:11px;color:#32513d;border:1px solid #d5e7d6;border-radius:9px;padding:5px 7px;background:#f6faf5}.fp-advent-details{margin:12px 0;border:1px solid #d9e7da;border-radius:12px;padding:12px;background:#f8fbf8}.fp-advent-details summary{cursor:pointer;font-size:13px;font-weight:750;color:#285a3f}.fp-advent-rule{font-size:12px;color:#6b582c;border:1px solid #e8ddb8;background:#fffbef;padding:9px;border-radius:9px;line-height:1.55}.fp-advent-helper{font-size:11px;color:#536e5c;padding:8px 0;line-height:1.5}.fp-advent-scroll{border:1px solid #d4dfd4;border-radius:10px;overflow:auto;max-height:65vh;max-width:100%;overscroll-behavior:contain}.fp-advent-table{border-collapse:separate;border-spacing:0;min-width:628px;width:100%;font-size:12px;text-align:center}.fp-advent-table th,.fp-advent-table td{border-bottom:1px solid #edf2eb;border-right:1px solid #edf2eb;padding:4px 3px;height:40px;min-width:77px;box-sizing:border-box}.fp-advent-table thead th{position:sticky;top:0;background:#eaf3ea;z-index:2;max-width:105px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#2e5b3e;font-weight:750}.fp-advent-table th.fp-advent-day{min-width:70px;width:70px;position:sticky;left:0;z-index:1;background:#f5f8f3;font-weight:800;font-variant-numeric:tabular-nums}.fp-advent-table thead th.fp-advent-day{z-index:3;top:0;background:#e1eee0}.fp-advent-table tr.fp-advent-today th.fp-advent-day{background:#d7eee0;color:#245a3a}.fp-advent-table th.fp-advent-day small{display:block;font-size:9px;font-weight:700}.fp-advent-table tr.fp-advent-today td{box-shadow:inset 0 0 0 1px #b5d8bb}.fp-advent-table td.fp-advent-done{background:#e5f5e9}.fp-advent-table td.fp-advent-future{background:#f4f4f4}.fp-advent-table td.fp-advent-off{background:#f8f5f0}.fp-advent-table td input[type=checkbox]{width:24px;height:24px;margin:4px;accent-color:#24804f;cursor:pointer}.fp-advent-table td input:disabled{opacity:.33;cursor:not-allowed}.fp-advent-table td input:focus-visible{outline:2px solid #18794e;outline-offset:3px}
+@media(max-width:510px){.fp-advent-details{padding:9px}.fp-advent-table{min-width:595px}.fp-advent-table th,.fp-advent-table td{min-width:74px}}
 @media print{.fp-toolbar,.fp-ticks,.fp-settings,.fp-card{display:none!important}}`;
   document.head.appendChild(st);
  }
  function init(){injectCSS();document.addEventListener('change',event=>{
    const el=event.target;
-   if(el?.matches?.('[data-fp-check]'))mark(el.dataset.fpContest,el.dataset.fpPerson,el.checked);
+   if(el?.matches?.('[data-fp-advent-check]'))mark(el.dataset.fpAdventContest,el.dataset.fpAdventPerson,el.checked,el.dataset.fpAdventDay);
+   else if(el?.matches?.('[data-fp-check]'))mark(el.dataset.fpContest,el.dataset.fpPerson,el.checked);
    else if(el?.matches?.('[data-fp-day]'))setDay(el.value);
   });
   document.addEventListener('click',event=>{
@@ -175,6 +270,6 @@
   });
   window.addEventListener('storage',event=>{if(event.key===KEY){try{state=cleanState(JSON.parse(event.newValue||'null'));refreshVisible()}catch(e){}}});
  }
- window.FreePlayTracker={toolbar,card,detail,exportData,importData,refreshVisible,getState:()=>exportData(),setDay};
+ window.FreePlayTracker={toolbar,card,detail,adventCard,adventToolbar,isAdventContest,adventCatalog,adventNumbers,exportData,importData,refreshVisible,getState:()=>exportData(),setDay};
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
