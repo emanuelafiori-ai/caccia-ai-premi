@@ -1,7 +1,7 @@
 {
   "kind": "acquista-vinci-masterlist",
   "schema": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "sourceName": "Master_List_Concorsista_PRO_2026-12-02_DICEMBRE.xlsx",
   "contests": [
     {
@@ -19,50 +19,11 @@
       "limits": "Massimo 1 partecipazione al concorso per persona.",
       "keep": "Scontrino originale + eventuali EAN.",
       "source": "https://www.colgate.it/special-offers/cashbackhomecare2",
-      "notes": "Esiste anche una meccanica cashback separata: in tabella è riportato solo il concorso a sorte.",
-      "verified": "2026-10-18",
+      "notes": "Esiste anche una meccanica cashback separata: in tabella è riportato solo il concorso a sorte. Verifica 04/12: acquisti conclusi 02/12; caricamento entro 3 giorni dall'acquisto.",
+      "verified": "2026-12-04",
       "id": "C038",
-      "origin": "20/11/2026"
-    },
-    {
-      "category": "Petfood",
-      "name": "ADOC - Vivi, Proteggi e Vinci il Blu",
-      "products": "Prodotti petfood ADOC per cane e gatto.",
-      "qty": "3 prodotti nello stesso documento",
-      "where": "GDO aderente, e-commerce e Amazon con documento fiscale italiano.",
-      "start": "2026-10-05",
-      "end": "2026-12-03",
-      "prize": "30 speaker JBL Clip 5, 25 Kodak Printomatic Plus e 5 Garmin Instinct 3 instant; 3 casse di Spumante degli Abissi finali.",
-      "kind": "Instant win giornaliero + finale",
-      "how": "Registrazione e upload dello scontrino; se non parlante allegare anche foto dei prodotti.",
-      "site": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-adoc/",
-      "limits": "Massimo 1 premio per partecipante in tutta la manifestazione.",
-      "keep": "Scontrino originale fino al 31/05/2027.",
-      "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-adoc/",
-      "notes": "RADAR PRE-SOLDISSIMI: nessun thread dedicato ADOC 2026 emerso dalla ricerca esatta.",
-      "verified": "2026-10-18",
-      "id": "C039",
-      "origin": "20/11/2026"
-    },
-    {
-      "category": "Formaggini / bambini",
-      "name": "Crema Bel Paese - Piccoli esploratori crescono",
-      "products": "Crema Bel Paese 168 g; Formaggini Bel Paese 175 g; Senza Lattosio 140 g.",
-      "qty": "2 confezioni nello stesso documento",
-      "where": "Punti vendita fisici e online GDO; marketplace esclusi.",
-      "start": "2026-08-24",
-      "end": "2026-12-03",
-      "prize": "1.500 kit Jurassic World con zaino e borraccia instant + viaggio finale a Orlando per massimo 4 persone.",
-      "kind": "Instant win + finale",
-      "how": "Accesso al Galbani Club e caricamento del documento.",
-      "site": "https://www.galbani.it/le-promozioni-e-i-concorsi-galbani/i-concorsi",
-      "limits": "Un documento = una giocata; massimo un premio instant.",
-      "keep": "Documento originale fino al 15/02/2027.",
-      "source": "https://www.galbani.it/le-promozioni-e-i-concorsi-galbani/i-concorsi",
-      "notes": "EAN riportati nel foglio Prodotti ed EAN.",
-      "verified": "2026-11-05",
-      "id": "C040",
-      "origin": "20/11/2026"
+      "origin": "20/11/2026",
+      "playEnd": "2026-12-05"
     },
     {
       "category": "Surgelati / snack salati",
@@ -2404,6 +2365,26 @@
       "notes": "FONTE SECONDARIA: il sito P&G Per Te generale non mostra ancora regolamento specifico del concorso; verificare prima di acquistare.",
       "verified": "2026-12-02",
       "origin": "2026-12-02"
+    },
+    {
+      "id": "C158",
+      "category": "Cura persona / Tigotà",
+      "name": "Essity + Tigotà - Gioca con noi e vinci 2026",
+      "products": "Tempo, TENA, Demak'Up e Nuvenia; multipack e bipack valgono come un prodotto.",
+      "qty": "3 prodotti sullo stesso scontrino",
+      "where": "Negozi fisici Tigotà aderenti",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "prize": "1.300 gift card Tigotà da 25 euro",
+      "kind": "Estrazione finale",
+      "how": "Registrazione e inserimento dati scontrino sul sito",
+      "site": "https://www.giocaconnoievinci.it/",
+      "limits": "Non cumulabile con altre iniziative Essity sugli stessi prodotti",
+      "keep": "Scontrino originale e EAN",
+      "source": "https://www.giocaconnoievinci.it/assets/pdf/regolamento.pdf",
+      "notes": "Regolamento verificato 04/12; distinto da C097.",
+      "verified": "2026-12-04",
+      "origin": "2026-12-04"
     }
   ],
   "archived": [
@@ -3248,6 +3229,46 @@
       "notes": "Barrette singole non valide.",
       "verified": "2026-11-05",
       "id": "C037",
+      "origin": "20/11/2026"
+    },
+    {
+      "category": "Petfood",
+      "name": "ADOC - Vivi, Proteggi e Vinci il Blu",
+      "products": "Prodotti petfood ADOC per cane e gatto.",
+      "qty": "3 prodotti nello stesso documento",
+      "where": "GDO aderente, e-commerce e Amazon con documento fiscale italiano.",
+      "start": "2026-10-05",
+      "end": "2026-12-03",
+      "prize": "30 speaker JBL Clip 5, 25 Kodak Printomatic Plus e 5 Garmin Instinct 3 instant; 3 casse di Spumante degli Abissi finali.",
+      "kind": "Instant win giornaliero + finale",
+      "how": "Registrazione e upload dello scontrino; se non parlante allegare anche foto dei prodotti.",
+      "site": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-adoc/",
+      "limits": "Massimo 1 premio per partecipante in tutta la manifestazione.",
+      "keep": "Scontrino originale fino al 31/05/2027.",
+      "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-adoc/",
+      "notes": "RADAR PRE-SOLDISSIMI: nessun thread dedicato ADOC 2026 emerso dalla ricerca esatta. Regolamento ricontrollato 04/12: partecipazione terminata 03/12; convalida vincite entro 08/12.",
+      "verified": "2026-12-04",
+      "id": "C039",
+      "origin": "20/11/2026"
+    },
+    {
+      "category": "Formaggini / bambini",
+      "name": "Crema Bel Paese - Piccoli esploratori crescono",
+      "products": "Crema Bel Paese 168 g; Formaggini Bel Paese 175 g; Senza Lattosio 140 g.",
+      "qty": "2 confezioni nello stesso documento",
+      "where": "Punti vendita fisici e online GDO; marketplace esclusi.",
+      "start": "2026-08-24",
+      "end": "2026-12-03",
+      "prize": "1.500 kit Jurassic World con zaino e borraccia instant + viaggio finale a Orlando per massimo 4 persone.",
+      "kind": "Instant win + finale",
+      "how": "Accesso al Galbani Club e caricamento del documento.",
+      "site": "https://www.galbani.it/le-promozioni-e-i-concorsi-galbani/i-concorsi",
+      "limits": "Un documento = una giocata; massimo un premio instant.",
+      "keep": "Documento originale fino al 15/02/2027.",
+      "source": "https://www.galbani.it/le-promozioni-e-i-concorsi-galbani/i-concorsi",
+      "notes": "EAN riportati nel foglio Prodotti ed EAN. Regolamento ricontrollato 04/12: giocate terminate 03/12 alle 22.",
+      "verified": "2026-12-04",
+      "id": "C040",
       "origin": "20/11/2026"
     }
   ],
@@ -5639,25 +5660,6 @@
       "verification": "sito promotore / fonte mista"
     },
     {
-      "id": "G012",
-      "brand": "Brimi",
-      "name": "Dicci cosa pensi di Brimi",
-      "start": "2026-11-02",
-      "end": "2026-12-02",
-      "timeLimit": "Non indicata",
-      "prize": "10 buoni acquisto da 100 euro",
-      "kind": "Questionario / estrazione",
-      "how": "Completare sondaggio online e inserire dati richiesti",
-      "limits": "1 partecipazione per soggetto, salvo diverse disposizioni del PDF",
-      "where": "Italia, maggiorenni residenti",
-      "site": "https://survey.brimi.it/",
-      "source": "https://survey.brimi.it/wp-content/uploads/2026/10/REGOLAMENTO-BRIMI-CONCORSO-2.pdf",
-      "soldissimi": "Da controllare",
-      "notes": "Il regolamento chiarisce espressamente che non e necessario comprare Brimi.",
-      "verified": "2026-11-29",
-      "verification": "sito promotore / fonte mista"
-    },
-    {
       "id": "G013",
       "brand": "Chiquita",
       "name": "Yellow Holidays 2026",
@@ -5998,6 +6000,25 @@
       "notes": "FONTE SECONDARIA: regolamento 2026 non leggibile nel controllo; controllare sito prima di giocare.",
       "verified": "2026-12-02",
       "verification": "Soltanto fonti secondarie"
+    },
+    {
+      "id": "G031",
+      "brand": "Perles & Co",
+      "name": "Calendario dell'Avvento 2026",
+      "start": "2026-12-01",
+      "end": "2026-12-24",
+      "timeLimit": "23:59 ora di Parigi",
+      "prize": "75 premi: materiali creativi, kit e buoni regalo fino a 150 euro",
+      "kind": "Estrazione giornaliera gratuita",
+      "how": "Aprire la casella del giorno e confermare la partecipazione",
+      "limits": "Una partecipazione al giorno per persona maggiorenne",
+      "where": "Italia ammessa",
+      "site": "https://www.perlesandco.com/jeu-concours/14-concours.html",
+      "source": "https://www.perlesandco.com/jeu-concours/14-concours.html",
+      "soldissimi": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms/21007172-perles-co-scade-24-dicembre",
+      "notes": "Regolamento e Soldissimi verificati 04/12.",
+      "verified": "2026-12-04",
+      "verification": "Regolamento ufficiale + Soldissimi"
     }
   ],
   "freeRadar": [
@@ -6279,8 +6300,28 @@
       "notes": "SENZA acquisto, ma richiede presenza fisica nel centro. Non escludere per distanza.",
       "verified": "2026-11-29",
       "verification": "sito promotore / fonte mista"
+    },
+    {
+      "id": "G012",
+      "brand": "Brimi",
+      "name": "Dicci cosa pensi di Brimi",
+      "start": "2026-11-02",
+      "end": "2026-12-02",
+      "timeLimit": "Non indicata",
+      "prize": "10 buoni acquisto da 100 euro",
+      "kind": "Questionario / estrazione",
+      "how": "Completare sondaggio online e inserire dati richiesti",
+      "limits": "1 partecipazione per soggetto, salvo diverse disposizioni del PDF",
+      "where": "Italia, maggiorenni residenti",
+      "site": "https://survey.brimi.it/",
+      "source": "https://survey.brimi.it/wp-content/uploads/2026/10/REGOLAMENTO-BRIMI-CONCORSO-2.pdf",
+      "soldissimi": "Da controllare",
+      "notes": "Il regolamento chiarisce espressamente che non e necessario comprare Brimi. Regolamento ricontrollato 04/12: partecipazioni terminate 02/12.",
+      "verified": "2026-12-04",
+      "verification": "sito promotore / fonte mista"
     }
   ],
-  "checkedAt": "2026-12-02",
-  "revision": "2026-12-02T10:11:21+00:00"
+  "checkedAt": "2026-12-04",
+  "revision": "2026-12-04T12:41:00Z",
+  "checkScope": "Recupero straordinario parziale: due nuove schede, tre archiviazioni, una fase solo gioco. Excel/Page non sincronizzati."
 }
