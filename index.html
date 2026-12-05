@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#15372e">
 <meta name="description" content="La tua master list Acquista e Vinci, facile da consultare al supermercato.">
 <link rel="manifest" href="./manifest.webmanifest">
-<title>Caccia ai Premi | Master List mobile v2.4</title>
+<title>Caccia ai Premi | Master List mobile v2.5</title>
 <style>
 :root{--bg:#f6f7f3;--card:#fff;--ink:#19352d;--muted:#64736d;--main:#175a46;--mainlight:#e1f0e9;--gold:#efbd66;--goldbg:#fff0d0;--line:#dfe6df;--danger:#a74941;--shadow:0 12px 34px rgba(24,54,42,.085)}
 *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font:15px/1.48 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
@@ -47,7 +47,7 @@ details.notice{display:block} details.notice summary{display:flex;justify-conten
 <body>
 <header><div class="wrap">
 <div class="headrow"><div class="brand"><div class="logo" aria-hidden="true">&#127942;</div><div><span class="labeltiny">La tua guida da supermercato</span><h1>Caccia ai Premi</h1><p class="subtitle">Acquista e Vinci, concorsi gratuiti e Radar sempre a portata di mano.</p></div></div>
-<div class="version"><span>DATI DELLA MASTER LIST</span><b id="updatedLabel">24/11/2026</b><span>Versione 2.4 · filtro insegne corretto</span></div></div>
+<div class="version"><span>DATI DELLA MASTER LIST</span><b id="updatedLabel">24/11/2026</b><span>Versione 2.5 · concorsi e segnalazioni per insegna</span></div></div>
 <div class="statusbar"><div class="stat"><strong id="activeN">--</strong><span>Nei termini*</span></div><div class="stat"><strong id="soonN">--</strong><span>Entro 7 giorni</span></div><div class="stat"><strong id="favN">0</strong><span>Salvati</span></div><div class="stat"><strong id="gameN">0</strong><span>Solo gioco</span></div></div>
 </div></header>
 <main class="wrap">
@@ -119,22 +119,29 @@ function whereClass(where,store){
 function dedicatedStoreCount(store){
  return data.contests.filter(c=>!isHidden(c)&&isBuyable(c)&&whereClass(c.where,store)==='direct').length;
 }
+function pendingForStore(store){
+ if(!store)return [];
+ const target=' '+norm(store)+' ';
+ return (data.pending||[]).filter(c=>{
+  const named=' '+norm([c.name,c.where].join(' '))+' ';
+  return named.includes(target)&&(!c.start||c.start<=today())&&(!c.end||c.end>=today());
+ });
+}
 function updateStoreAvailability(){
  const selector=$('store');
  [...selector.options].forEach(opt=>{
   if(!opt.value)return;
-  const n=dedicatedStoreCount(opt.value),label=opt.value==='Tigota'?'Tigotà':opt.value;
-  opt.textContent=label+' ('+n+')';
+  const n=dedicatedStoreCount(opt.value),p=pendingForStore(opt.value).length,label=opt.value==='Tigota'?'Tigotà':opt.value;
+  opt.textContent=label+' ('+n+(p?' + '+p+' da verificare':'')+')';
  });
  const chosen=selector.value;
  if(!chosen){
   $('storeHint').innerHTML='Quando scegli un\'insegna, compaiono <b>soltanto i concorsi che la nominano esplicitamente</b> tra i punti vendita ammessi. Le campagne nazionali non dedicate restano in «Tutti i negozi».';
   return;
  }
- const n=dedicatedStoreCount(chosen),label=chosen==='Tigota'?'Tigotà':chosen;
- $('storeHint').textContent=n===0
-  ?'Nella Master List non risultano concorsi dedicati ancora acquistabili per '+label+'. Controlla anche «Tutti i negozi» per le iniziative nazionali che potrebbero essere valide da '+label+'.'
-  :label+': '+n+' '+(n===1?'concorso dedicato':'concorsi dedicati')+' ancora acquistabili. Le campagne nazionali generiche sono visibili soltanto in «Tutti i negozi».';
+ const n=dedicatedStoreCount(chosen),p=pendingForStore(chosen).length,label=chosen==='Tigota'?'Tigotà':chosen;
+ $('storeHint').textContent=label+': '+n+' schede dedicate pubblicate'+(p?' + '+p+' segnalazioni da verificare, mostrate separatamente sotto i risultati. NON effettuare acquisti per le segnalazioni senza aver consultato il regolamento ufficiale.':'.')+' Le campagne nazionali generiche restano in «Tutti i negozi».';
+
 }
 function isHidden(c){return !!(c&&hidden.has(c.id))}
 function hiddenReason(c){return hidden.has(c.id)?'Nascosto da te':''}
@@ -245,7 +252,19 @@ function render(){countStats();if(tab==='scontrini'){window.ReceiptsApp?.render(
    ?`Nella Master List del ${prettyDate(data.updated)} non risultano concorsi dedicati ancora acquistabili per ${chosenStore}. Per le offerte nazionali consulta «Tutti i negozi».`
    :chosenStore ?'Le promozioni dedicate non soddisfano gli altri filtri. Prova a cancellare la ricerca e a scegliere «Nei termini».':tab==='nascosti'?'I concorsi nascosti ricompariranno qui, con un pulsante per ripristinarli.':tab==='gioco'?'I concorsi con acquisti chiusi ma giocata ancora aperta compariranno qui.':'Prova un altro prodotto, negozio o intervallo di date.';
   content=total?cs.slice(0,shown).map(c=>isFreeContest(c)?freeCard(c):rowCard(c)).join(''):empty(emptyTitle,emptyDesc);
-  $('resultsTitle').textContent=titles[tab];$('resultNote').textContent=tab==='nascosti'?`${total} concorsi esclusi dalla tua vista`:tab==='concorsi'&&chosenStore?`${total} concorsi dedicati a questa insegna`:`${total} risultati ${tab==='concorsi'?'sulle '+data.contests.filter(c=>!isHidden(c)&&isBuyable(c)).length+' schede acquistabili':''}`;
+  let underReview=0;
+  if(tab==='concorsi'&&chosenStore){
+   let watch=pendingForStore(chosenStore).filter(c=>!q||norm([c.name,c.products,c.prize,c.notes,c.source].join(' ')).includes(q));
+   const lim=$('deadline').value;
+   if(lim)watch=watch.filter(c=>!!c.end&&c.end<=lim);
+   if(quick==='7'||quick==='30')watch=watch.filter(c=>diffDays(c.end)>=0&&diffDays(c.end)<=(quick==='7'?7:30));
+   underReview=watch.length;
+   if(underReview){
+    content+='<div style="grid-column:1/-1;margin:14px 0 2px;padding:12px 0;border-top:2px solid #d6e0d9"><strong>🔍 Segnalazioni per questa insegna DA VERIFICARE ('+underReview+')</strong><p class="small">Queste campagne sono segnalate per l’insegna ma non hanno ancora un regolamento 2026 verificato. Non sono concorsi confermati e non sono comprese nel numero delle schede attive.</p></div>';
+    content+=watch.map(c=>'<article class="card"><div class="tagrow"><span class="tag urgent">Regolamento da verificare</span>'+(c.end?'<span class="tag">Termine segnalato: '+escapeHTML(prettyDate(c.end))+'</span>':'')+'</div><h3>'+escapeHTML(c.name)+'</h3><div class="littlelabel">Requisiti segnalati</div><p>'+escapeHTML(c.products||'Ancora da verificare')+'</p><div class="littlelabel">Premi segnalati</div><p class="prize">'+escapeHTML(c.prize||'Ancora da verificare')+'</p><div class="littlelabel">Perché non è ancora confermato</div><p>'+escapeHTML(c.notes||'Il regolamento ufficiale non è stato ancora acquisito')+'</p><div class="cardbottom"><span class="spacer"></span>'+(safeUrl(c.source)?'<a class="secondary" target="_blank" rel="noopener" href="'+escapeHTML(safeUrl(c.source))+'">Leggi la segnalazione</a>':'')+'</div></article>').join('');
+   }
+  }
+  $('resultsTitle').textContent=titles[tab];$('resultNote').textContent=tab==='nascosti'?`${total} concorsi esclusi dalla tua vista`:tab==='concorsi'&&chosenStore?`${total} schede dedicate${underReview?' + '+underReview+' segnalazioni da verificare':''}`:`${total} risultati ${tab==='concorsi'?'sulle '+data.contests.filter(c=>!isHidden(c)&&isBuyable(c)).length+' schede acquistabili':''}`;
  }else if(tab==='prodotti'){
   const cm=dmaps();let ps=data.products.filter(p=>{
    const c=cm.get(p.contestId);return !!c && data.contests.some(item=>item.id===c.id) && isBuyable(c) && !isHidden(c) && (!q||norm(p.contest+' '+p.product+' '+p.format+' '+p.note).includes(q));
@@ -338,7 +357,7 @@ function init(){const selector=$('store');selector.innerHTML='<option value="">T
  $('checkUpdates').addEventListener('click',()=>checkForUpdates(false));
  $('restore').addEventListener('click',()=>{if(confirm('Ripristinare i dati inclusi in questa versione ('+prettyDate(BOOT.updated)+')? Preferiti, concorsi nascosti e appunti restano invariati.')){data=BOOT;try{localStorage.removeItem('premi_dataset_v1')}catch(e){}render()}});
  if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')){
-  navigator.serviceWorker.addEventListener('controllerchange',()=>{try{if(!sessionStorage.getItem('premi_sw_v24_reloaded')){sessionStorage.setItem('premi_sw_v24_reloaded','1');location.reload()}}catch(e){}});
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{try{if(!sessionStorage.getItem('premi_sw_v25_reloaded')){sessionStorage.setItem('premi_sw_v25_reloaded','1');location.reload()}}catch(e){}});
   navigator.serviceWorker.register('./sw.js').then(reg=>reg.update().catch(()=>{})).catch(()=>{});
  }
  render();checkForUpdates(true);}
