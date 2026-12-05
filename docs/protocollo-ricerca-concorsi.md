@@ -1,5 +1,5 @@
 # Caccia ai Premi — Protocollo di ricerca e controllo fonti
-Versione 3.0 — 5 dicembre 2026. Si applica ai monitoraggi della Master List e alle ricognizioni manuali.
+Versione 3.1 — 5 dicembre 2026. Si applica ai monitoraggi della Master List e alle ricognizioni manuali.
 
 ## Problema che il protocollo corregge
 Il concorso Dove "Una festa per le tue ascelle", pubblicato il 15/07/2026 su https://www.dimmicosacerchi.it/concorso-dove.html e valido dal 13/07 al 30/09/2026, era assente anche dallo storico: cercare solo i nuovi post o poche parole chiave non basta. Fonti ufficiali: https://doveunafestaperleascelle.it/ e https://doveunafestaperleascelle.it/regolamento.pdf . Questo Dove **non è** il distinto Dove+Tigotà dicembre 2026.
@@ -41,5 +41,5 @@ Il JSON può includere campi aggiuntivi senza alterare lo schema=1. Non modifica
 - Dove Tigotà dicembre 2026 (segnalazione da verificare) rimane distinto da Dove "Una festa per le tue ascelle".
 - Un calendario dell'Avvento non viene duplicato nei gratuiti normali; le spunte familiari non cambiano.
 - La lista Acquista e Vinci, Gratuiti, Calendari, Radar esclusivo, Da verificare, Storico e prodotti mantiene ID e campi esistenti.
-- Il filtro per insegna è ristretto ai concorsi dedicati: non equivale a tutti i concorsi GDO giocabili in quella insegna.
+- Il filtro per insegna della PWA v2.3 visualizza PRIMA i concorsi dedicati, poi i nazionali POTENZIALMENTE compatibili con il canale commerciale. Una classificazione «potenziale» non attesta che il singolo negozio sia aderente: occorre controllare il regolamento, l'effettiva disponibilita' dei prodotti e i documenti validi. Un concorso nazionale non va duplicato per ogni catena e un concorso archiviato non va rimesso fra gli attivi perche' teoricamente valido da Tigotà.
 - Per ogni controllo comunicare elenco fonti realmente visitate, nuove schede, scaduti, lacune e SHA pubblicato.
