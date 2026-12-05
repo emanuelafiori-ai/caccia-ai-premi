@@ -2,7 +2,7 @@
   "kind": "acquista-vinci-masterlist",
   "schema": 1,
   "updated": "2026-12-05",
-  "sourceName": "Master List 02/12 con aggiornamenti 04/12 e controllo mirato Tigotà 05/12/2026",
+  "sourceName": "Master List 02/12 con aggiornamenti 04/12 e controllo mirato Tigotà 05/12/2026 | recupero Dove luglio-settembre da verifica multi-fonte 05/12",
   "contests": [
     {
       "category": "Cura casa",
@@ -3314,6 +3314,28 @@
       "verified": "2026-12-04",
       "id": "C040",
       "origin": "20/11/2026"
+    },
+    {
+      "category": "Cura della persona / deodoranti",
+      "name": "Dove - Una festa per le tue ascelle (Carnevale di Rio de Janeiro 2026)",
+      "products": "Deodoranti Dove in commercio nei negozi fisici aderenti con materiale promozionale oppure canali e-commerce ammessi.",
+      "qty": "Almeno 5 euro di deodoranti Dove, al netto degli sconti, in un unico documento d'acquisto parlante.",
+      "where": "Italia e Repubblica di San Marino; supermercati, ipermercati, drugstore aderenti e commercio online con consegna in Italia e fatturazione da impresa italiana (compreso canale Amazon Dove).",
+      "start": "2026-07-13",
+      "end": "2026-09-30",
+      "prize": "4 viaggi per 1 persona a Rio de Janeiro per il Carnevale (4-11/02/2027); estrazione finale entro 31/10/2026, 12 riserve.",
+      "kind": "Estrazione finale",
+      "how": "Registrarsi su doveunafestaperleascelle.it durante il concorso, inserire dati personali e data, ora, numero e importo totale dello scontrino; caricare foto/scansione documento entro 10 MB.",
+      "site": "https://doveunafestaperleascelle.it/",
+      "limits": "Una partecipazione per documento d'acquisto; si possono utilizzare più documenti differenti. Lo stesso documento non può essere usato da persone diverse.",
+      "keep": "Conservare documento originale almeno 180 giorni dopo il termine; in caso di vincita può essere richiesto dalla segreteria.",
+      "source": "https://doveunafestaperleascelle.it/regolamento.pdf",
+      "notes": "RECUPERO STORICO 05/12/2026 da articolo pubblicato 15/07/2026: https://www.dimmicosacerchi.it/concorso-dove.html . In precedenza assente dalla Master List. Non confondere con concorso DOVE+Tigotà dicembre 2026 (R11 in Da verificare). Regolamento ufficiale dell'edizione luglio-settembre 2026 verificato.",
+      "verified": "2026-12-05",
+      "id": "C161",
+      "origin": "recupero-storico 2026-12-05",
+      "status": "scaduto",
+      "reviewEvidence": "Regolamento primario pubblicato sul sito del concorso, 6 pagine."
     }
   ],
   "products": [
@@ -6243,8 +6265,8 @@
     }
   ],
   "checkedAt": "2026-12-05",
-  "revision": "2026-12-05T20:34:57.712Z",
-  "checkScope": "Controllo mirato Tigotà e siti Vincimi, Tentalafortuna, DimmiCosaCerchi, giocaconnoievinci, Soldissimi: +2 schede attive (una premio certo), +2 radar; regolamenti ufficiali 2026 di Finish/Dove/Air Wick/Head&Shoulders NON verificati. Non e' un controllo generale di tutti i concorsi. Excel/Page da riconciliare. | Riclassificazione Radar 05/12: 7+18 segnalazioni migrate a pending/freePending; inserita 1 scoperta gratuita dal sito Pro Loco Pienza verificata su fonti primarie e ricerca mirata nei portali; NON è un controllo esaustivo di tutti i nuovi concorsi italiani.",
+  "revision": "2026-12-05T20:40:46.377Z",
+  "checkScope": "Controllo mirato Tigotà e siti Vincimi, Tentalafortuna, DimmiCosaCerchi, giocaconnoievinci, Soldissimi: +2 schede attive (una premio certo), +2 radar; regolamenti ufficiali 2026 di Finish/Dove/Air Wick/Head&Shoulders NON verificati. Non e' un controllo generale di tutti i concorsi. Excel/Page da riconciliare. | Riclassificazione Radar 05/12: 7+18 segnalazioni migrate a pending/freePending; inserita 1 scoperta gratuita dal sito Pro Loco Pienza verificata su fonti primarie e ricerca mirata nei portali; NON è un controllo esaustivo di tutti i nuovi concorsi italiani. | Verifica puntuale 05/12: recupero storico Dove 'Una festa per le tue ascelle' da DimmiCosaCerchi e regolamento ufficiale, non bonifica generale di luglio-settembre.",
   "pending": [
     {
       "id": "R02",
@@ -6488,5 +6510,39 @@
       "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
     }
   ],
-  "radarPolicy": "Solo concorsi trovati da ricerca autonoma su fonte primaria e non individuati nei principali portali di concorsi controllati; confronto documentato con data e siti. Non usare Radar come lista da verificare. Fonte assente/non verificata -> pending/freePending."
+  "radarPolicy": "Solo concorsi trovati da ricerca autonoma su fonte primaria e non individuati nei principali portali di concorsi controllati; confronto documentato con data e siti. Non usare Radar come lista da verificare. Fonte assente/non verificata -> pending/freePending.",
+  "sourceAudit": {
+    "checkedOn": "2026-12-05",
+    "scope": "Verifica puntuale del link Dove estate 2026 + causa metodologica; non monitoraggio generale",
+    "window": "2026-07-13/2026-09-30",
+    "sources": [
+      {
+        "domain": "dimmicosacerchi.it",
+        "urls": [
+          "https://www.dimmicosacerchi.it/concorso-dove.html",
+          "https://www.dimmicosacerchi.it/concorsi-a-premi/con-acquisto",
+          "https://www.dimmicosacerchi.it/concorsi-a-premi/gratuiti"
+        ],
+        "status": "consultato",
+        "notes": "Articolo Dove del 15/07 e categorie, non tutte le pagine paginate"
+      },
+      {
+        "domain": "doveunafestaperleascelle.it",
+        "urls": [
+          "https://doveunafestaperleascelle.it/",
+          "https://doveunafestaperleascelle.it/regolamento.pdf"
+        ],
+        "status": "consultato",
+        "notes": "Regolamento ufficiale 6 pagine; partecipazione chiusa 30/09"
+      }
+    ],
+    "newActive": 0,
+    "backfillArchived": 1,
+    "unverified": 0,
+    "coverage": "parziale; questo audit riguarda un solo concorso mancante, non tutte le pubblicazioni dei portali",
+    "gaps": [
+      "Non completata la ricerca retrospettiva luglio-novembre sugli altri concorsi e sulle pagine successive di tutte le fonti"
+    ],
+    "protocolUrl": "https://github.com/emanuelafiori-ai/caccia-ai-premi/blob/main/docs/protocollo-ricerca-concorsi.md"
+  }
 }
