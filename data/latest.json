@@ -1,8 +1,8 @@
 {
   "kind": "acquista-vinci-masterlist",
   "schema": 1,
-  "updated": "2026-12-04",
-  "sourceName": "Master_List_Concorsista_PRO_2026-12-02_DICEMBRE.xlsx",
+  "updated": "2026-12-05",
+  "sourceName": "Master List 02/12 con aggiornamenti 04/12 e controllo mirato Tigotà 05/12/2026",
   "contests": [
     {
       "category": "Cura casa",
@@ -2385,6 +2385,50 @@
       "notes": "Regolamento verificato 04/12; distinto da C097.",
       "verified": "2026-12-04",
       "origin": "2026-12-04"
+    },
+    {
+      "id": "C159",
+      "category": "Cura casa / Tigotà",
+      "name": "Finish + Tigotà - Card Tigotà Finish Dicembre 2026",
+      "products": "Finish Quantum All in One 56 Lemon; Ultimate All in One 53 Lemon; Ultimate Plus All in One 48 Lemon o Fresh; Finish Gel 900 ml Lemon, Fresh o Antiodor; Brillasciuga 800 ml Regular o Lemon. EAN esatti da verificare sul regolamento 2026.",
+      "qty": "Almeno 1 prodotto Finish tra quelli specificamente promozionati",
+      "where": "Esclusivamente negozi fisici Tigotà in Italia, escluso online",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "playEnd": "2027-01-10",
+      "prize": "Estrazione finale di 1.600 gift card digitali Tigotà da 25 euro",
+      "kind": "Estrazione finale (documentazione da spedire per posta)",
+      "how": "Acquistare il prodotto in Tigotà; spedire entro 10/01/2027 (ricezione entro 24/01/2027) una busta con copia scontrino parlante, dati personali e copia del documento; estrazione entro 15/03/2027.",
+      "site": "https://www.finishinfo.it/promozioni/",
+      "limits": "Una busta per partecipante secondo scheda divulgativa; solo maggiorenni consumatori finali, no acquisti con P.IVA. VERIFICARE il testo originale del regolamento 2026 prima dell'acquisto.",
+      "keep": "Scontrino parlante integro, copia documento identita', prova spedizione",
+      "source": "https://www.vincimi.it/concorsi-a-premi/concorso-finish-tigota-dicembre-2026-vinci-1-600-gift-card-da-25-e/",
+      "notes": "FONTI SECONDARIE incrociate: Vincimi 03/12/2026 e Tentalafortuna 02/12/2026, entrambe con periodo 01–31/12/2026. Non e' stato reperito direttamente il regolamento ufficiale 2026. Controllare prodotto, indirizzo, limiti e termini sulla versione ufficiale prima di comprare. Fonte 2: https://www.tentalafortuna.com/concorsi-a-premi/concorso-finish-tigota-dicembre-2026-vinci-1-600-gift-card-da-25-e/",
+      "verified": "2026-12-05",
+      "verification": "Solo conferme da fonti secondarie; regolamento ufficiale da verificare",
+      "origin": "2026-12-05"
+    },
+    {
+      "id": "C160",
+      "category": "Premio certo / Tigotà",
+      "name": "Head&Shoulders + Tigotà - Gift card da 5 euro 2026",
+      "products": "Prodotti Head&Shoulders commercializzati da P&G; EAN e vincoli da verificare nei Termini & Condizioni 2026",
+      "qty": "Almeno 8 euro di prodotti Head&Shoulders in un unico documento d'acquisto parlante (al netto degli sconti)",
+      "where": "Esclusivamente negozi fisici Tigotà in Italia, escluso online",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "playEnd": "2027-01-07",
+      "prize": "Gift card Tigotà da 5 euro come PREMIO CERTO per ogni partecipante idoneo (non estrazione)",
+      "kind": "Premio certo con acquisto / non concorso a estrazione",
+      "how": "Accedere o registrarsi a P&G Per Te, richiedere la gift card e caricare lo scontrino entro 7 giorni dall'acquisto. Un solo premio per partecipante.",
+      "site": "https://www.pgperte.it/",
+      "limits": "Un premio certo per partecipante nell'intera iniziativa; richiesta entro 7 giorni dall'acquisto. IMPORTANTE: prima di comprare verificare versione ufficiale dei Termini & Condizioni di dicembre.",
+      "keep": "Scontrino parlante originale ed EAN per eventuali controlli",
+      "source": "https://www.vincimi.it/premio-sicuro/iniziativa-headshoulders-tigota-2026-gift-card-da-5e-con-acquisto-da-8e/",
+      "notes": "Non confondere con un concorso a estrazione: premio certo da richiedere. Fonti secondarie pubblicate 01-02/12/2026 (Vincimi e ScontoTracko). Termini & Condizioni ufficiali per dicembre non esaminati. Fonte 2 https://scontotracko.it/cashback/808/iniziativa-head-shoulders-tigota",
+      "verified": "2026-12-05",
+      "verification": "Fonti secondarie convergenti; Termini & Condizioni ufficiali da verificare",
+      "origin": "2026-12-05"
     }
   ],
   "archived": [
@@ -5528,6 +5572,54 @@
       "note": "https://mukki.promolandia.it/vinci-la-maglia/pdf/regolamento.pdf",
       "origin": "EAN aggiunti 24/11",
       "contestId": "C145"
+    },
+    {
+      "contest": "Card Tigotà Finish – Dicembre 2026",
+      "product": "Finish Quantum All in One",
+      "format": "56 Lemon (XL)",
+      "note": "EAN NON verificati, consultare regolamento 2026. Solo Tigotà fisici; fonte secondaria: https://www.vincimi.it/concorsi-a-premi/concorso-finish-tigota-dicembre-2026-vinci-1-600-gift-card-da-25-e/",
+      "origin": "Ricognizione Tigotà 05/12",
+      "contestId": "C159"
+    },
+    {
+      "contest": "Card Tigotà Finish – Dicembre 2026",
+      "product": "Finish Ultimate All in One",
+      "format": "53 Lemon (XL)",
+      "note": "EAN NON verificati, consultare regolamento 2026. Solo Tigotà fisici; fonte secondaria: https://www.vincimi.it/concorsi-a-premi/concorso-finish-tigota-dicembre-2026-vinci-1-600-gift-card-da-25-e/",
+      "origin": "Ricognizione Tigotà 05/12",
+      "contestId": "C159"
+    },
+    {
+      "contest": "Card Tigotà Finish – Dicembre 2026",
+      "product": "Finish Ultimate Plus All in One",
+      "format": "48 Lemon o Fresh (XL)",
+      "note": "EAN NON verificati, consultare regolamento 2026. Solo Tigotà fisici; fonte secondaria: https://www.vincimi.it/concorsi-a-premi/concorso-finish-tigota-dicembre-2026-vinci-1-600-gift-card-da-25-e/",
+      "origin": "Ricognizione Tigotà 05/12",
+      "contestId": "C159"
+    },
+    {
+      "contest": "Card Tigotà Finish – Dicembre 2026",
+      "product": "Finish Gel Lavastoviglie",
+      "format": "900 ml Lemon, Fresh, Antiodor",
+      "note": "EAN NON verificati, consultare regolamento 2026. Solo Tigotà fisici; fonte secondaria: https://www.vincimi.it/concorsi-a-premi/concorso-finish-tigota-dicembre-2026-vinci-1-600-gift-card-da-25-e/",
+      "origin": "Ricognizione Tigotà 05/12",
+      "contestId": "C159"
+    },
+    {
+      "contest": "Card Tigotà Finish – Dicembre 2026",
+      "product": "Finish Brillasciuga",
+      "format": "800 ml Regular o Lemon",
+      "note": "EAN NON verificati, consultare regolamento 2026. Solo Tigotà fisici; fonte secondaria: https://www.vincimi.it/concorsi-a-premi/concorso-finish-tigota-dicembre-2026-vinci-1-600-gift-card-da-25-e/",
+      "origin": "Ricognizione Tigotà 05/12",
+      "contestId": "C159"
+    },
+    {
+      "contest": "Head&Shoulders Tigotà Gift Card 5 euro",
+      "product": "Prodotti Head&Shoulders",
+      "format": "Minimo 8 euro nello stesso documento",
+      "note": "Premio certo, non estrazione; EAN e Termini & Condizioni ufficiali da verificare. Fonte: https://www.vincimi.it/premio-sicuro/iniziativa-headshoulders-tigota-2026-gift-card-da-5e-con-acquisto-da-8e/",
+      "origin": "Ricognizione Tigotà 05/12",
+      "contestId": "C160"
     }
   ],
   "radar": [
@@ -5580,6 +5672,26 @@
       "prize": "Premi tra buoni €15 e soggiorno SPA per 2 (da confermare)",
       "source": "https://www.campioniomaggiogratuiti.it/concorso-epitact/",
       "notes": "Segnalazione pubblicata il 27/11 da fonte secondaria; regolamento originale non verificato."
+    },
+    {
+      "id": "R11",
+      "name": "Dove + Tigotà - Concorso dicembre 2026",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "products": "Dove docciaschiuma, bagnodoccia, mousse: fonte volantino segnala 2 prodotti; elenco esatto da verificare.",
+      "prize": "Segnalate 1.300 gift card Tigotà da 25 euro.",
+      "source": "https://www.anteprimavolantino.it/152095/volantino-tigota-dicembre-2026/",
+      "notes": "DA VERIFICARE PRIMA DI ACQUISTARE: le fonti dicembre 2026 segnalano il concorso ma il regolamento ufficiale Dove/Tigotà trovato online e' riferito al GIUGNO 2024 (NON utilizzabile per il 2026). Non promuovere a concorso confermato finche' non si trova regolamento 2026, date e modalita'. Altre fonti: https://www.dimmicosacerchi.it/tag/concorsi-tigota"
+    },
+    {
+      "id": "R12",
+      "name": "Air Wick + Tigotà - Gift card dicembre 2026",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "products": "Segnalato acquisto di 2 prodotti Air Wick in promozione da Tigotà, ma formati ed EAN non confermati.",
+      "prize": "Segnalate 1.300 gift card Tigotà da 25 euro in estrazione.",
+      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21006563-airwick-tigota-dal-1-al-31-dicembre-2026",
+      "notes": "DA VERIFICARE PRIMA DI ACQUISTARE: segnalazioni e volantino dicembre 2026, ma la procedura e il regolamento aggiornati sul sito ufficiale https://www.airwick.it/concorsi non sono stati confermati. Ricontrollare il regolamento prima di spostare negli attivi."
     }
   ],
   "freeContests": [
@@ -6321,7 +6433,7 @@
       "verification": "sito promotore / fonte mista"
     }
   ],
-  "checkedAt": "2026-12-04",
-  "revision": "2026-12-04T12:41:00Z",
-  "checkScope": "Recupero straordinario parziale: due nuove schede, tre archiviazioni, una fase solo gioco. Excel/Page non sincronizzati."
+  "checkedAt": "2026-12-05",
+  "revision": "2026-12-05T20:25:00Z",
+  "checkScope": "Controllo mirato Tigotà e siti Vincimi, Tentalafortuna, DimmiCosaCerchi, giocaconnoievinci, Soldissimi: +2 schede attive (una premio certo), +2 radar; regolamenti ufficiali 2026 di Finish/Dove/Air Wick/Head&Shoulders NON verificati. Non e' un controllo generale di tutti i concorsi. Excel/Page da riconciliare."
 }
