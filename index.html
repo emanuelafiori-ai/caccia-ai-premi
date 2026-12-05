@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#15372e">
 <meta name="description" content="La tua master list Acquista e Vinci, facile da consultare al supermercato.">
 <link rel="manifest" href="./manifest.webmanifest">
-<title>Caccia ai Premi | Master List mobile v2.1</title>
+<title>Caccia ai Premi | Master List mobile v2.2</title>
 <style>
 :root{--bg:#f6f7f3;--card:#fff;--ink:#19352d;--muted:#64736d;--main:#175a46;--mainlight:#e1f0e9;--gold:#efbd66;--goldbg:#fff0d0;--line:#dfe6df;--danger:#a74941;--shadow:0 12px 34px rgba(24,54,42,.085)}
 *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font:15px/1.48 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
@@ -47,7 +47,7 @@ details.notice{display:block} details.notice summary{display:flex;justify-conten
 <body>
 <header><div class="wrap">
 <div class="headrow"><div class="brand"><div class="logo" aria-hidden="true">&#127942;</div><div><span class="labeltiny">La tua guida da supermercato</span><h1>Caccia ai Premi</h1><p class="subtitle">Acquista e Vinci, concorsi gratuiti e Radar sempre a portata di mano.</p></div></div>
-<div class="version"><span>DATI DELLA MASTER LIST</span><b id="updatedLabel">24/11/2026</b><span>Versione 2.1 · Calendari dell’Avvento</span></div></div>
+<div class="version"><span>DATI DELLA MASTER LIST</span><b id="updatedLabel">24/11/2026</b><span>Versione 2.2 · Radar scoperte esclusive</span></div></div>
 <div class="statusbar"><div class="stat"><strong id="activeN">--</strong><span>Nei termini*</span></div><div class="stat"><strong id="soonN">--</strong><span>Entro 7 giorni</span></div><div class="stat"><strong id="favN">0</strong><span>Salvati</span></div><div class="stat"><strong id="gameN">0</strong><span>Solo gioco</span></div></div>
 </div></header>
 <main class="wrap">
@@ -62,7 +62,8 @@ details.notice{display:block} details.notice summary{display:flex;justify-conten
 <button type="button" class="tab" data-tab="salvati" role="tab" aria-selected="false">&#11088; Preferiti <small id="tabCountFav">0</small></button>
 <button type="button" class="tab" data-tab="spesa" role="tab" aria-selected="false">&#128722; Lista spesa <small id="tabCountShop">0</small></button>
 <button type="button" class="tab" data-tab="nascosti" role="tab" aria-selected="false">&#128584; Nascosti <small id="tabCountHidden">0</small></button>
-<button type="button" class="tab" data-tab="radar" role="tab" aria-selected="false">&#128269; Radar <small id="radarN">2</small></button>
+<button type="button" class="tab" data-tab="radar" role="tab" aria-selected="false">&#128269; Radar <small id="radarN">0</small></button>
+<button type="button" class="tab" data-tab="verifica" role="tab" aria-selected="false">&#9888;&#65039; Da verificare <small id="pendingN">0</small></button>
 <button type="button" class="tab" data-tab="storico" role="tab" aria-selected="false">&#128451; Storico</button>
 <button type="button" class="tab" data-tab="gioco" role="tab" aria-selected="false">&#127919; Solo gioco <small id="tabCountGame">1</small></button>
 </nav>
@@ -158,7 +159,7 @@ function productsFor(c){return data.products.filter(p=>p.contestId===c.id)}
 function fullSearch(c){return norm([c.name,c.products,c.category,c.qty,...productsFor(c).flatMap(p=>[p.product,p.format,p.note])].join(' '))}
 const resultElem=$('results');
 function setTab(which){tab=which;shown=32;document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===which)));
- const isReceipt=which==='scontrini',isProd=which==='prodotti',isFree=which==='gratuiti'||which==='avvento',isRadar=which==='radar'||which==='radargratuiti',isArchive=which==='storico',isUserList=which==='salvati'||which==='spesa'||which==='nascosti'||which==='gioco';
+ const isReceipt=which==='scontrini',isProd=which==='prodotti',isFree=which==='gratuiti'||which==='avvento',isRadar=which==='radar'||which==='radargratuiti'||which==='verifica',isArchive=which==='storico',isUserList=which==='salvati'||which==='spesa'||which==='nascosti'||which==='gioco';
  $('deadline').disabled=isRadar||isProd||isArchive||isUserList;$('store').disabled=isRadar||isProd||isArchive||isUserList||isFree;
  $('filterPanel').style.display=isReceipt?'none':'';$('quickChips').style.display=isProd||isRadar||isArchive||isUserList||isFree?'none':'';
  $('printBtn').style.display=isRadar?'none':'';$('storeHint').style.display=isProd||isRadar||isArchive||isUserList||isFree?'none':'';
@@ -202,7 +203,7 @@ function countStats(){
  $('tabCountFree').textContent=freeActive.filter(c=>!window.FreePlayTracker?.isAdventContest(c)).length;
  $('tabCountAdvent').textContent=freeActive.filter(c=>window.FreePlayTracker?.isAdventContest(c)).length;
  $('tabCountFreeRadar').textContent=(data.freeRadar||[]).length;
- $('radarN').textContent=data.radar.length;$('updatedLabel').textContent=prettyDate(data.updated);$('sourceDate').textContent=prettyDate(data.updated);
+ $('radarN').textContent=data.radar.length;$('pendingN').textContent=(data.pending||[]).length+(data.freePending||[]).length;$('updatedLabel').textContent=prettyDate(data.updated);$('sourceDate').textContent=prettyDate(data.updated);
  renderExcludedStores();
  updateStoreAvailability();
 }
@@ -247,14 +248,22 @@ function render(){countStats();if(tab==='scontrini'){window.ReceiptsApp?.render(
   content=cs.length?cs.slice(0,shown).map(c=>window.FreePlayTracker?.adventCard(c)||'').join(''):empty('Nessun calendario dell’Avvento trovato','I calendari verificati compaiono qui quando iniziano. Quelli ancora da verificare rimangono nel Radar gratuiti.');
   $('resultsTitle').textContent='Calendari dell’Avvento · 24 giorni × 6 persone';
   $('resultNote').textContent=total+' calendari nel registro. Spunta le giornate effettivamente giocate, anche per date precedenti.';
+ }else if(tab==='verifica'){
+  const pp=[...(data.pending||[]).map(c=>({...c,section:'Con acquisto'})),...(data.freePending||[]).map(c=>({...c,section:'Gratuito'}))];
+  const rr=pp.filter(c=>!q||norm([c.name,c.products,c.prize,c.notes,c.status,c.pending].join(' ')).includes(q));
+  rr.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'));
+  total=rr.length;
+  content=rr.slice(0,shown).map(c=>'<article class="card"><div class="tagrow"><span class="tag urgent">Da verificare</span><span class="tag">'+escapeHTML(c.section)+'</span></div><h3>'+escapeHTML(c.name)+'</h3><div class="littlelabel">Cosa manca</div><p>'+escapeHTML(c.notes||c.pending||c.status||'Regolamento ufficiale da verificare')+'</p><div class="littlelabel">Premi segnalati</div><p>'+escapeHTML(c.prize||'Non ancora verificati')+'</p><div class="cardbottom"><span class="spacer"></span>'+(safeUrl(c.source)?'<a class="secondary" target="_blank" rel="noopener" href="'+escapeHTML(safeUrl(c.source))+'">Apri fonte</a>':'')+'</div></article>').join('')||empty('Nessuna segnalazione da verificare','I concorsi ancora incerti vengono conservati qui, non nel Radar delle scoperte.');
+  $('resultsTitle').textContent='Segnalazioni ancora da verificare';
+  $('resultNote').textContent=total+' segnalazioni distinte dai Radar. Non acquistare sulla sola base di una segnalazione non verificata.';
  }else if(tab==='radargratuiti'){
   const rr=(data.freeRadar||[]).filter(c=>!q||norm([c.name,c.status,c.pending].join(' ')).includes(q));
-  total=rr.length;content=rr.slice(0,shown).map(c=>`<article class="card"><div class="tagrow"><span class="tag urgent">Da verificare / in partenza</span></div><h3>${escapeHTML(c.name)}</h3><div class="littlelabel">Stato</div><p>${escapeHTML(c.status)}</p><div class="littlelabel">Da controllare</div><p>${escapeHTML(c.pending)}</p><div class="cardbottom"><span class="spacer"></span>${safeUrl(c.source)?`<a class="secondary" target="_blank" rel="noopener" href="${escapeHTML(safeUrl(c.source))}">Apri fonte</a>`:''}</div></article>`).join('')||empty('Nessun candidato nel Radar gratuito','Prova un altro termine');
-  $('resultsTitle').textContent='Radar dei concorsi gratuiti';$('resultNote').textContent=total+' candidati, non conteggiati tra i gratuiti attivi.';
+  total=rr.length;content=rr.slice(0,shown).map(c=>`<article class="card"><div class="tagrow"><span class="tag urgent">Scoperta indipendente</span></div><h3>${escapeHTML(c.name)}</h3><div class="littlelabel">Stato</div><p>${escapeHTML(c.status)}</p><div class="littlelabel">Da controllare</div><p>${escapeHTML(c.pending)}</p><div class="cardbottom"><span class="spacer"></span>${safeUrl(c.source)?`<a class="secondary" target="_blank" rel="noopener" href="${escapeHTML(safeUrl(c.source))}">Apri fonte</a>`:''}</div></article>`).join('')||empty('Nessuna scoperta gratuita verificata','Qui entrano solo i concorsi trovati fuori dai portali, con fonte ufficiale e confronto documentato.');
+  $('resultsTitle').textContent='Radar gratuiti · scoperte fuori circuito';$('resultNote').textContent=total+' scoperte indipendenti; la mancata presenza sui siti monitorati non è una garanzia assoluta.';
  }else if(tab==='radar'){
   let rr=data.radar.filter(p=>!q||norm(p.name+' '+p.products+' '+p.prize).includes(q));total=rr.length;
-  content=rr.map(r=>`<article class="card"><div class="tagrow"><span class="tag urgent">Da verificare</span>${r.end?`<span class="tag">Fino al ${prettyDate(r.end)}</span>`:''}</div><h3>${escapeHTML(r.name)}</h3><div><div class="littlelabel">Prodotti segnalati</div><p>${escapeHTML(r.products)}</p></div><div><div class="littlelabel">Premi segnalati</div><p class="prize">${escapeHTML(r.prize)}</p></div><div><div class="littlelabel">Perch&eacute; nel radar</div><p>${escapeHTML(r.notes)}</p></div><div class="cardbottom"><span class="spacer"></span>${safeUrl(r.source)?`<a class="secondary" target="_blank" rel="noopener" href="${escapeHTML(safeUrl(r.source))}">Apri fonte</a>`:''}</div></article>`).join('')||empty('Nessun candidato radar','Prova un altro termine');
-  $('resultsTitle').textContent='Radar da verificare';$('resultNote').textContent=`${total} segnalazioni non conteggiate come concorsi attivi`;
+  content=rr.map(r=>`<article class="card"><div class="tagrow"><span class="tag green">Scoperta indipendente</span>${r.end?`<span class="tag">Fino al ${prettyDate(r.end)}</span>`:''}</div><h3>${escapeHTML(r.name)}</h3><div><div class="littlelabel">Prodotti segnalati</div><p>${escapeHTML(r.products)}</p></div><div><div class="littlelabel">Premi segnalati</div><p class="prize">${escapeHTML(r.prize)}</p></div><div><div class="littlelabel">Perch&eacute; nel radar</div><p>${escapeHTML(r.notes)}</p></div><div class="cardbottom"><span class="spacer"></span>${safeUrl(r.source)?`<a class="secondary" target="_blank" rel="noopener" href="${escapeHTML(safeUrl(r.source))}">Apri fonte</a>`:''}</div></article>`).join('')||empty('Nessuna scoperta con acquisto verificata','Questo Radar raccoglie soltanto concorsi confermati dalle fonti ufficiali e non trovati sui portali monitorati.');
+  $('resultsTitle').textContent='Radar · scoperte con acquisto';$('resultNote').textContent=`${total} scoperte indipendenti; portali confrontati e data del controllo nelle singole schede`;
  }
  resultElem.className=(tab==='prodotti'?'':'grid');resultElem.innerHTML=content;
  const fpToolbar=$('fpToolbar');if(fpToolbar){const isAdvent=tab==='avvento';fpToolbar.dataset.fpView=isAdvent?'avvento':'gratuiti';fpToolbar.hidden=!(isAdvent||tab==='gratuiti');fpToolbar.innerHTML=isAdvent?(window.FreePlayTracker?.adventToolbar()||''):tab==='gratuiti'?(window.FreePlayTracker?.toolbar()||''):''}
@@ -310,7 +319,7 @@ function init(){const selector=$('store');selector.innerHTML='<option value="">T
  $('checkUpdates').addEventListener('click',()=>checkForUpdates(false));
  $('restore').addEventListener('click',()=>{if(confirm('Ripristinare i dati inclusi in questa versione ('+prettyDate(BOOT.updated)+')? Preferiti, concorsi nascosti e appunti restano invariati.')){data=BOOT;try{localStorage.removeItem('premi_dataset_v1')}catch(e){}render()}});
  if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')){
-  navigator.serviceWorker.addEventListener('controllerchange',()=>{try{if(!sessionStorage.getItem('premi_sw_v21_reloaded')){sessionStorage.setItem('premi_sw_v21_reloaded','1');location.reload()}}catch(e){}});
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{try{if(!sessionStorage.getItem('premi_sw_v22_reloaded')){sessionStorage.setItem('premi_sw_v22_reloaded','1');location.reload()}}catch(e){}});
   navigator.serviceWorker.register('./sw.js').then(reg=>reg.update().catch(()=>{})).catch(()=>{});
  }
  render();checkForUpdates(true);}
