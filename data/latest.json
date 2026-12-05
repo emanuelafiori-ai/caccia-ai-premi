@@ -5622,78 +5622,7 @@
       "contestId": "C160"
     }
   ],
-  "radar": [
-    {
-      "id": "R02",
-      "name": "Conad Nord Ovest - Vinci con Club Famiglia",
-      "start": "2026-11-16",
-      "end": "2026-12-13",
-      "products": "50 euro spesa con Carta Insieme, PIN emessi fino al 06/12",
-      "prize": "500 voucher da 50 euro",
-      "source": "https://www.vincimi.it/instant-win/vinci-con-club-famiglia-conad-500-carte-la-prepagata-da-50e/",
-      "notes": "Riservato a specifiche regioni del Nord/Centro (non Lazio) e iscritti Club Famiglia; regolamento 2026 da acquisire"
-    },
-    {
-      "id": "R05",
-      "name": "Piazza Italia - Natale 2026",
-      "start": "2026-11-23",
-      "end": "2026-12-30",
-      "products": "10 euro per codice secondo fonti secondarie",
-      "prize": "527 premi instant e Santorini",
-      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21004641-piazza-italia-scade-30-dicembre-2026",
-      "notes": "PDF al link ufficiale restituisce edizione 2025; non inserire tra verificati."
-    },
-    {
-      "id": "R08",
-      "name": "Bennet + Salmone Norvegese - Vinci con il Salmone",
-      "start": "2026-11-19",
-      "end": "2026-12-02",
-      "products": "Salmone Norvegese presso Bennet aderenti, modalità esatte da accertare",
-      "prize": "Buoni Bennet da €100 e viaggio a Oslo per 2 (fonti secondarie)",
-      "source": "https://www.promozionipescenorvegese.it/bennet_salmone/",
-      "notes": "Landing indicizzata per il 2026 ma apertura web restituisce edizioni storiche; regolamento ufficiale 2026 non acquisito, NON promuovere."
-    },
-    {
-      "id": "R09",
-      "name": "laFeltrinelli - Natale con LEGO 2026",
-      "start": "2026-11-13",
-      "end": "2026-12-16",
-      "products": "Acquisto LEGO per almeno €69,90 presso laFeltrinelli, secondo fonti secondarie",
-      "prize": "120 minifigure LEGO in legno + weekend per 4",
-      "source": "https://www.brickitmagazine.com/2026/11/17/lego-su-lafeltrinelli/",
-      "notes": "Promozione 2026 descritta, ma sito natalizio pubblico mostrava condizioni del 2025: verificare PDF ufficiale 2026."
-    },
-    {
-      "id": "R10",
-      "name": "EPITACT - Gioca e vinci benessere",
-      "start": "2026-09-01",
-      "end": "2026-12-13",
-      "products": "Almeno un prodotto EPITACT Alluce Valgo, presso punti vendita aderenti",
-      "prize": "Premi tra buoni €15 e soggiorno SPA per 2 (da confermare)",
-      "source": "https://www.campioniomaggiogratuiti.it/concorso-epitact/",
-      "notes": "Segnalazione pubblicata il 27/11 da fonte secondaria; regolamento originale non verificato."
-    },
-    {
-      "id": "R11",
-      "name": "Dove + Tigotà - Concorso dicembre 2026",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "products": "Dove docciaschiuma, bagnodoccia, mousse: fonte volantino segnala 2 prodotti; elenco esatto da verificare.",
-      "prize": "Segnalate 1.300 gift card Tigotà da 25 euro.",
-      "source": "https://www.anteprimavolantino.it/152095/volantino-tigota-dicembre-2026/",
-      "notes": "DA VERIFICARE PRIMA DI ACQUISTARE: le fonti dicembre 2026 segnalano il concorso ma il regolamento ufficiale Dove/Tigotà trovato online e' riferito al GIUGNO 2024 (NON utilizzabile per il 2026). Non promuovere a concorso confermato finche' non si trova regolamento 2026, date e modalita'. Altre fonti: https://www.dimmicosacerchi.it/tag/concorsi-tigota"
-    },
-    {
-      "id": "R12",
-      "name": "Air Wick + Tigotà - Gift card dicembre 2026",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "products": "Segnalato acquisto di 2 prodotti Air Wick in promozione da Tigotà, ma formati ed EAN non confermati.",
-      "prize": "Segnalate 1.300 gift card Tigotà da 25 euro in estrazione.",
-      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21006563-airwick-tigota-dal-1-al-31-dicembre-2026",
-      "notes": "DA VERIFICARE PRIMA DI ACQUISTARE: segnalazioni e volantino dicembre 2026, ma la procedura e il regolamento aggiornati sul sito ufficiale https://www.airwick.it/concorsi non sono stati confermati. Ricontrollare il regolamento prima di spostare negli attivi."
-    }
-  ],
+  "radar": [],
   "freeContests": [
     {
       "id": "G001",
@@ -6135,148 +6064,28 @@
   ],
   "freeRadar": [
     {
-      "id": "RG001",
-      "name": "Mon Cheri - Vinci l'intensita",
-      "source": "https://www.vincimi.it/partecipazione-gratuita/concorso-mon-cheri-vinci-lintensita-100-confezioni-da-30-cioccolatini-in-palio/",
-      "status": "Segnalato, fino al 04/12",
-      "pending": "Da reperire e verificare regolamento 2026 ufficiale e formato social sponsorizzato.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG002",
-      "name": "Kikkoman - Stagione dell'Umami",
-      "source": "https://www.kikkoman.it/stagione-dell-umami-2026/regolamento",
-      "status": "Segnalato, fino al 28/12",
-      "pending": "Regolamento primario non consultabile: verificare destinatari, gioco, premio e assenza acquisto.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG003",
-      "name": "Regina Asciugoni - Si Chef (parte gratuita)",
-      "source": "https://giocavincicucina.regina.eu/",
-      "status": "Doppia meccanica",
-      "pending": "Da confermare da regolamento ufficiale il percorso gratuito e i premi specifici.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG004",
-      "name": "MediaWorld Club - Gioco Zelda",
-      "source": "https://club.mediaworld.it/",
-      "status": "Segnalato, fino al 30/11",
-      "pending": "Accertare ufficialmente che basta la tessera gratuita, nessun acquisto e la scadenza corretta.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG005",
-      "name": "Glammo - Vinci Glamour",
-      "source": "https://vinciglamourconglammo.it/",
-      "status": "Segnalato, fino al 18/12",
-      "pending": "Aprire regolamento ufficiale e verificare condizioni e premio.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG006",
-      "name": "PawLounger - gioco gratuito",
-      "source": "https://www.viveregratis.it/",
-      "status": "Fonte secondaria",
-      "pending": "Recuperare pagina del promotore e regolamento del concorso.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG007",
-      "name": "Levis Red Tab - viaggio Quebec",
-      "source": "https://holiday.levis.com/regolamento.pdf",
-      "status": "Fonte da verificare",
-      "pending": "Validare accesso a regolamento, gratuità e ammissibilità residenti Italia; termine segnalato 15/12.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG008",
-      "name": "La Roche-Posay - concorso bambini",
-      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms",
-      "status": "Segnalato, fino al 30/11",
-      "pending": "Verificare regolamento primario, beneficiari e trattamento dati minori.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG011",
-      "name": "Lidl Plus - Calendario avvento",
-      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms",
-      "status": "Dal 01/12, indicazione forum",
-      "pending": "Rintracciare regolamento ufficiale e capire se iscrizione gratuita basta o richiede acquisti.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG012",
-      "name": "Penny - Calendario avvento",
-      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms",
-      "status": "Dal 01/12, indicazione forum",
-      "pending": "Rintracciare regolamento ufficiale e se possono giocare tutti senza spesa.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG013",
-      "name": "Coop Master Centro Sud - Avvento",
-      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms",
-      "status": "Dal 01/12, indicazione forum",
-      "pending": "Regioni e tessera Coop richieste, spesa non necessaria da accertare.",
-      "verified": "2026-11-29"
-    },
-    {
-      "id": "RG015",
-      "name": "DHL - Calendario avvento 2026",
-      "source": "https://inmotion.dhl/en/advent-calendar",
-      "status": "Sito promotore presenta ancora vincitori 2025",
-      "pending": "Regolamento attuale 2026 e Italia non verificati",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "RG016",
-      "name": "Trenitalia X-GO - Very X-MAS 2026",
-      "source": "https://giocaxgo.com/",
-      "status": "Segnalazione su fonti secondarie per dicembre; sito principale rimanda a ottobre",
-      "pending": "Regolamento Very X-MAS 2026 e meccanica ufficiale non reperiti",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "RG017",
-      "name": "Zespri - Calendario avvento 2026",
-      "source": "https://www.viveregratis.it/categoria/concorsi?ordine=nuove",
-      "status": "Calendario 2026 segnalato da aggregatori",
-      "pending": "Regolamento primario 2026 non reperito; non usare PDF di anni precedenti",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "RG018",
-      "name": "Esselunga - Calendario avvento 2026",
-      "source": "https://www.esselunga.it/",
-      "status": "Segnalazione dicembre 2026, PDF rintracciato reca anno 2024",
-      "pending": "Regolamento ufficiale 2026 da recuperare; attenzione al PDF 2024",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "RG019",
-      "name": "My Autogrill Gift - Natale 2026",
-      "source": "https://www.myautogrill.it/",
-      "status": "Il sito promotore annuncia un concorso natalizio fino a 07/01/2027",
-      "pending": "Verificare che sia iniziato, assenza acquisto e regolamento ufficiale",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "RG020",
-      "name": "Italo Treno - Calendario avvento 2026",
-      "source": "https://www.viveregratis.it/speciali/calendari-avvento",
-      "status": "Segnalazione su fonti secondarie",
-      "pending": "Regolamento ufficiale italiano e gratuità effettiva non confermati",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "RG021",
-      "name": "Beretta - Dai un nome all Elfo Salamino",
-      "source": "https://www.soldissimi.it/",
-      "status": "Concorso social segnalato per dicembre 2026",
-      "pending": "Regolamento ufficiale e date precise non verificati",
-      "verified": "2026-12-02"
+      "id": "RG022",
+      "name": "Pro Loco Pienza - #ILOVEPIENZA (contest fotografico)",
+      "start": "2026-12-05",
+      "end": "2027-01-06",
+      "prize": "Soggiorno di una notte a Pienza per 2 persone (fonte Visit Tuscany, Pro Loco e Sagre Toscane).",
+      "how": "Partecipazione gratuita ma serve essere a Pienza e scattare una foto di un bacio negli allestimenti del centro storico; seguire @prolocopienza, pubblicare su Instagram con #ILOVEPIENZA e taggare @prolocopienza. Vince chi riceve piu' 'mi piace', NON un estratto a sorte.",
+      "limits": "Maggiorenni; Instagram; valgono i post nei termini; partecipazione con foto fisicamente scattata a Pienza.",
+      "kind": "Contest fotografico gratuito a classifica di like",
+      "source": "https://www.prolocopienza.it/concorsi",
+      "status": "SCOPERTA INDIPENDENTE 05/12/2026: fonte primaria della Pro Loco e confronto mirato senza risultato nei cinque portali monitorati.",
+      "pending": "Non e' una lotteria: premia il maggior numero di like. Richiede presenza a Pienza. La ricerca negativa non dimostra l'assenza assoluta da ogni sito.",
+      "notes": "Segnalazione ufficiale ripresa anche da Visit Tuscany: https://www.visittuscany.com/it/eventi/natale-a-pienza-5-8-dicembre-2026/ . Classificata fuori circuito perché non rilevata nei siti concorsi controllati, non per totale assenza su internet.",
+      "sitesChecked": [
+        "Soldissimi",
+        "Vincimi",
+        "Tenta la Fortuna",
+        "DimmiCosaCerchi",
+        "VivereGratis"
+      ],
+      "checkedOn": "2026-12-05",
+      "verified": "2026-12-05",
+      "verification": "Promotore e fonti turistiche ufficiali; non individuata sui principali aggregatori nei risultati ricercati"
     }
   ],
   "freeArchived": [
@@ -6434,6 +6243,250 @@
     }
   ],
   "checkedAt": "2026-12-05",
-  "revision": "2026-12-05T20:25:00Z",
-  "checkScope": "Controllo mirato Tigotà e siti Vincimi, Tentalafortuna, DimmiCosaCerchi, giocaconnoievinci, Soldissimi: +2 schede attive (una premio certo), +2 radar; regolamenti ufficiali 2026 di Finish/Dove/Air Wick/Head&Shoulders NON verificati. Non e' un controllo generale di tutti i concorsi. Excel/Page da riconciliare."
+  "revision": "2026-12-05T20:34:57.712Z",
+  "checkScope": "Controllo mirato Tigotà e siti Vincimi, Tentalafortuna, DimmiCosaCerchi, giocaconnoievinci, Soldissimi: +2 schede attive (una premio certo), +2 radar; regolamenti ufficiali 2026 di Finish/Dove/Air Wick/Head&Shoulders NON verificati. Non e' un controllo generale di tutti i concorsi. Excel/Page da riconciliare. | Riclassificazione Radar 05/12: 7+18 segnalazioni migrate a pending/freePending; inserita 1 scoperta gratuita dal sito Pro Loco Pienza verificata su fonti primarie e ricerca mirata nei portali; NON è un controllo esaustivo di tutti i nuovi concorsi italiani.",
+  "pending": [
+    {
+      "id": "R02",
+      "name": "Conad Nord Ovest - Vinci con Club Famiglia",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
+      "products": "50 euro spesa con Carta Insieme, PIN emessi fino al 06/12",
+      "prize": "500 voucher da 50 euro",
+      "source": "https://www.vincimi.it/instant-win/vinci-con-club-famiglia-conad-500-carte-la-prepagata-da-50e/",
+      "notes": "Riservato a specifiche regioni del Nord/Centro (non Lazio) e iscritti Club Famiglia; regolamento 2026 da acquisire",
+      "reviewReason": "Segnalazione con fonte insufficiente oppure già pubblicata su un portale; non è una scoperta esclusiva"
+    },
+    {
+      "id": "R05",
+      "name": "Piazza Italia - Natale 2026",
+      "start": "2026-11-23",
+      "end": "2026-12-30",
+      "products": "10 euro per codice secondo fonti secondarie",
+      "prize": "527 premi instant e Santorini",
+      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21004641-piazza-italia-scade-30-dicembre-2026",
+      "notes": "PDF al link ufficiale restituisce edizione 2025; non inserire tra verificati.",
+      "reviewReason": "Segnalazione con fonte insufficiente oppure già pubblicata su un portale; non è una scoperta esclusiva"
+    },
+    {
+      "id": "R08",
+      "name": "Bennet + Salmone Norvegese - Vinci con il Salmone",
+      "start": "2026-11-19",
+      "end": "2026-12-02",
+      "products": "Salmone Norvegese presso Bennet aderenti, modalità esatte da accertare",
+      "prize": "Buoni Bennet da €100 e viaggio a Oslo per 2 (fonti secondarie)",
+      "source": "https://www.promozionipescenorvegese.it/bennet_salmone/",
+      "notes": "Landing indicizzata per il 2026 ma apertura web restituisce edizioni storiche; regolamento ufficiale 2026 non acquisito, NON promuovere.",
+      "reviewReason": "Segnalazione con fonte insufficiente oppure già pubblicata su un portale; non è una scoperta esclusiva"
+    },
+    {
+      "id": "R09",
+      "name": "laFeltrinelli - Natale con LEGO 2026",
+      "start": "2026-11-13",
+      "end": "2026-12-16",
+      "products": "Acquisto LEGO per almeno €69,90 presso laFeltrinelli, secondo fonti secondarie",
+      "prize": "120 minifigure LEGO in legno + weekend per 4",
+      "source": "https://www.brickitmagazine.com/2026/11/17/lego-su-lafeltrinelli/",
+      "notes": "Promozione 2026 descritta, ma sito natalizio pubblico mostrava condizioni del 2025: verificare PDF ufficiale 2026.",
+      "reviewReason": "Segnalazione con fonte insufficiente oppure già pubblicata su un portale; non è una scoperta esclusiva"
+    },
+    {
+      "id": "R10",
+      "name": "EPITACT - Gioca e vinci benessere",
+      "start": "2026-09-01",
+      "end": "2026-12-13",
+      "products": "Almeno un prodotto EPITACT Alluce Valgo, presso punti vendita aderenti",
+      "prize": "Premi tra buoni €15 e soggiorno SPA per 2 (da confermare)",
+      "source": "https://www.campioniomaggiogratuiti.it/concorso-epitact/",
+      "notes": "Segnalazione pubblicata il 27/11 da fonte secondaria; regolamento originale non verificato.",
+      "reviewReason": "Segnalazione con fonte insufficiente oppure già pubblicata su un portale; non è una scoperta esclusiva"
+    },
+    {
+      "id": "R11",
+      "name": "Dove + Tigotà - Concorso dicembre 2026",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "products": "Dove docciaschiuma, bagnodoccia, mousse: fonte volantino segnala 2 prodotti; elenco esatto da verificare.",
+      "prize": "Segnalate 1.300 gift card Tigotà da 25 euro.",
+      "source": "https://www.anteprimavolantino.it/152095/volantino-tigota-dicembre-2026/",
+      "notes": "DA VERIFICARE PRIMA DI ACQUISTARE: le fonti dicembre 2026 segnalano il concorso ma il regolamento ufficiale Dove/Tigotà trovato online e' riferito al GIUGNO 2024 (NON utilizzabile per il 2026). Non promuovere a concorso confermato finche' non si trova regolamento 2026, date e modalita'. Altre fonti: https://www.dimmicosacerchi.it/tag/concorsi-tigota",
+      "reviewReason": "Segnalazione con fonte insufficiente oppure già pubblicata su un portale; non è una scoperta esclusiva"
+    },
+    {
+      "id": "R12",
+      "name": "Air Wick + Tigotà - Gift card dicembre 2026",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "products": "Segnalato acquisto di 2 prodotti Air Wick in promozione da Tigotà, ma formati ed EAN non confermati.",
+      "prize": "Segnalate 1.300 gift card Tigotà da 25 euro in estrazione.",
+      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21006563-airwick-tigota-dal-1-al-31-dicembre-2026",
+      "notes": "DA VERIFICARE PRIMA DI ACQUISTARE: segnalazioni e volantino dicembre 2026, ma la procedura e il regolamento aggiornati sul sito ufficiale https://www.airwick.it/concorsi non sono stati confermati. Ricontrollare il regolamento prima di spostare negli attivi.",
+      "reviewReason": "Segnalazione con fonte insufficiente oppure già pubblicata su un portale; non è una scoperta esclusiva"
+    }
+  ],
+  "freePending": [
+    {
+      "id": "RG001",
+      "name": "Mon Cheri - Vinci l'intensita",
+      "source": "https://www.vincimi.it/partecipazione-gratuita/concorso-mon-cheri-vinci-lintensita-100-confezioni-da-30-cioccolatini-in-palio/",
+      "status": "Segnalato, fino al 04/12",
+      "pending": "Da reperire e verificare regolamento 2026 ufficiale e formato social sponsorizzato.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG002",
+      "name": "Kikkoman - Stagione dell'Umami",
+      "source": "https://www.kikkoman.it/stagione-dell-umami-2026/regolamento",
+      "status": "Segnalato, fino al 28/12",
+      "pending": "Regolamento primario non consultabile: verificare destinatari, gioco, premio e assenza acquisto.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG003",
+      "name": "Regina Asciugoni - Si Chef (parte gratuita)",
+      "source": "https://giocavincicucina.regina.eu/",
+      "status": "Doppia meccanica",
+      "pending": "Da confermare da regolamento ufficiale il percorso gratuito e i premi specifici.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG004",
+      "name": "MediaWorld Club - Gioco Zelda",
+      "source": "https://club.mediaworld.it/",
+      "status": "Segnalato, fino al 30/11",
+      "pending": "Accertare ufficialmente che basta la tessera gratuita, nessun acquisto e la scadenza corretta.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG005",
+      "name": "Glammo - Vinci Glamour",
+      "source": "https://vinciglamourconglammo.it/",
+      "status": "Segnalato, fino al 18/12",
+      "pending": "Aprire regolamento ufficiale e verificare condizioni e premio.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG006",
+      "name": "PawLounger - gioco gratuito",
+      "source": "https://www.viveregratis.it/",
+      "status": "Fonte secondaria",
+      "pending": "Recuperare pagina del promotore e regolamento del concorso.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG007",
+      "name": "Levis Red Tab - viaggio Quebec",
+      "source": "https://holiday.levis.com/regolamento.pdf",
+      "status": "Fonte da verificare",
+      "pending": "Validare accesso a regolamento, gratuità e ammissibilità residenti Italia; termine segnalato 15/12.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG008",
+      "name": "La Roche-Posay - concorso bambini",
+      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms",
+      "status": "Segnalato, fino al 30/11",
+      "pending": "Verificare regolamento primario, beneficiari e trattamento dati minori.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG011",
+      "name": "Lidl Plus - Calendario avvento",
+      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms",
+      "status": "Dal 01/12, indicazione forum",
+      "pending": "Rintracciare regolamento ufficiale e capire se iscrizione gratuita basta o richiede acquisti.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG012",
+      "name": "Penny - Calendario avvento",
+      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms",
+      "status": "Dal 01/12, indicazione forum",
+      "pending": "Rintracciare regolamento ufficiale e se possono giocare tutti senza spesa.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG013",
+      "name": "Coop Master Centro Sud - Avvento",
+      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms",
+      "status": "Dal 01/12, indicazione forum",
+      "pending": "Regioni e tessera Coop richieste, spesa non necessaria da accertare.",
+      "verified": "2026-11-29",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG015",
+      "name": "DHL - Calendario avvento 2026",
+      "source": "https://inmotion.dhl/en/advent-calendar",
+      "status": "Sito promotore presenta ancora vincitori 2025",
+      "pending": "Regolamento attuale 2026 e Italia non verificati",
+      "verified": "2026-12-02",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG016",
+      "name": "Trenitalia X-GO - Very X-MAS 2026",
+      "source": "https://giocaxgo.com/",
+      "status": "Segnalazione su fonti secondarie per dicembre; sito principale rimanda a ottobre",
+      "pending": "Regolamento Very X-MAS 2026 e meccanica ufficiale non reperiti",
+      "verified": "2026-12-02",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG017",
+      "name": "Zespri - Calendario avvento 2026",
+      "source": "https://www.viveregratis.it/categoria/concorsi?ordine=nuove",
+      "status": "Calendario 2026 segnalato da aggregatori",
+      "pending": "Regolamento primario 2026 non reperito; non usare PDF di anni precedenti",
+      "verified": "2026-12-02",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG018",
+      "name": "Esselunga - Calendario avvento 2026",
+      "source": "https://www.esselunga.it/",
+      "status": "Segnalazione dicembre 2026, PDF rintracciato reca anno 2024",
+      "pending": "Regolamento ufficiale 2026 da recuperare; attenzione al PDF 2024",
+      "verified": "2026-12-02",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG019",
+      "name": "My Autogrill Gift - Natale 2026",
+      "source": "https://www.myautogrill.it/",
+      "status": "Il sito promotore annuncia un concorso natalizio fino a 07/01/2027",
+      "pending": "Verificare che sia iniziato, assenza acquisto e regolamento ufficiale",
+      "verified": "2026-12-02",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG020",
+      "name": "Italo Treno - Calendario avvento 2026",
+      "source": "https://www.viveregratis.it/speciali/calendari-avvento",
+      "status": "Segnalazione su fonti secondarie",
+      "pending": "Regolamento ufficiale italiano e gratuità effettiva non confermati",
+      "verified": "2026-12-02",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    },
+    {
+      "id": "RG021",
+      "name": "Beretta - Dai un nome all Elfo Salamino",
+      "source": "https://www.soldissimi.it/",
+      "status": "Concorso social segnalato per dicembre 2026",
+      "pending": "Regolamento ufficiale e date precise non verificati",
+      "verified": "2026-12-02",
+      "reviewReason": "Verifica necessaria o concorso già presente nei portali specializzati; non è una scoperta esclusiva"
+    }
+  ],
+  "radarPolicy": "Solo concorsi trovati da ricerca autonoma su fonte primaria e non individuati nei principali portali di concorsi controllati; confronto documentato con data e siti. Non usare Radar come lista da verificare. Fonte assente/non verificata -> pending/freePending."
 }
