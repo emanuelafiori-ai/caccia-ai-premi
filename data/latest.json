@@ -2429,6 +2429,26 @@
       "verified": "2026-12-05",
       "verification": "Fonti secondarie convergenti; Termini & Condizioni ufficiali da verificare",
       "origin": "2026-12-05"
+    },
+    {
+      "category": "Aperitivi analcolici / bibite",
+      "name": "Sanbittèr Natale 2026 - Vinci un buono spesa da 150 euro al giorno",
+      "products": "Confezioni Sanbittèr Rosso x6/x8/x10; Bianco x8/x10; Arancia e Fico d'India, Pompelmo, Passion Fruit, Sambuco, Cedro e Note di Peperoncino, Pesca nei formati x3/x4.",
+      "qty": "Almeno 1 confezione di Sanbittèr tra quelle in promozione, in documento d'acquisto parlante.",
+      "where": "Punti vendita italiani che vendono i prodotti aderenti; verifica elenco esatto referenze nel regolamento.",
+      "start": "2026-11-16",
+      "end": "2027-01-11",
+      "prize": "57 buoni spesa da 150 euro (uno al giorno), instant win; eventuale estrazione finale dei premi non assegnati entro 12/02/2027.",
+      "kind": "Instant win quotidiano via WhatsApp + eventuale estrazione di recupero",
+      "how": "Invia 'Desidero partecipare al concorso' via WhatsApp al numero 02 49962832, segui la procedura e invia foto leggibile dello scontrino parlante. Il sistema comunica l'esito.",
+      "site": "https://www.sanbitter.it/il-nostro-mondo/news/sanbitter-natale-2026",
+      "limits": "Ogni documento valido può essere giocato una sola volta; più scontrini differenti ammessi. Massimo 1 premio complessivo per consumatore.",
+      "keep": "Conservare documento d'acquisto originale fino al 14/05/2027. Se richiesto, inviarlo entro 5 giorni.",
+      "source": "https://www.sanbitter.it/sites/default/files/2026-11/MK22_26SANBITTERNATALE2026.pdf",
+      "notes": "RECUPERO DI LACUNA 05/12/2026: iniziativa assente dal catalogo nonostante annuncio ufficiale Sanbittèr del 10/11/2026 e articolo DimmiCosaCerchi del 19/11. Ricontrollare regolamento prima dell'acquisto, in particolare confezioni aderenti e condizioni.",
+      "verified": "2026-12-05",
+      "id": "C162",
+      "origin": "ricognizione-multifonte-2026-12-05"
     }
   ],
   "archived": [
@@ -6265,8 +6285,8 @@
     }
   ],
   "checkedAt": "2026-12-05",
-  "revision": "2026-12-05T20:40:46.377Z",
-  "checkScope": "Controllo mirato Tigotà e siti Vincimi, Tentalafortuna, DimmiCosaCerchi, giocaconnoievinci, Soldissimi: +2 schede attive (una premio certo), +2 radar; regolamenti ufficiali 2026 di Finish/Dove/Air Wick/Head&Shoulders NON verificati. Non e' un controllo generale di tutti i concorsi. Excel/Page da riconciliare. | Riclassificazione Radar 05/12: 7+18 segnalazioni migrate a pending/freePending; inserita 1 scoperta gratuita dal sito Pro Loco Pienza verificata su fonti primarie e ricerca mirata nei portali; NON è un controllo esaustivo di tutti i nuovi concorsi italiani. | Verifica puntuale 05/12: recupero storico Dove 'Una festa per le tue ascelle' da DimmiCosaCerchi e regolamento ufficiale, non bonifica generale di luglio-settembre.",
+  "revision": "2026-12-05T20:41:55.561Z",
+  "checkScope": "Controllo mirato Tigotà e siti Vincimi, Tentalafortuna, DimmiCosaCerchi, giocaconnoievinci, Soldissimi: +2 schede attive (una premio certo), +2 radar; regolamenti ufficiali 2026 di Finish/Dove/Air Wick/Head&Shoulders NON verificati. Non e' un controllo generale di tutti i concorsi. Excel/Page da riconciliare. | Riclassificazione Radar 05/12: 7+18 segnalazioni migrate a pending/freePending; inserita 1 scoperta gratuita dal sito Pro Loco Pienza verificata su fonti primarie e ricerca mirata nei portali; NON è un controllo esaustivo di tutti i nuovi concorsi italiani. | Verifica puntuale 05/12: recupero storico Dove 'Una festa per le tue ascelle' da DimmiCosaCerchi e regolamento ufficiale, non bonifica generale di luglio-settembre. | Test metodo 05/12: +1 concorso attivo Sanbitter Natale 2026 (dal sito ufficiale), +1 pending Pink Lady; fonte multipla; verifica generale incompleta.",
   "pending": [
     {
       "id": "R02",
@@ -6344,6 +6364,18 @@
       "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21006563-airwick-tigota-dal-1-al-31-dicembre-2026",
       "notes": "DA VERIFICARE PRIMA DI ACQUISTARE: segnalazioni e volantino dicembre 2026, ma la procedura e il regolamento aggiornati sul sito ufficiale https://www.airwick.it/concorsi non sono stati confermati. Ricontrollare il regolamento prima di spostare negli attivi.",
       "reviewReason": "Segnalazione con fonte insufficiente oppure già pubblicata su un portale; non è una scoperta esclusiva"
+    },
+    {
+      "id": "R13",
+      "name": "Pink Lady - Lancio di stagione 2026 (soggiorno per 2)",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
+      "products": "Almeno 1 prodotto Pink Lady in scontrino; dettagli da regolamento ufficiale da acquisire.",
+      "prize": "Segnalato soggiorno per 2 persone in una capitale europea a scelta, valore max 1.000 euro.",
+      "source": "https://www.vincimi.it/concorsi-a-premi/concorso-pink-lady-lancio-di-stagione-vinci-un-soggiorno-per-2-in-europa/",
+      "notes": "URGENTE: DA VERIFICARE entro 13/12/2026. Segnalato su DimmiCosaCerchi, Vincimi e Soldissimi; manca verifica diretta del regolamento UFFICIALE della specifica edizione 'Lancio di stagione' 16/11–13/12. NON confondere con altre campagne Pink Lady 2026 (BEE PINK, Gusta la mela più amata). Non classificare Radar.",
+      "reviewReason": "Regolamento ufficiale specifico dell'edizione non consultato",
+      "verified": "2026-12-05"
     }
   ],
   "freePending": [
@@ -6513,7 +6545,7 @@
   "radarPolicy": "Solo concorsi trovati da ricerca autonoma su fonte primaria e non individuati nei principali portali di concorsi controllati; confronto documentato con data e siti. Non usare Radar come lista da verificare. Fonte assente/non verificata -> pending/freePending.",
   "sourceAudit": {
     "checkedOn": "2026-12-05",
-    "scope": "Verifica puntuale del link Dove estate 2026 + causa metodologica; non monitoraggio generale",
+    "scope": "Verifica mirata del caso Dove e prova di copertura su pubblicazioni novembre: Sanbitter + Pink Lady; NON controllo generale.",
     "window": "2026-07-13/2026-09-30",
     "sources": [
       {
@@ -6534,14 +6566,32 @@
         ],
         "status": "consultato",
         "notes": "Regolamento ufficiale 6 pagine; partecipazione chiusa 30/09"
+      },
+      {
+        "domain": "sanbitter.it",
+        "urls": [
+          "https://www.sanbitter.it/il-nostro-mondo/news/sanbitter-natale-2026",
+          "https://www.sanbitter.it/sites/default/files/2026-11/MK22_26SANBITTERNATALE2026.pdf"
+        ],
+        "status": "esito verificato su comunicazione ufficiale del promotore e riferimento del regolamento",
+        "notes": "Rilevata lacuna attuale: mancava un concorso 16/11/2026–11/01/2027"
+      },
+      {
+        "domain": "vincimi.it",
+        "urls": [
+          "https://www.vincimi.it/concorsi-a-premi/concorso-pink-lady-lancio-di-stagione-vinci-un-soggiorno-per-2-in-europa/"
+        ],
+        "status": "parziale; articolo trovato, regolamento primario della specifica edizione non verificato",
+        "notes": "Pink Lady in Da verificare, non in Radar o acquisti attivi"
       }
     ],
-    "newActive": 0,
+    "newActive": 1,
     "backfillArchived": 1,
-    "unverified": 0,
+    "unverified": 1,
     "coverage": "parziale; questo audit riguarda un solo concorso mancante, non tutte le pubblicazioni dei portali",
     "gaps": [
-      "Non completata la ricerca retrospettiva luglio-novembre sugli altri concorsi e sulle pagine successive di tutte le fonti"
+      "Non completata la ricerca retrospettiva luglio-novembre sugli altri concorsi e sulle pagine successive di tutte le fonti",
+      "Resta da recuperare regolamento specifico Pink Lady 'Lancio di stagione' 2026 e confrontare gli altri concorsi dei portali."
     ],
     "protocolUrl": "https://github.com/emanuelafiori-ai/caccia-ai-premi/blob/main/docs/protocollo-ricerca-concorsi.md"
   }
