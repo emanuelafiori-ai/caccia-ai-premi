@@ -243,7 +243,14 @@ function render(){countStats();if(tab==='scontrini'){window.ReceiptsApp?.render(
   if(tab==='concorsi')cs=cs.filter(filters);
   else cs=cs.filter(c=>!q||fullSearch(c).includes(q));
   if(tab==='storico')cs.sort((a,b)=>(b.end||'').localeCompare(a.end||''));
-  else cs.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'));
+  else cs.sort((a,b)=>{
+   const selectedShop=tab==='concorsi'?$('store').value:'';
+   if(selectedShop){
+    const rank=x=>whereClass(x.where,selectedShop)==='direct'?0:1;
+    const diff=rank(a)-rank(b);if(diff)return diff;
+   }
+   return (a.end||'9999').localeCompare(b.end||'9999');
+  });
   total=cs.length;
   const titles={concorsi:'Concorsi ancora acquistabili',gioco:'Solo gioco con scontrino precedente',salvati:'I tuoi preferiti ancora validi',spesa:'La tua lista spesa attuale',storico:'Archivio e termini superati',nascosti:'Concorsi nascosti ancora validi'};
   const emptyTitles={gioco:'Nessun concorso in sola fase di gioco',salvati:'Non hai ancora preferiti',spesa:'Lista spesa vuota',nascosti:'Nessun concorso nascosto'};
