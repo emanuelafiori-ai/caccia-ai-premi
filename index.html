@@ -113,7 +113,7 @@ function whereClass(where,store){
  const w=' '+norm(where)+' ',target=' '+norm(store)+' ';
  if(w.includes(target)){
   const before=w.slice(Math.max(0,w.indexOf(target)-55),w.indexOf(target));
-  if(/(?:esclus|eccett|tranne|non ammess|non partecip)[a-z0-9 ,]{0,45}$/.test(before))return 'none';
+  if(/\b(?:escluso|esclusa|esclusi|escluse|eccetto|tranne|non ammesso|non ammessa)\b[a-z0-9 ,]{0,28}$/.test(before))return 'none';
   return 'direct';
  }
  // Una lista esplicita di ALTRE insegne non e' automaticamente valida in questa catena.
