@@ -1,4 +1,4 @@
-const CACHE='caccia-ai-premi-v31-share-pdf-online';
+const CACHE='caccia-ai-premi-v32-print-standard';
 const ASSETS=['./','./index.html','./receipts.js','./free-plays.js','./contest-sheets.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./data/latest.json'];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)));
