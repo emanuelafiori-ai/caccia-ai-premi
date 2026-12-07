@@ -47,7 +47,7 @@ function makePdf(data){
  });
  var objects=[null,'<< /Type /Catalog /Pages 2 0 R >>','', '<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>','<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>'];
  var kids=[];
- pages.forEach(function(commands,i){var pageId=6+i*2,contentId=pageId+1;kids.push(pageId+' 0 R');
+ pages.forEach(function(commands,i){var pageId=5+i*2,contentId=pageId+1;kids.push(pageId+' 0 R');
  objects[pageId]='<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents '+contentId+' 0 R >>';
  var stream=commands.join('\n')+'\n';objects[contentId]='<< /Length '+stream.length+' >>\nstream\n'+stream+'endstream';
  });
