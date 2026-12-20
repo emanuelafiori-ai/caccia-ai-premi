@@ -1,8 +1,8 @@
 {
   "kind": "acquista-vinci-masterlist",
   "schema": 1,
-  "updated": "2026-12-15",
-  "sourceName": "Master List operativa 15/12/2026 – recupero manuale pubblicazione",
+  "updated": "2026-12-20",
+  "sourceName": "Master List operativa 20/12/2026 – recupero scadenze",
   "contests": [
     {
       "category": "Surgelati / snack salati",
@@ -27,46 +27,6 @@
       "draw": "ENTRO IL 12/02/2027",
       "drawSource": "https://www.buitoni.it/sites/default/files/2026-08/VINCI_UNA_NINJA_AIR_FRYER_CON_BUITONI_PANZEROTTI.pdf",
       "drawVerified": "2026-12-09"
-    },
-    {
-      "category": "Tè / infusi",
-      "name": "Cupper - Vinci con Cupper",
-      "products": "Qualsiasi prodotto Cupper.",
-      "qty": "2 prodotti nello stesso scontrino",
-      "where": "Punti vendita fisici ed e-commerce che emettono documento parlante.",
-      "start": "2026-09-15",
-      "end": "2026-12-15",
-      "prize": "13 bollitori KitchenAid (1 a settimana) + voucher finale Boscolo per SPA/weekend.",
-      "kind": "Estrazione settimanale + finale",
-      "how": "Registrazione e upload dello scontrino sul sito del concorso.",
-      "site": "https://www.concorsocupper.it/",
-      "limits": "Partecipazioni multiple con documenti differenti.",
-      "keep": "Scontrino originale.",
-      "source": "https://www.concorsocupper.it/regolamento.pdf",
-      "notes": "Acquistare due prodotti Cupper nello stesso documento.",
-      "verified": "2026-10-18",
-      "id": "C058",
-      "origin": "20/11/2026"
-    },
-    {
-      "category": "Caffe",
-      "name": "L OR, Hag e Splendid - Turista in un sorso",
-      "products": "1 confezione/prodotto a marchio L OR, Hag o Splendid.",
-      "qty": "1 prodotto",
-      "where": "Punti vendita fisici ed e-commerce italiani aderenti.",
-      "start": "2026-09-15",
-      "end": "2026-12-15",
-      "prize": "13 iPad Mini, uno a settimana, + viaggio alle Maldive per 2 persone del valore di 6.500 euro.",
-      "kind": "Instant/estrazione settimanale + finale",
-      "how": "Registrazione, dati e upload del documento sul sito.",
-      "site": "https://www.turistainunsorso.it/",
-      "limits": "1 scontrino = 1 giocata; scontrini distinti ammessi.",
-      "keep": "Documento originale per 6 mesi.",
-      "source": "https://www.turistainunsorso.it/",
-      "notes": "Valide tutte e tre le marche indicate.",
-      "verified": "2026-09-29",
-      "id": "C059",
-      "origin": "20/11/2026"
     },
     {
       "category": "Animali",
@@ -2423,30 +2383,6 @@
       "origin": "Integrazione puntuale 13/12/2026 su segnalazione utente"
     },
     {
-      "id": "C178",
-      "category": "Caffè",
-      "name": "Bialetti - L’Omino ti premia!",
-      "products": "Capsule Caffè d’Italia, Perfetto Moka macinato, macinato universale, caffè filtro, cialde ESE, Esperto Grani e capsule compatibili Nespresso Original, Dolce Gusto, Lavazza A Modo Mio.",
-      "qty": "1 prodotto aderente",
-      "where": "Punti vendita italiani e San Marino, supermercati, ipermercati, elettronica, casalinghi, negozi Bialetti e sito Bialetti.",
-      "start": "2026-09-10",
-      "end": "2026-12-18",
-      "prize": "200 kit moka/caffè/bottiglia (€81,78; 2 al giorno); 10 premi finali ciascuno con voucher caffè da €550 e MacBook Neo 13” 256GB (€699).",
-      "kind": "Instant win + estrazione finale",
-      "how": "Registrazione e caricamento foto scontrino parlante o conferma d’ordine Bialetti entro 23:59 del 18/12.",
-      "site": "https://concorso.bialetti.com/",
-      "source": "https://concorso.bialetti.com/regolamento.pdf",
-      "limits": "1 partecipazione per documento, max 1 premio giornaliero per persona nell'intera iniziativa; esclusi prodotti EAN/codici 096080313/M, 096080316/M, 098500116, 098500117, 098500118, 098500119, 096080376 e 096080377.",
-      "keep": "Originale integro; se richiesto, invio raccomandata entro 5 giorni lavorativi.",
-      "notes": "Regolamento ufficiale verificato. Acquisti entro il 18/12; non limitato ai negozi monomarca.",
-      "soldissimi": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/20987083-bialetti-scade-18-dicembre-2026",
-      "draw": "ENTRO IL 26/02/2027",
-      "drawSource": "https://concorso.bialetti.com/regolamento.pdf",
-      "drawVerified": "2026-12-13",
-      "verified": "2026-12-13",
-      "origin": "Ricontrollo Soldissimi 7–13/12/2026 (inclusi concorsi precedenti ancora validi)"
-    },
-    {
       "id": "C179",
       "category": "Supermercati / Prix",
       "name": "Prix - A Natale Buoni sotto l’albero con Foxer!",
@@ -2611,29 +2547,6 @@
       "verified": "2026-12-15",
       "origin": "Recupero manuale del monitoraggio del 15/12/2026",
       "drawSource": "https://vinciconhumana.it/regolamento.pdf",
-      "drawVerified": "2026-12-15"
-    },
-    {
-      "id": "C186",
-      "category": "Salumi / carne",
-      "name": "Tulip - Baconlovercontest",
-      "products": "Bacon Tulip 150 g; pancetta dolce/affumicata 100 g; Pulled Pork 550 g; Spareribs 550 g; stinco di prosciutto 600 g; Pork Cheeks 400 g; Mini Stinchi di Suino 500 g; Pulled Chicken 450 g; polpettine di suino o pollo e tacchino 340 g.",
-      "qty": "1 prodotto aderente",
-      "where": "Negozi fisici in Italia e siti di rivenditori italiani con documento parlante e consegna entro il 17/12.",
-      "start": "2026-11-06",
-      "end": "2026-12-17",
-      "prize": "250 maglioni natalizi Tulip, taglie assortite.",
-      "kind": "Instant win + eventuale recupero",
-      "how": "Registrarsi al sito, scegliere la taglia e caricare lo scontrino; in alternativa WhatsApp 3202041933, completando la registrazione iniziale via web.",
-      "site": "https://concorso.tulipfood.it",
-      "source": "https://concorso.tulipfood.it/regolamento.pdf",
-      "limits": "Uno scontrino = una partecipazione, anche se contiene più prodotti; un solo premio per tutta l'iniziativa.",
-      "keep": "Originale per 180 giorni dall'individuazione finale dei vincitori; eventuale raccomandata entro 5 giorni lavorativi dalla richiesta.",
-      "notes": "PDF ufficiale attuale conferma 06/11–17/12/2026. Non confondere con altre edizioni.",
-      "draw": "ENTRO IL 15/01/2027 (EVENTUALE RECUPERO)",
-      "verified": "2026-12-15",
-      "origin": "Recupero manuale del monitoraggio del 15/12/2026",
-      "drawSource": "https://concorso.tulipfood.it/regolamento.pdf",
       "drawVerified": "2026-12-15"
     }
   ],
@@ -3975,6 +3888,93 @@
       "draw": "ENTRO IL 15/01/2027 (EVENTUALE RECUPERO)",
       "drawVerified": "2026-12-09",
       "drawSource": "https://www.aiafood.com/uploads/WIN_74_26_Regolamento_AIA_CON_MULTICEDI_2026_DEFINITIVO_d9ba7eac86.pdf"
+    },
+    {
+      "category": "Tè / infusi",
+      "name": "Cupper - Vinci con Cupper",
+      "products": "Qualsiasi prodotto Cupper.",
+      "qty": "2 prodotti nello stesso scontrino",
+      "where": "Punti vendita fisici ed e-commerce che emettono documento parlante.",
+      "start": "2026-09-15",
+      "end": "2026-12-15",
+      "prize": "13 bollitori KitchenAid (1 a settimana) + voucher finale Boscolo per SPA/weekend.",
+      "kind": "Estrazione settimanale + finale",
+      "how": "Registrazione e upload dello scontrino sul sito del concorso.",
+      "site": "https://www.concorsocupper.it/",
+      "limits": "Partecipazioni multiple con documenti differenti.",
+      "keep": "Scontrino originale.",
+      "source": "https://www.concorsocupper.it/regolamento.pdf",
+      "notes": "Acquistare due prodotti Cupper nello stesso documento. Verifica 20/12/2026: il PDF disponibile rimanda all'edizione 2025, data 2026 non riconfermata; archiviato in base alla scadenza già registrata.",
+      "verified": "2026-10-18",
+      "id": "C058",
+      "origin": "20/11/2026"
+    },
+    {
+      "category": "Caffe",
+      "name": "L OR, Hag e Splendid - Turista in un sorso",
+      "products": "1 confezione/prodotto a marchio L OR, Hag o Splendid.",
+      "qty": "1 prodotto",
+      "where": "Punti vendita fisici ed e-commerce italiani aderenti.",
+      "start": "2026-09-15",
+      "end": "2026-12-15",
+      "prize": "13 iPad Mini, uno a settimana, + viaggio alle Maldive per 2 persone del valore di 6.500 euro.",
+      "kind": "Instant/estrazione settimanale + finale",
+      "how": "Registrazione, dati e upload del documento sul sito.",
+      "site": "https://www.turistainunsorso.it/",
+      "limits": "1 scontrino = 1 giocata; scontrini distinti ammessi.",
+      "keep": "Documento originale per 6 mesi.",
+      "source": "https://www.turistainunsorso.it/",
+      "notes": "Valide tutte e tre le marche indicate.",
+      "verified": "2026-09-29",
+      "id": "C059",
+      "origin": "20/11/2026"
+    },
+    {
+      "id": "C178",
+      "category": "Caffè",
+      "name": "Bialetti - L’Omino ti premia!",
+      "products": "Capsule Caffè d’Italia, Perfetto Moka macinato, macinato universale, caffè filtro, cialde ESE, Esperto Grani e capsule compatibili Nespresso Original, Dolce Gusto, Lavazza A Modo Mio.",
+      "qty": "1 prodotto aderente",
+      "where": "Punti vendita italiani e San Marino, supermercati, ipermercati, elettronica, casalinghi, negozi Bialetti e sito Bialetti.",
+      "start": "2026-09-10",
+      "end": "2026-12-18",
+      "prize": "200 kit moka/caffè/bottiglia (€81,78; 2 al giorno); 10 premi finali ciascuno con voucher caffè da €550 e MacBook Neo 13” 256GB (€699).",
+      "kind": "Instant win + estrazione finale",
+      "how": "Registrazione e caricamento foto scontrino parlante o conferma d’ordine Bialetti entro 23:59 del 18/12.",
+      "site": "https://concorso.bialetti.com/",
+      "source": "https://concorso.bialetti.com/regolamento.pdf",
+      "limits": "1 partecipazione per documento, max 1 premio giornaliero per persona nell'intera iniziativa; esclusi prodotti EAN/codici 096080313/M, 096080316/M, 098500116, 098500117, 098500118, 098500119, 096080376 e 096080377.",
+      "keep": "Originale integro; se richiesto, invio raccomandata entro 5 giorni lavorativi.",
+      "notes": "Regolamento ufficiale verificato. Acquisti entro il 18/12; non limitato ai negozi monomarca.",
+      "soldissimi": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/20987083-bialetti-scade-18-dicembre-2026",
+      "draw": "ENTRO IL 26/02/2027",
+      "drawSource": "https://concorso.bialetti.com/regolamento.pdf",
+      "drawVerified": "2026-12-13",
+      "verified": "2026-12-13",
+      "origin": "Ricontrollo Soldissimi 7–13/12/2026 (inclusi concorsi precedenti ancora validi)"
+    },
+    {
+      "id": "C186",
+      "category": "Salumi / carne",
+      "name": "Tulip - Baconlovercontest",
+      "products": "Bacon Tulip 150 g; pancetta dolce/affumicata 100 g; Pulled Pork 550 g; Spareribs 550 g; stinco di prosciutto 600 g; Pork Cheeks 400 g; Mini Stinchi di Suino 500 g; Pulled Chicken 450 g; polpettine di suino o pollo e tacchino 340 g.",
+      "qty": "1 prodotto aderente",
+      "where": "Negozi fisici in Italia e siti di rivenditori italiani con documento parlante e consegna entro il 17/12.",
+      "start": "2026-11-06",
+      "end": "2026-12-17",
+      "prize": "250 maglioni natalizi Tulip, taglie assortite.",
+      "kind": "Instant win + eventuale recupero",
+      "how": "Registrarsi al sito, scegliere la taglia e caricare lo scontrino; in alternativa WhatsApp 3202041933, completando la registrazione iniziale via web.",
+      "site": "https://concorso.tulipfood.it",
+      "source": "https://concorso.tulipfood.it/regolamento.pdf",
+      "limits": "Uno scontrino = una partecipazione, anche se contiene più prodotti; un solo premio per tutta l'iniziativa.",
+      "keep": "Originale per 180 giorni dall'individuazione finale dei vincitori; eventuale raccomandata entro 5 giorni lavorativi dalla richiesta.",
+      "notes": "PDF ufficiale attuale conferma 06/11–17/12/2026. Non confondere con altre edizioni.",
+      "draw": "ENTRO IL 15/01/2027 (EVENTUALE RECUPERO)",
+      "verified": "2026-12-15",
+      "origin": "Recupero manuale del monitoraggio del 15/12/2026",
+      "drawSource": "https://concorso.tulipfood.it/regolamento.pdf",
+      "drawVerified": "2026-12-15"
     }
   ],
   "products": [
@@ -7008,26 +7008,6 @@
       "drawVerified": "2026-12-15"
     },
     {
-      "id": "G038",
-      "brand": "Fabriano",
-      "name": "Win a Fabriano Set",
-      "start": "2026-12-09",
-      "end": "2026-12-17",
-      "prize": "10 set creativi Fabriano a scelta da €30.",
-      "kind": "Estrazione gratuita via Instagram",
-      "how": "Seguire @fabriano1264, commentare il post con #fabrianoset, completare il flusso DM automatico e scegliere il set.",
-      "limits": "Una partecipazione per utente, profilo pubblico abilitato ai DM; no desktop o profili con restrizioni; non cancellare commento.",
-      "where": "Instagram",
-      "site": "https://www.instagram.com/fabriano1264/",
-      "source": "https://regolamento.online/win-a-fabriano-set/",
-      "draw": "ENTRO IL 09/01/2027",
-      "notes": "Regolamento ufficiale verificato; nessun acquisto.",
-      "verified": "2026-12-15",
-      "origin": "Recupero manuale del monitoraggio del 15/12/2026",
-      "drawSource": "https://regolamento.online/win-a-fabriano-set/",
-      "drawVerified": "2026-12-15"
-    },
-    {
       "id": "G039",
       "brand": "Zucchi",
       "name": "Fritto Bell - Friggi e vinci l’armonia del Natale",
@@ -7340,11 +7320,31 @@
       "notes": "DOPPIA MECCANICA: solo scaldavivande via social sono gratuiti; per i forni serve acquisto. Fonte ufficiale per concorso e secondarie per gratuiti.",
       "verified": "2026-11-29",
       "verification": "sito promotore / fonte mista"
+    },
+    {
+      "id": "G038",
+      "brand": "Fabriano",
+      "name": "Win a Fabriano Set",
+      "start": "2026-12-09",
+      "end": "2026-12-17",
+      "prize": "10 set creativi Fabriano a scelta da €30.",
+      "kind": "Estrazione gratuita via Instagram",
+      "how": "Seguire @fabriano1264, commentare il post con #fabrianoset, completare il flusso DM automatico e scegliere il set.",
+      "limits": "Una partecipazione per utente, profilo pubblico abilitato ai DM; no desktop o profili con restrizioni; non cancellare commento.",
+      "where": "Instagram",
+      "site": "https://www.instagram.com/fabriano1264/",
+      "source": "https://regolamento.online/win-a-fabriano-set/",
+      "draw": "ENTRO IL 09/01/2027",
+      "notes": "Regolamento ufficiale verificato; nessun acquisto.",
+      "verified": "2026-12-15",
+      "origin": "Recupero manuale del monitoraggio del 15/12/2026",
+      "drawSource": "https://regolamento.online/win-a-fabriano-set/",
+      "drawVerified": "2026-12-15"
     }
   ],
-  "checkedAt": "2026-12-15",
-  "revision": "2026-12-15T15:20:37.549Z",
-  "checkScope": "Recupero manuale mirato del 15/12: confronto concorsi del catalogo 13/12, Soldissimi, fonti specialistiche e regolamenti; copertura parziale, non scansione esaustiva delle fonti obbligatorie.",
+  "checkedAt": "2026-12-20",
+  "revision": "2026-12-20T14:00:46.700Z",
+  "checkScope": "Controllo parziale: scadenze, indici portali e primo lotto di verifiche; ricerca e sincronizzazione da completare.",
   "pending": [
     {
       "id": "R02",
@@ -7663,81 +7663,95 @@
   ],
   "radarPolicy": "Solo concorsi trovati da ricerca autonoma su fonte primaria e non individuati nei principali portali di concorsi controllati; confronto documentato con data e siti. Non usare Radar come lista da verificare. Fonte assente/non verificata -> pending/freePending.",
   "sourceAudit": {
-    "checkedOn": "2026-12-15",
-    "window": "2026-12-02/2026-12-15 (controllo mirato; non esaustivo)",
-    "scope": "Recupero manuale mirato del 15/12: confronto concorsi del catalogo 13/12, Soldissimi, fonti specialistiche e regolamenti; copertura parziale, non scansione esaustiva delle fonti obbligatorie.",
+    "checkedOn": "2026-12-20",
+    "window": "2026-12-06/2026-12-20 (parziale)",
+    "scope": "Controllo parziale: scadenze, indici portali e primo lotto di verifiche; ricerca e sincronizzazione da completare.",
     "sources": [
+      {
+        "domain": "dimmicosacerchi.it",
+        "urls": [
+          "https://www.dimmicosacerchi.it/concorsi-a-premi/con-acquisto",
+          "https://www.dimmicosacerchi.it/concorsi-a-premi/gratuiti",
+          "https://www.dimmicosacerchi.it/tag/concorsi-tigota"
+        ],
+        "status": "parziale; acquisti e Tigotà indice obsoleto"
+      },
       {
         "domain": "soldissimi.it",
         "urls": [
-          "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci",
-          "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/20385393-elenco-concorsi-suddivisi-per-scadenza",
-          "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/20990099-vinci-con-humana-scade-20-dicembre",
-          "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21010461-amazon-locker-scade-20-dicembre-2026"
+          "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci"
         ],
-        "status": "parziale",
-        "candidates": 4
-      },
-      {
-        "domain": "scontrinofelice.it",
-        "urls": [
-          "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-san-pellegrino/",
-          "https://www.scontrinofelice.it/concorsi-gratuiti/concorso-gratuito-zucchi/"
-        ],
-        "status": "parziale (articoli aperti)",
-        "candidates": 2
-      },
-      {
-        "domain": "tentalafortuna.com",
-        "urls": [
-          "https://www.tentalafortuna.com/concorsi-a-premi/instant-win/pinko-christmas-dream-2026/",
-          "https://www.tentalafortuna.com/concorsi-a-premi/instant-win/fabriano-fabriano-set-2026/"
-        ],
-        "status": "parziale (articoli aperti)",
-        "candidates": 2
+        "status": "parziale; indice obsoleto e senza messaggi"
       },
       {
         "domain": "vincimi.it",
         "urls": [
-          "https://www.vincimi.it/estrazione/concorso-gratuito-pinko-christmas-dream-2026-vinci-una-escape-bowling-bag/"
+          "https://www.vincimi.it/"
         ],
-        "status": "parziale",
-        "candidates": 1
+        "status": "parziale; homepage aperta"
+      },
+      {
+        "domain": "tentalafortuna.com",
+        "urls": [
+          "https://www.tentalafortuna.com/"
+        ],
+        "status": "parziale; homepage aperta"
+      },
+      {
+        "domain": "scontrinofelice.it",
+        "urls": [
+          "https://www.scontrinofelice.it/"
+        ],
+        "status": "parziale; homepage aperta"
+      },
+      {
+        "domain": "campioniomaggiogratuiti.it",
+        "urls": [
+          "https://www.campioniomaggiogratuiti.it/"
+        ],
+        "status": "parziale; homepage aperta"
+      },
+      {
+        "domain": "omaggiomania.com",
+        "urls": [
+          "https://www.omaggiomania.com/"
+        ],
+        "status": "parziale; homepage aperta"
+      },
+      {
+        "domain": "viveregratis.it",
+        "urls": [
+          "https://www.viveregratis.it/"
+        ],
+        "status": "parziale; homepage aperta"
+      },
+      {
+        "domain": "scontrinofelice.it",
+        "urls": [
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/",
+          "https://www.scontrinofelice.it/concorsi-gratuiti/",
+          "https://www.scontrinofelice.it/concorsi-gratuiti/concorso-gratuito-ok-il-prezzo-e-giusto/"
+        ],
+        "status": "parziale; categorie indici obsoleti"
       },
       {
         "domain": "fonti primarie",
         "urls": [
-          "https://www.promozionitaliane.it/vinciunochefacasa/documenti/regolamento",
-          "https://vinciconhumana.it/regolamento.pdf",
-          "https://concorso.tulipfood.it/regolamento.pdf",
-          "https://lavazza-ti-porta-a-new-york.concorsi.lavazza.it/upl/loyalty/Reg_concorsocrm2026.pdf",
-          "https://regolamento.online/win-a-fabriano-set/",
-          "https://storage.googleapis.com/regolamenti/regolamento_26268.pdf",
-          "https://mypinko.pinko.com/optin?id_cmp=701R200002BJ4lSIAT&lcl=it"
+          "https://www.concorsocupper.it/regolamento.pdf",
+          "https://www.turistainunsorso.it/",
+          "https://concorso.bialetti.com/regolamento.pdf",
+          "https://concorso.tulipfood.it/regolamento.pdf"
         ],
-        "status": "6 regolamenti aperti, landing Pinko aperta; PDF Pinko non accessibile",
-        "candidates": 7
+        "status": "3 conferme 2026, Cupper PDF 2025; G038 PDF bloccato"
       }
     ],
-    "added": [
-      "C184",
-      "C185",
-      "C186",
-      "G036",
-      "G038",
-      "G039",
-      "RG024",
-      "RG025"
-    ],
+    "added": [],
     "archived": [
-      "C052",
-      "C053",
-      "C054",
-      "C055",
-      "C056",
-      "C057",
-      "C165",
-      "G016"
+      "C058",
+      "C059",
+      "C178",
+      "C186",
+      "G038"
     ],
     "unverified": [
       "R02",
@@ -7774,10 +7788,9 @@
     ],
     "backfillWindow": "non completata",
     "gaps": [
-      "Recupero manuale e ricognizione mirata, scansione integrale 14 giorni delle fonti obbligatorie non completata; nessun nuovo Radar esclusivo certificato.",
-      "Pinko: PDF non raggiungibile; Amazon Locker: regolamento da reperire. Action resta sospeso in attesa di conferma promotore.",
-      "L'aggiornamento automatico delle 12 risultava completato ma il file su main risultava ancora del 13/12."
+      "Scansione completa e recupero 120 giorni non terminati; verifica C058 edizione 2026 mancante. C041 ha prenotazione finale fino al 10/01/2027; mantenuta senza alterare la scadenza degli acquisti.",
+      "G038 archiviato secondo scadenza già registrata; PDF non riaccessibile."
     ],
-    "previousCheckedOn": "2026-12-13"
+    "previousCheckedOn": "2026-12-15"
   }
 }
