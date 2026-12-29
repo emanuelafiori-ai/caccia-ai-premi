@@ -2425,6 +2425,110 @@
       "origin": "Ricerca multi-fonte 29/12/2026",
       "drawSource": "https://sm.danone.it/2027/REGOLAMENTO_Vinci_Nintendo_Con_Danone_2027.pdf",
       "drawVerified": "2026-12-29"
+    },
+    {
+      "id": "C199",
+      "category": "Alimentari",
+      "name": "M&M’s di tutti i colori",
+      "products": "Tutti i prodotti M&M’s e Maltesers",
+      "qty": "1 prodotto",
+      "where": "Punti vendita aderenti in Italia e siti e-commerce aderenti con documento fiscale italiano",
+      "start": "2026-12-01",
+      "end": "2027-04-01",
+      "prize": "8 planetarie KitchenAid Artisan 4,7 L rosso imperiale",
+      "kind": "Instant win + estrazione riserve",
+      "how": "WhatsApp 3755352260; inviare PARTECIPO, seguire flusso con foto integrale e dati documento.",
+      "site": "https://www.scopriregolamento.it/promomms/",
+      "source": "https://www.scopriregolamento.it/promomms/",
+      "limits": "Una partecipazione per documento; massimo un premio instant win per consumatore.",
+      "keep": "Originale e incarti EAN se documento non inequivocabile fino al 09/09/2027; convalida tramite link entro 7 giorni.",
+      "draw": "ENTRO IL 09/04/2027 (riserve)",
+      "notes": "Regolamento ufficiale CO/15/2026; acquisti e gioco fino al 01/04/2027.",
+      "drawSource": "https://www.scopriregolamento.it/promomms/",
+      "drawVerified": "2026-12-29",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte e verifica regolamento 29/12/2026",
+      "previousPendingId": "R25",
+      "previousPending": {
+        "id": "R25",
+        "name": "M&M’s e Maltesers - M&M’s di tutti i colori",
+        "end": "2027-04-01",
+        "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21007666-m-m-scade-1-aprile-2027",
+        "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: https://www.scopriregolamento.it/promomms/ non accessibile.",
+        "notes": "Segnalazione di edizione CO/15/2026; planetaria KitchenAid. Non confondere con precedente Mars Disneyland.",
+        "verified": "2026-12-29",
+        "origin": "Ricerca multi-fonte 29/12/2026"
+      }
+    },
+    {
+      "id": "C200",
+      "category": "Cura della persona",
+      "name": "Borotalco - Prova a vincere l'esclusivo kit da viaggio 2027",
+      "products": "Prodotti Borotalco, escluse confezioni regalo; almeno un deodorante o bagnodoccia",
+      "qty": "2 prodotti nello stesso documento; bipacchi/multipacchi valgono 1",
+      "where": "Punti vendita che pubblicizzano il concorso, Italia e San Marino; online con vendita e spedizione da rivenditore con documento fiscale italiano",
+      "start": "2027-01-04",
+      "end": "2027-04-07",
+      "prize": "470 kit da viaggio Borotalco (€8,99 cad.), 5 al giorno",
+      "kind": "Instant win + riserve",
+      "how": "Dal 04/01/2027 registrarsi e caricare scontrino parlante intero; convalidare vincita entro 5 giorni con documento e dati.",
+      "site": "https://labellezzatipremia.it/kitviaggioborotalco",
+      "source": "https://labellezzatipremia.it/kitviaggioborotalco/assets/pdf/regolamento.pdf",
+      "limits": "Una giocata per documento; maggiorenni.",
+      "keep": "Originale e EAN per almeno 6 mesi dopo fine iniziativa.",
+      "draw": "ENTRO IL 31/05/2027 (riserve)",
+      "notes": "Non ancora iniziato: acquisti dal 04/01/2027. Edizione 2027 distinta da ottobre 2026.",
+      "drawSource": "https://labellezzatipremia.it/kitviaggioborotalco/assets/pdf/regolamento.pdf",
+      "drawVerified": "2026-12-29",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte e verifica regolamento 29/12/2026",
+      "previousPendingId": "R26",
+      "previousPending": {
+        "id": "R26",
+        "name": "Borotalco - kit da viaggio 2027",
+        "source": "https://www.dimmicosacerchi.it/concorsi-a-premi/con-acquisto",
+        "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE; indice del 28/12 segnala 470 kit ma il link apre edizione ottobre 2026.",
+        "notes": "Date non verificate.",
+        "verified": "2026-12-29",
+        "origin": "Ricerca multi-fonte 29/12/2026"
+      }
+    },
+    {
+      "id": "C201",
+      "category": "Alimentari",
+      "name": "Saikebon - Vinci un anno di Saikebon",
+      "products": "Cup Saikebon Original e Yakisoba; esclusi formati bag",
+      "qty": "1 cup",
+      "where": "Punti vendita fisici e relativi e-commerce in Italia e San Marino",
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "prize": "100 forniture annuali da 52 cup Saikebon",
+      "kind": "Instant win",
+      "how": "Registrarsi sul sito, inserire dati e caricare foto fronte/retro se necessario (PDF/JPG/PNG fino a 5 MB); giocare.",
+      "site": "https://vinciunannodisaikebon.it/",
+      "source": "https://vinciunannodisaikebon.it/storage/app/media/regolamento-saikebon.pdf",
+      "limits": "Più partecipazioni con documenti diversi.",
+      "keep": "Originale fino al 15/02/2027; convalida entro 5 giorni con documento identità e recapiti.",
+      "draw": "ASSEGNAZIONE ENTRO IL 15/02/2027",
+      "notes": "Recupero lacuna ottobre; ancora in corso al 29/12.",
+      "drawSource": "https://vinciunannodisaikebon.it/storage/app/media/regolamento-saikebon.pdf",
+      "drawVerified": "2026-12-29",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte e verifica regolamento 29/12/2026",
+      "previousPendingId": "R27",
+      "previousPending": {
+        "id": "R27",
+        "name": "Saikebon - Vinci un anno di Saikebon",
+        "start": "2026-10-01",
+        "end": "2026-12-31",
+        "products": "1 cup Saikebon, esclusi bag (secondo segnalazione).",
+        "prize": "100 forniture da 52 cup",
+        "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-saikebon/",
+        "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE; landing non accessibile.",
+        "notes": "Recupero segnalazione ottobre; non verificato come attivo.",
+        "verified": "2026-12-29",
+        "origin": "Ricerca multi-fonte 29/12/2026"
+      }
     }
   ],
   "archived": [
@@ -8796,8 +8900,8 @@
     }
   ],
   "checkedAt": "2026-12-29",
-  "revision": "2026-12-29T11:04:28.000Z",
-  "checkScope": "Scadenze, indici di 8 portali, regolamenti mirati e recupero ottobre: copertura parziale.",
+  "revision": "2026-12-29T11:04:29.000Z",
+  "checkScope": "Ricerca multi-fonte e recupero ottobre; tre segnalazioni promosse dopo regolamento ufficiale. Copertura parziale.",
   "pending": [
     {
       "id": "R02",
@@ -8959,38 +9063,6 @@
       "source": "https://www.campioniomaggiogratuiti.it/concorso-finish-tigota/",
       "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE; indice aggiornato ma articolo DMC aperto mostra dicembre; fonte primaria gennaio non reperita.",
       "notes": "Non confondere con C159; non acquistare prima della verifica.",
-      "verified": "2026-12-29",
-      "origin": "Ricerca multi-fonte 29/12/2026"
-    },
-    {
-      "id": "R25",
-      "name": "M&M’s e Maltesers - M&M’s di tutti i colori",
-      "end": "2027-04-01",
-      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21007666-m-m-scade-1-aprile-2027",
-      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: https://www.scopriregolamento.it/promomms/ non accessibile.",
-      "notes": "Segnalazione di edizione CO/15/2026; planetaria KitchenAid. Non confondere con precedente Mars Disneyland.",
-      "verified": "2026-12-29",
-      "origin": "Ricerca multi-fonte 29/12/2026"
-    },
-    {
-      "id": "R26",
-      "name": "Borotalco - kit da viaggio 2027",
-      "source": "https://www.dimmicosacerchi.it/concorsi-a-premi/con-acquisto",
-      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE; indice del 28/12 segnala 470 kit ma il link apre edizione ottobre 2026.",
-      "notes": "Date non verificate.",
-      "verified": "2026-12-29",
-      "origin": "Ricerca multi-fonte 29/12/2026"
-    },
-    {
-      "id": "R27",
-      "name": "Saikebon - Vinci un anno di Saikebon",
-      "start": "2026-10-01",
-      "end": "2026-12-31",
-      "products": "1 cup Saikebon, esclusi bag (secondo segnalazione).",
-      "prize": "100 forniture da 52 cup",
-      "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-saikebon/",
-      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE; landing non accessibile.",
-      "notes": "Recupero segnalazione ottobre; non verificato come attivo.",
       "verified": "2026-12-29",
       "origin": "Ricerca multi-fonte 29/12/2026"
     }
@@ -9208,7 +9280,7 @@
   "sourceAudit": {
     "checkedOn": "2026-12-29",
     "window": "2026-12-15/2026-12-29 (parziale)",
-    "scope": "Scadenze, indici di 8 portali, regolamenti mirati e recupero ottobre: copertura parziale.",
+    "scope": "Scadenze, indici 8 portali, regolamenti mirati e recupero ottobre; copertura parziale.",
     "sources": [
       {
         "domain": "Soldissimi",
@@ -9316,13 +9388,40 @@
           "https://sm.danone.it/2027/concorso.asp"
         ],
         "status": "4 regolamenti letti, due screenshot non disponibili; Tigotà homepage"
+      },
+      {
+        "domain": "Regolamenti ufficiali (recupero checkpoint 3)",
+        "urls": [
+          "https://www.scopriregolamento.it/promomms/",
+          "https://labellezzatipremia.it/kitviaggioborotalco/assets/pdf/regolamento.pdf",
+          "https://vinciunannodisaikebon.it/storage/app/media/regolamento-saikebon.pdf",
+          "https://vinciunannodisaikebon.it/"
+        ],
+        "status": "ok: PDF aperti e condizioni lette per C199, C200 e C201"
+      },
+      {
+        "domain": "Campioni Omaggi Gratuiti",
+        "urls": [
+          "https://www.campioniomaggiogratuiti.it/concorso-finish-tigota/"
+        ],
+        "status": "parziale: articolo ora accessibile; regolamento ufficiale non acquisito"
+      },
+      {
+        "domain": "Clivet",
+        "urls": [
+          "https://www.clivetrealizzaituoisogni.it/pdf/regolamento.pdf"
+        ],
+        "status": "bloccato: regolamento non accessibile"
       }
     ],
     "added": [
       "C198",
       "G048",
       "G049",
-      "G050"
+      "G050",
+      "C199",
+      "C200",
+      "C201"
     ],
     "archived": [
       "C067",
@@ -9348,9 +9447,6 @@
       "R22",
       "R23",
       "R24",
-      "R25",
-      "R26",
-      "R27",
       "RG001",
       "RG002",
       "RG003",
@@ -9374,14 +9470,28 @@
       "RG026",
       "RG027"
     ],
-    "backfillWindow": "Ricognizione mirata ottobre (Saikebon, Goleador, Borotalco); non esaurita finestra 31/08–29/12.",
+    "backfillWindow": "Ricognizione mirata ottobre (Saikebon recuperato C201; Goleador e Borotalco ottobre residui), non esaurita finestra 31/08–29/12.",
     "gaps": [
       "Paginazione e sezioni social/avvento/premi certi non esaurite; volantini non completati.",
-      "Finish gennaio, Borotalco, M&M, Clivet e Saikebon: fonti primarie mancanti o non accessibili; mantenuti in verifica.",
       "Screenshot PDF PanPiuma, Danone e Poiatti non disponibili; testo consultato.",
-      "Goleador, ulteriori scadenze elenco Soldissimi e storico 120 giorni da riconciliare."
+      "Goleador, ulteriori scadenze elenco Soldissimi e storico 120 giorni da riconciliare.",
+      "R24 Finish gennaio e RG027 Clivet restano da verificare. Borotalco ottobre 2026 distinto da C200, regolamento specifico da recuperare."
     ],
     "previousCheckedOn": "2026-12-27",
-    "revision": "2026-12-29T11:04:28.000Z"
+    "revision": "2026-12-29T11:04:29.000Z",
+    "promoted": [
+      {
+        "from": "R25",
+        "to": "C199"
+      },
+      {
+        "from": "R26",
+        "to": "C200"
+      },
+      {
+        "from": "R27",
+        "to": "C201"
+      }
+    ]
   }
 }
