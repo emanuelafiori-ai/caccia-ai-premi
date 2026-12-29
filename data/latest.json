@@ -2,7 +2,7 @@
   "kind": "acquista-vinci-masterlist",
   "schema": 1,
   "updated": "2026-12-29",
-  "sourceName": "Master List operativa 27/12/2026 – recupero monitoraggio",
+  "sourceName": "Master List operativa 29/12/2026",
   "contests": [
     {
       "category": "Surgelati / snack salati",
@@ -2401,6 +2401,30 @@
       "drawSource": "https://it.coca-colahellenic.com/content/dam/cch/it/documents/prodotti-e-promozioni/promozioni/2026/2026%20COCA-COLA%20-%20VINCI%20CON%20COCA-COLA%20E%20KEBHOUZE%20-%20CHRISTMAS%20co%20instant%20win%20WhatsApp%20OCRtag%2006.11.2026%20DEF.pdf.downloadasset.pdf",
       "drawVerified": "2026-12-27",
       "soldissimi": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21011606-coca-cola-kebhouze-scade-10-gennaio-2027"
+    },
+    {
+      "id": "C198",
+      "category": "Alimentari / yogurt",
+      "name": "Danone Super Mario - Vinci Nintendo con Danone 2027",
+      "products": "Bipack yogurt Danone con confetti di cioccolato e pubblicità del concorso, gusti disponibili.",
+      "qty": "1 bipack",
+      "where": "Ipermercati, supermercati, superette e discount fisici in Italia e San Marino.",
+      "start": "2026-12-15",
+      "end": "2027-12-14",
+      "prize": "12 Nintendo Switch 2 con Mario Tennis Fever, una al mese (€579,98 ciascuna).",
+      "kind": "Instant win mensile",
+      "how": "Registrazione e dati dello scontrino parlante (data, ora, numero fiscale, totale) sul sito.",
+      "site": "https://sm.danone.it/2027/concorso.asp",
+      "source": "https://sm.danone.it/2027/REGOLAMENTO_Vinci_Nintendo_Con_Danone_2027.pdf",
+      "limits": "Una giocata per scontrino; ulteriori con documenti diversi; maggiorenni residenti/domiciliati in Italia o San Marino.",
+      "keep": "Originale anche non vincente; se vincente inviare originale, dati e copia documento entro 7 giorni; ricezione entro 31/01/2028.",
+      "draw": "NESSUNA ESTRAZIONE FINALE",
+      "notes": "Edizione 2027; il premio non assegnato nel mese si accumula al successivo. PDF letto, screenshot non disponibile.",
+      "soldissimi": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21009545-danone-yogoloso-super-mario-scade-14-dicembre-2027",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte 29/12/2026",
+      "drawSource": "https://sm.danone.it/2027/REGOLAMENTO_Vinci_Nintendo_Con_Danone_2027.pdf",
+      "drawVerified": "2026-12-29"
     }
   ],
   "archived": [
@@ -8109,6 +8133,66 @@
       "origin": "Recupero manuale e verifica regolamenti 27/12/2026",
       "drawSource": "https://www.mela-pinklady.com/app/uploads/2026/12/REGLEMENT_CRM_IT_Joy-of-being-together-1.pdf",
       "drawVerified": "2026-12-27"
+    },
+    {
+      "id": "G048",
+      "brand": "WINDTRE",
+      "name": "WINDAY - Concorso di Natale 2026",
+      "start": "2026-12-14",
+      "end": "2027-01-06",
+      "prize": "100 premi al giorno: TV Samsung, PS5, Galaxy S26 FE, Ray-Ban Meta, 96 buoni Amazon da €10; anche Fiat 500 Hybrid il 25/12 e 06/01.",
+      "kind": "Instant win giornaliero + recupero",
+      "how": "Aprire app WINDTRE, sezione WINDAY, accettare regolamento e giocare ogni giorno.",
+      "limits": "Una giocata al giorno; clienti WINDTRE iscritti WINDAY, dai 14 anni, offerta attiva e in regola.",
+      "where": "App WINDTRE",
+      "site": "https://www.windtre.it/winday",
+      "source": "https://www.windtre.it/Document/winday/2026/dic26/W3_2026_CO_Contest_Natale_2026_Regolamento_depo.pdf",
+      "draw": "EVENTUALE RECUPERO ENTRO IL 28/02/2027",
+      "notes": "Nessun nuovo acquisto richiesto. In caso di vincita confermare subito e restituire modulo entro 7 giorni; mantenere offerta e iscrizione attive.",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte 29/12/2026",
+      "drawSource": "https://www.windtre.it/Document/winday/2026/dic26/W3_2026_CO_Contest_Natale_2026_Regolamento_depo.pdf",
+      "drawVerified": "2026-12-29"
+    },
+    {
+      "id": "G049",
+      "brand": "PanPiuma",
+      "name": "Natale con PanPiuma",
+      "start": "2026-12-25",
+      "end": "2027-01-10",
+      "prize": "85 calamite (5 al giorno) e 3 kit influencer da €213.",
+      "kind": "Concorso creativo social con giuria",
+      "how": "Pubblicare foto natalizia originale con confezione PanPiuma visibile su Facebook o Instagram, tag profilo ufficiale e #PanPiuma.",
+      "limits": "Maggiorenni Italia/San Marino; 1 foto diversa al giorno, max 17; vietate foto create o modificate con AI; max 1 calamita.",
+      "where": "Facebook o Instagram",
+      "site": "https://www.panpiuma.it/",
+      "source": "https://www.panpiuma.it/wp-content/uploads/2026/12/Regolamento_Natale_con_PanPiuma.pdf",
+      "draw": "SELEZIONE FINALE 10/01/2027",
+      "notes": "Nessuno scontrino richiesto, serve confezione riconoscibile. Selezione per merito creativo, non a sorte. PDF testuale letto; screenshot non disponibile.",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte 29/12/2026",
+      "drawSource": "https://www.panpiuma.it/wp-content/uploads/2026/12/Regolamento_Natale_con_PanPiuma.pdf",
+      "drawVerified": "2026-12-29"
+    },
+    {
+      "id": "G050",
+      "brand": "Karpos",
+      "name": "Vinci 3 giorni di sci in Alta Badia",
+      "start": "2026-12-18",
+      "end": "2027-01-18",
+      "prize": "2 soggiorni per 2 persone di 3 giorni/2 notti a Corvara con 2 ski pass, €1.230 ciascuno.",
+      "kind": "Estrazione gratuita",
+      "how": "Compilare form sul sito del concorso.",
+      "limits": "Una registrazione per persona; maggiorenni residenti/domiciliati nei Paesi ammessi, inclusa Italia.",
+      "where": "Online",
+      "site": "https://altabadia.karpos-outdoor.com",
+      "source": "https://static.leevia.com/campaigns/4082/regulations/original/altakarpos-3hwqf6_58d88e93a8091b9ca8c7e8fea2c83dfc_u3upx9.pdf",
+      "draw": "ENTRO IL 27/01/2027",
+      "notes": "Soggiorno tra 20/03 e 04/04/2027 secondo disponibilità, trasporto escluso; accettazione entro termine comunicato (almeno 5 giorni). Landing non accessibile nello strumento, regolamento verificato.",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte 29/12/2026",
+      "drawSource": "https://static.leevia.com/campaigns/4082/regulations/original/altakarpos-3hwqf6_58d88e93a8091b9ca8c7e8fea2c83dfc_u3upx9.pdf",
+      "drawVerified": "2026-12-29"
     }
   ],
   "freeRadar": [
@@ -8712,8 +8796,8 @@
     }
   ],
   "checkedAt": "2026-12-29",
-  "revision": "2026-12-29T11:04:27.000Z",
-  "checkScope": "Checkpoint 1: scadenze catalogo e prime fonti, copertura parziale.",
+  "revision": "2026-12-29T11:04:28.000Z",
+  "checkScope": "Scadenze, indici di 8 portali, regolamenti mirati e recupero ottobre: copertura parziale.",
   "pending": [
     {
       "id": "R02",
@@ -8862,6 +8946,53 @@
       "reviewReason": "PDF ufficiale scansionato senza testo; non verificato integralmente.",
       "notes": "Insegna Superò; controllare regolamento e prodotti prima di acquistare. PDF https://www.supero.it/assets/documents/regolamento-la-magia-della-befana-2027.pdf",
       "verified": "2026-12-27"
+    },
+    {
+      "id": "R24",
+      "name": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "where": "Tigotà",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "playEnd": "2027-02-10",
+      "products": "Secondo segnalazione: 2 prodotti Finish, di cui un additivo 250 ml.",
+      "prize": "1.600 gift card Tigotà da €25 secondo segnalazione",
+      "source": "https://www.campioniomaggiogratuiti.it/concorso-finish-tigota/",
+      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE; indice aggiornato ma articolo DMC aperto mostra dicembre; fonte primaria gennaio non reperita.",
+      "notes": "Non confondere con C159; non acquistare prima della verifica.",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte 29/12/2026"
+    },
+    {
+      "id": "R25",
+      "name": "M&M’s e Maltesers - M&M’s di tutti i colori",
+      "end": "2027-04-01",
+      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21007666-m-m-scade-1-aprile-2027",
+      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: https://www.scopriregolamento.it/promomms/ non accessibile.",
+      "notes": "Segnalazione di edizione CO/15/2026; planetaria KitchenAid. Non confondere con precedente Mars Disneyland.",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte 29/12/2026"
+    },
+    {
+      "id": "R26",
+      "name": "Borotalco - kit da viaggio 2027",
+      "source": "https://www.dimmicosacerchi.it/concorsi-a-premi/con-acquisto",
+      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE; indice del 28/12 segnala 470 kit ma il link apre edizione ottobre 2026.",
+      "notes": "Date non verificate.",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte 29/12/2026"
+    },
+    {
+      "id": "R27",
+      "name": "Saikebon - Vinci un anno di Saikebon",
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "products": "1 cup Saikebon, esclusi bag (secondo segnalazione).",
+      "prize": "100 forniture da 52 cup",
+      "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-saikebon/",
+      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE; landing non accessibile.",
+      "notes": "Recupero segnalazione ottobre; non verificato come attivo.",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte 29/12/2026"
     }
   ],
   "freePending": [
@@ -9061,13 +9192,23 @@
       "reviewReason": "Regolamento ufficiale trovato; premio e URL esatto di gioco ancora da completare.",
       "pending": "Serve carta Mastercard idonea e prima aggiunta a Click to Pay; nessun acquisto secondo documento. Termine ore 17.",
       "verified": "2026-12-27"
+    },
+    {
+      "id": "RG027",
+      "name": "Clivet - esperienze Milan e maglie autografate",
+      "end": "2027-01-06",
+      "source": "https://www.scontrinofelice.it/concorsi-gratuiti/concorso-gratuito-clivet/",
+      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: https://www.clivetrealizzaituoisogni.it/pdf/regolamento.pdf non accessibile.",
+      "notes": "Scadenza indicata dall'aggregatore.",
+      "verified": "2026-12-29",
+      "origin": "Ricerca multi-fonte 29/12/2026"
     }
   ],
   "radarPolicy": "Solo concorsi trovati da ricerca autonoma su fonte primaria e non individuati nei principali portali di concorsi controllati; confronto documentato con data e siti. Non usare Radar come lista da verificare. Fonte assente/non verificata -> pending/freePending.",
   "sourceAudit": {
     "checkedOn": "2026-12-29",
     "window": "2026-12-15/2026-12-29 (parziale)",
-    "scope": "Checkpoint 1: scadenze catalogo e prime fonti, copertura parziale.",
+    "scope": "Scadenze, indici di 8 portali, regolamenti mirati e recupero ottobre: copertura parziale.",
     "sources": [
       {
         "domain": "Soldissimi",
@@ -9105,9 +9246,84 @@
           "https://www.ilviaggiatorgoloso.it/it/regolamento/regolamento-24-giorni-vincenti"
         ],
         "status": "parziale: controllo scadenze, PDF Poiatti screenshot non disponibile"
+      },
+      {
+        "domain": "Tenta la Fortuna",
+        "urls": [
+          "https://www.tentalafortuna.com/concorsi-a-premi/"
+        ],
+        "status": "parziale: indice ottobre"
+      },
+      {
+        "domain": "Scontrino Felice",
+        "urls": [
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/",
+          "https://www.scontrinofelice.it/concorsi-gratuiti/",
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-danone-super-mario/",
+          "https://www.scontrinofelice.it/concorsi-gratuiti/concorso-gratuito-clivet/",
+          "https://www.scontrinofelice.it/concorsi-gratuiti/concorso-gratuito-karpos/"
+        ],
+        "status": "parziale: categorie fino al 15/12, articoli mirati"
+      },
+      {
+        "domain": "Campioni Omaggio Gratuiti",
+        "urls": [
+          "https://www.campioniomaggiogratuiti.it/concorsi-a-premi/concorsi-con-acquisto/",
+          "https://www.campioniomaggiogratuiti.it/concorsi-a-premi/concorsi-gratuiti/"
+        ],
+        "status": "parziale: indice acquisti obsoleto; articolo Finish non accessibile"
+      },
+      {
+        "domain": "OmaggioMania",
+        "urls": [
+          "https://www.omaggiomania.com/concorsi-a-premi/"
+        ],
+        "status": "parziale"
+      },
+      {
+        "domain": "VivereGratis",
+        "urls": [
+          "https://www.viveregratis.it/categoria/concorsi"
+        ],
+        "status": "parziale"
+      },
+      {
+        "domain": "Soldissimi scadenze",
+        "urls": [
+          "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/20385393-elenco-concorsi-suddivisi-per-scadenza"
+        ],
+        "status": "parziale"
+      },
+      {
+        "domain": "DimmiCosaCerchi articoli",
+        "urls": [
+          "https://www.dimmicosacerchi.it/concorso-borotalco.html",
+          "https://www.dimmicosacerchi.it/concorso-mms.html",
+          "https://www.dimmicosacerchi.it/vinci-card-tigota-con-finish.html",
+          "https://www.dimmicosacerchi.it/concorso-panpiuma.html"
+        ],
+        "status": "parziale: primi tre articoli discordanti con indice"
+      },
+      {
+        "domain": "Fonti primarie",
+        "urls": [
+          "https://www.tigota.it/",
+          "https://www.windtre.it/winday",
+          "https://sm.danone.it/2027/REGOLAMENTO_Vinci_Nintendo_Con_Danone_2027.pdf",
+          "https://www.windtre.it/Document/winday/2026/dic26/W3_2026_CO_Contest_Natale_2026_Regolamento_depo.pdf",
+          "https://www.panpiuma.it/wp-content/uploads/2026/12/Regolamento_Natale_con_PanPiuma.pdf",
+          "https://static.leevia.com/campaigns/4082/regulations/original/altakarpos-3hwqf6_58d88e93a8091b9ca8c7e8fea2c83dfc_u3upx9.pdf",
+          "https://sm.danone.it/2027/concorso.asp"
+        ],
+        "status": "4 regolamenti letti, due screenshot non disponibili; Tigotà homepage"
       }
     ],
-    "added": [],
+    "added": [
+      "C198",
+      "G048",
+      "G049",
+      "G050"
+    ],
     "archived": [
       "C067",
       "C144",
@@ -9131,6 +9347,10 @@
       "R21",
       "R22",
       "R23",
+      "R24",
+      "R25",
+      "R26",
+      "R27",
       "RG001",
       "RG002",
       "RG003",
@@ -9151,14 +9371,17 @@
       "RG023",
       "RG024",
       "RG025",
-      "RG026"
+      "RG026",
+      "RG027"
     ],
-    "backfillWindow": "non completata",
+    "backfillWindow": "Ricognizione mirata ottobre (Saikebon, Goleador, Borotalco); non esaurita finestra 31/08–29/12.",
     "gaps": [
-      "Ricerca altre fonti e recupero storico non conclusi.",
-      "C041 e C154 conservati: termine giocata successivo alla fine acquisti."
+      "Paginazione e sezioni social/avvento/premi certi non esaurite; volantini non completati.",
+      "Finish gennaio, Borotalco, M&M, Clivet e Saikebon: fonti primarie mancanti o non accessibili; mantenuti in verifica.",
+      "Screenshot PDF PanPiuma, Danone e Poiatti non disponibili; testo consultato.",
+      "Goleador, ulteriori scadenze elenco Soldissimi e storico 120 giorni da riconciliare."
     ],
     "previousCheckedOn": "2026-12-27",
-    "revision": "2026-12-29T11:04:27.000Z"
+    "revision": "2026-12-29T11:04:28.000Z"
   }
 }
