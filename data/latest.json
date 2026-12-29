@@ -1,7 +1,7 @@
 {
   "kind": "acquista-vinci-masterlist",
   "schema": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "sourceName": "Master List operativa 27/12/2026 – recupero monitoraggio",
   "contests": [
     {
@@ -27,109 +27,6 @@
       "draw": "ENTRO IL 12/02/2027",
       "drawSource": "https://www.buitoni.it/sites/default/files/2026-08/VINCI_UNA_NINJA_AIR_FRYER_CON_BUITONI_PANZEROTTI.pdf",
       "drawVerified": "2026-12-09"
-    },
-    {
-      "category": "Animali",
-      "name": "Purina 2026 - Vinci ogni settimana",
-      "products": "Qualsiasi prodotto Purina aderente all’iniziativa.",
-      "qty": "Almeno € 5 di prodotti Purina in un unico documento",
-      "where": "Punti vendita fisici ed e-commerce italiani aderenti; documento parlante.",
-      "start": "2026-09-07",
-      "end": "2026-12-27",
-      "prize": "16 Samsung Galaxy A57 5G 256 GB, uno ogni settimana.",
-      "kind": "Instant win settimanale",
-      "how": "Registrazione sul sito, inserimento dati e caricamento del documento d’acquisto.",
-      "site": "https://www.promozionitaliane.it/concorsopurina2026/",
-      "limits": "1 documento = 1 giocata; massimo 1 premio per partecipante.",
-      "keep": "Documento d’acquisto originale.",
-      "source": "https://www.promozionitaliane.it/concorsopurina2026/",
-      "notes": "Soglia calcolata sui prodotti Purina presenti nello stesso documento.",
-      "verified": "2026-09-15",
-      "id": "C067",
-      "origin": "20/11/2026"
-    },
-    {
-      "category": "Pasta / Sicilia",
-      "name": "Alberto Poiatti - Un Primo da Premio",
-      "products": "Pasta Alberto Poiatti 1 kg, referenze Tabella A del regolamento.",
-      "qty": "2 confezioni, unico scontrino parlante",
-      "where": "GDO fisica in Sicilia; escluso online.",
-      "start": "2026-11-02",
-      "end": "2026-12-28",
-      "prize": "57 buoni spesa da €100; Fiat 500 Hybrid finale.",
-      "kind": "Instant win + estrazione finale",
-      "how": "Registrazione sul sito, dati e foto documento.",
-      "site": "https://www.unprimodapremio.it/",
-      "limits": "Multipack conta come una confezione; altri limiti vedere regolamento.",
-      "keep": "Scontrino originale ed EAN dei prodotti.",
-      "source": "https://www.unprimodapremio.it/assets/pdf/regolamento.pdf",
-      "notes": "Acquisto e gioco fino al 28/12; finale entro 31/03/2027. Già su Soldissimi.",
-      "verified": "2026-11-24",
-      "id": "C144",
-      "origin": "24/11/2026",
-      "draw": "ENTRO IL 31/03/2027 (FINALE)",
-      "drawSource": "https://www.unprimodapremio.it/assets/pdf/regolamento.pdf",
-      "drawVerified": "2026-12-06"
-    },
-    {
-      "category": "Pet food",
-      "name": "Gourmet Purina - L arte dell eccellenza",
-      "products": "Prodotti Gourmet Purina inclusi nell elenco ufficiale.",
-      "qty": "Almeno 6,99 euro di prodotti",
-      "where": "Punti vendita fisici ed e-commerce nazionali aderenti.",
-      "start": "2026-04-13",
-      "end": "2026-12-28",
-      "prize": "25 ritratti personalizzati del proprio gatto stampati su tela.",
-      "kind": "Instant win / estrazione periodica",
-      "how": "Registrazione e caricamento dello scontrino sul sito della promozione.",
-      "site": "Vedi regolamento/fonte",
-      "limits": "Scontrini distinti ammessi; seguire i limiti del regolamento.",
-      "keep": "Scontrino originale; in caso di vincita foto del gatto.",
-      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/20957015-gourmet-purina-scade-28-dicembre-2026",
-      "notes": "Concorso dedicato ai possessori di gatto.",
-      "verified": "2026-09-29",
-      "id": "C068",
-      "origin": "20/11/2026"
-    },
-    {
-      "category": "Equitazione / accessori",
-      "name": "Horse Garage - Vinci Audi RS3 Sportback",
-      "products": "Corsi Horse Pass, carte, abbigliamento e accessori Horse Garage; i ticket variano in base al prodotto/spesa.",
-      "qty": "Ticket secondo prodotto; in generale ogni 10 euro genera possibilita aggiuntive",
-      "where": "Horsegarage.it e corner autorizzati.",
-      "start": "2026-08-18",
-      "end": "2026-12-28",
-      "prize": "Audi RS3 Sportback usata in estrazione finale.",
-      "kind": "Estrazione finale",
-      "how": "Acquisto con rilascio di ticket/codice e attivazione sul sito.",
-      "site": "https://horsegarage.it/",
-      "limits": "Piu ticket in base alla spesa/prodotto; esiste anche una modalita gratuita alternativa.",
-      "keep": "Prova acquisto, ticket/codici e account.",
-      "source": "https://horsegarage.it/pages/regolamento-concorso-a-premi",
-      "notes": "La presenza di modalita gratuita e indicata nelle note; la riga resta utile per la partecipazione tramite acquisto.",
-      "verified": "2026-09-29",
-      "id": "C069",
-      "origin": "20/11/2026"
-    },
-    {
-      "category": "Alimenti infanzia",
-      "name": "Nestle MIO - Il MIO ricordo piu bello",
-      "products": "MIO Formaggini, latte crescita, merende in vasetto, pouches, crackers e biscotti; yogurt esclusi.",
-      "qty": "1 prodotto MIO",
-      "where": "Punti vendita fisici ed e-commerce con documento parlante.",
-      "start": "2026-08-31",
-      "end": "2026-12-28",
-      "prize": "Ogni giorno: 100 ricordi animati, 10 cofanetti dei ricordi e 1 fotocamera istantanea Kodak Printomatic.",
-      "kind": "Instant win giornaliero",
-      "how": "Registrazione, dati e upload del documento sul sito Nestle MIO.",
-      "site": "https://www.nestlemio.it/",
-      "limits": "1 documento = 1 giocata; scontrini distinti ammessi; limiti di vincita per tipologia premio.",
-      "keep": "Documento originale.",
-      "source": "https://www.promozionitaliane.it/ilmioricordo/documenti/regolamento",
-      "notes": "Yogurt MIO esclusi.",
-      "verified": "2026-09-29",
-      "id": "C070",
-      "origin": "20/11/2026"
     },
     {
       "category": "Igiene / Acqua & Sapone",
@@ -2177,30 +2074,6 @@
       "origin": "Integrazione puntuale 13/12/2026 su segnalazione utente"
     },
     {
-      "id": "C180",
-      "category": "Giocattoli / online",
-      "name": "Pen’Up 3D - 5 soggiorni in famiglia",
-      "products": "Penna 3D Pack Completo Natale o Pack Maxi Natale (non altri prodotti).",
-      "qty": "1 pack = 1 partecipazione",
-      "where": "Solo e-commerce penup3d.com; consegna in Paese ammesso, inclusa Italia.",
-      "start": "2026-12-04",
-      "end": "2026-12-27",
-      "prize": "5 soggiorni in parco divertimenti in UE, fino a 4 persone, fino a €1.500 ciascuno.",
-      "kind": "Estrazione finale",
-      "how": "Ordine pagato entro 20:00 del 27/12; partecipazione automatica, senza form.",
-      "site": "https://penup3d.com/it-it/",
-      "source": "https://penup3d.com/pages/reglement-jeu-concours-noel",
-      "limits": "Una chance per pack; max 1 premio per nucleo familiare anche tra concorso acquisto e social gratuito; resi/annullamenti non validi.",
-      "keep": "Conservare conferma ordine e recapiti; vincita subordinata al mantenimento dell’ordine.",
-      "notes": "Regolamento ufficiale francese verificato: Italia ammessa. Non confondere con la fase gratuita social.",
-      "soldissimi": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21009578-pen-up-acquisti-sul-sito-scade-27-dicembre-2026",
-      "draw": "27/12/2026 ORE 21:00",
-      "drawSource": "https://penup3d.com/pages/reglement-jeu-concours-noel",
-      "drawVerified": "2026-12-13",
-      "verified": "2026-12-13",
-      "origin": "Ricontrollo Soldissimi 7–13/12/2026 (inclusi concorsi precedenti ancora validi)"
-    },
-    {
       "id": "C181",
       "category": "Cinema / Notorious Cinemas",
       "name": "Notorious Cinemas - Vinci Disneyland Paris con Doomsday",
@@ -4233,6 +4106,139 @@
       "origin": "Recupero manuale del monitoraggio del 15/12/2026",
       "drawSource": "https://vinciconhumana.it/regolamento.pdf",
       "drawVerified": "2026-12-15"
+    },
+    {
+      "category": "Animali",
+      "name": "Purina 2026 - Vinci ogni settimana",
+      "products": "Qualsiasi prodotto Purina aderente all’iniziativa.",
+      "qty": "Almeno € 5 di prodotti Purina in un unico documento",
+      "where": "Punti vendita fisici ed e-commerce italiani aderenti; documento parlante.",
+      "start": "2026-09-07",
+      "end": "2026-12-27",
+      "prize": "16 Samsung Galaxy A57 5G 256 GB, uno ogni settimana.",
+      "kind": "Instant win settimanale",
+      "how": "Registrazione sul sito, inserimento dati e caricamento del documento d’acquisto.",
+      "site": "https://www.promozionitaliane.it/concorsopurina2026/",
+      "limits": "1 documento = 1 giocata; massimo 1 premio per partecipante.",
+      "keep": "Documento d’acquisto originale.",
+      "source": "https://www.promozionitaliane.it/concorsopurina2026/",
+      "notes": "Soglia calcolata sui prodotti Purina presenti nello stesso documento.",
+      "verified": "2026-09-15",
+      "id": "C067",
+      "origin": "20/11/2026"
+    },
+    {
+      "category": "Pasta / Sicilia",
+      "name": "Alberto Poiatti - Un Primo da Premio",
+      "products": "Pasta Alberto Poiatti 1 kg, referenze Tabella A del regolamento.",
+      "qty": "2 confezioni, unico scontrino parlante",
+      "where": "GDO fisica in Sicilia; escluso online.",
+      "start": "2026-11-02",
+      "end": "2026-12-28",
+      "prize": "57 buoni spesa da €100; Fiat 500 Hybrid finale.",
+      "kind": "Instant win + estrazione finale",
+      "how": "Registrazione sul sito, dati e foto documento.",
+      "site": "https://www.unprimodapremio.it/",
+      "limits": "Multipack conta come una confezione; altri limiti vedere regolamento.",
+      "keep": "Scontrino originale ed EAN dei prodotti.",
+      "source": "https://www.unprimodapremio.it/assets/pdf/regolamento.pdf",
+      "notes": "Acquisto e gioco fino al 28/12; finale entro 31/03/2027. Già su Soldissimi.",
+      "verified": "2026-11-24",
+      "id": "C144",
+      "origin": "24/11/2026",
+      "draw": "ENTRO IL 31/03/2027 (FINALE)",
+      "drawSource": "https://www.unprimodapremio.it/assets/pdf/regolamento.pdf",
+      "drawVerified": "2026-12-06"
+    },
+    {
+      "category": "Pet food",
+      "name": "Gourmet Purina - L arte dell eccellenza",
+      "products": "Prodotti Gourmet Purina inclusi nell elenco ufficiale.",
+      "qty": "Almeno 6,99 euro di prodotti",
+      "where": "Punti vendita fisici ed e-commerce nazionali aderenti.",
+      "start": "2026-04-13",
+      "end": "2026-12-28",
+      "prize": "25 ritratti personalizzati del proprio gatto stampati su tela.",
+      "kind": "Instant win / estrazione periodica",
+      "how": "Registrazione e caricamento dello scontrino sul sito della promozione.",
+      "site": "Vedi regolamento/fonte",
+      "limits": "Scontrini distinti ammessi; seguire i limiti del regolamento.",
+      "keep": "Scontrino originale; in caso di vincita foto del gatto.",
+      "source": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/20957015-gourmet-purina-scade-28-dicembre-2026",
+      "notes": "Concorso dedicato ai possessori di gatto.",
+      "verified": "2026-09-29",
+      "id": "C068",
+      "origin": "20/11/2026",
+      "draw": "EVENTUALE RECUPERO ENTRO IL 29/01/2027",
+      "drawSource": "https://www.promozionitaliane.it/gourmet-artedelleccellenza2026/",
+      "drawVerified": "2026-12-29"
+    },
+    {
+      "category": "Equitazione / accessori",
+      "name": "Horse Garage - Vinci Audi RS3 Sportback",
+      "products": "Corsi Horse Pass, carte, abbigliamento e accessori Horse Garage; i ticket variano in base al prodotto/spesa.",
+      "qty": "Ticket secondo prodotto; in generale ogni 10 euro genera possibilita aggiuntive",
+      "where": "Horsegarage.it e corner autorizzati.",
+      "start": "2026-08-18",
+      "end": "2026-12-28",
+      "prize": "Audi RS3 Sportback usata in estrazione finale.",
+      "kind": "Estrazione finale",
+      "how": "Acquisto con rilascio di ticket/codice e attivazione sul sito.",
+      "site": "https://horsegarage.it/",
+      "limits": "Piu ticket in base alla spesa/prodotto; esiste anche una modalita gratuita alternativa.",
+      "keep": "Prova acquisto, ticket/codici e account.",
+      "source": "https://horsegarage.it/pages/regolamento-concorso-a-premi",
+      "notes": "La presenza di modalita gratuita e indicata nelle note; la riga resta utile per la partecipazione tramite acquisto.",
+      "verified": "2026-09-29",
+      "id": "C069",
+      "origin": "20/11/2026"
+    },
+    {
+      "category": "Alimenti infanzia",
+      "name": "Nestle MIO - Il MIO ricordo piu bello",
+      "products": "MIO Formaggini, latte crescita, merende in vasetto, pouches, crackers e biscotti; yogurt esclusi.",
+      "qty": "1 prodotto MIO",
+      "where": "Punti vendita fisici ed e-commerce con documento parlante.",
+      "start": "2026-08-31",
+      "end": "2026-12-28",
+      "prize": "Ogni giorno: 100 ricordi animati, 10 cofanetti dei ricordi e 1 fotocamera istantanea Kodak Printomatic.",
+      "kind": "Instant win giornaliero",
+      "how": "Registrazione, dati e upload del documento sul sito Nestle MIO.",
+      "site": "https://www.nestlemio.it/",
+      "limits": "1 documento = 1 giocata; scontrini distinti ammessi; limiti di vincita per tipologia premio.",
+      "keep": "Documento originale.",
+      "source": "https://www.promozionitaliane.it/ilmioricordo/documenti/regolamento",
+      "notes": "Yogurt MIO esclusi.",
+      "verified": "2026-09-29",
+      "id": "C070",
+      "origin": "20/11/2026",
+      "draw": "EVENTUALE RECUPERO ENTRO IL 29/01/2027",
+      "drawSource": "https://www.promozionitaliane.it/ilmioricordo/documenti/regolamento",
+      "drawVerified": "2026-12-29"
+    },
+    {
+      "id": "C180",
+      "category": "Giocattoli / online",
+      "name": "Pen’Up 3D - 5 soggiorni in famiglia",
+      "products": "Penna 3D Pack Completo Natale o Pack Maxi Natale (non altri prodotti).",
+      "qty": "1 pack = 1 partecipazione",
+      "where": "Solo e-commerce penup3d.com; consegna in Paese ammesso, inclusa Italia.",
+      "start": "2026-12-04",
+      "end": "2026-12-27",
+      "prize": "5 soggiorni in parco divertimenti in UE, fino a 4 persone, fino a €1.500 ciascuno.",
+      "kind": "Estrazione finale",
+      "how": "Ordine pagato entro 20:00 del 27/12; partecipazione automatica, senza form.",
+      "site": "https://penup3d.com/it-it/",
+      "source": "https://penup3d.com/pages/reglement-jeu-concours-noel",
+      "limits": "Una chance per pack; max 1 premio per nucleo familiare anche tra concorso acquisto e social gratuito; resi/annullamenti non validi.",
+      "keep": "Conservare conferma ordine e recapiti; vincita subordinata al mantenimento dell’ordine.",
+      "notes": "Regolamento ufficiale francese verificato: Italia ammessa. Non confondere con la fase gratuita social.",
+      "soldissimi": "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21009578-pen-up-acquisti-sul-sito-scade-27-dicembre-2026",
+      "draw": "27/12/2026 ORE 21:00",
+      "drawSource": "https://penup3d.com/pages/reglement-jeu-concours-noel",
+      "drawVerified": "2026-12-13",
+      "verified": "2026-12-13",
+      "origin": "Ricontrollo Soldissimi 7–13/12/2026 (inclusi concorsi precedenti ancora validi)"
     }
   ],
   "products": [
@@ -7925,27 +7931,6 @@
       "origin": "Ricognizione 13/12/2026"
     },
     {
-      "id": "G034",
-      "brand": "Pen’Up 3D",
-      "name": "Pen’Up 3D - 1 soggiorno in famiglia e 11 regali",
-      "start": "2026-12-04",
-      "end": "2026-12-27",
-      "timeLimit": "20:00",
-      "prize": "1 soggiorno per max 4 persone fino a €1.500; 10 Pack Completi da €99,99 e 1 anno di filamento.",
-      "kind": "Estrazione gratuita via social",
-      "how": "Instagram: seguire @penup3d e commentare il post del concorso taggando 2 account reali; Facebook: seguire pagina o Mi piace e commentare, senza tag.",
-      "limits": "1 partecipazione complessiva per persona, max 1 premio per nucleo anche con fase acquisto. Account personale; Instagram pubblico, esclusi account creati per giochi.",
-      "where": "Italia e altri Paesi ammessi",
-      "site": "https://penup3d.com/it/pages/concorso-di-natale-su-instagram-e-facebook-in-palio-1-soggiorno-in-famiglia-e-11-regali",
-      "source": "https://penup3d.com/it/pages/concorso-di-natale-su-instagram-e-facebook-in-palio-1-soggiorno-in-famiglia-e-11-regali",
-      "draw": "27/12/2026 ORE 21:00",
-      "notes": "Regolamento ufficiale verificato; nessun acquisto, distinto da C180.",
-      "verified": "2026-12-13",
-      "origin": "Ricontrollo Soldissimi 7–13/12/2026 (inclusi concorsi precedenti ancora validi)",
-      "drawSource": "https://penup3d.com/it/pages/concorso-di-natale-su-instagram-e-facebook-in-palio-1-soggiorno-in-famiglia-e-11-regali",
-      "drawVerified": "2026-12-13"
-    },
-    {
       "id": "G039",
       "brand": "Zucchi",
       "name": "Fritto Bell - Friggi e vinci l’armonia del Natale",
@@ -8703,11 +8688,32 @@
       "origin": "Recupero manuale del monitoraggio del 15/12/2026",
       "drawSource": "https://lavazza-ti-porta-a-new-york.concorsi.lavazza.it/upl/loyalty/Reg_concorsocrm2026.pdf",
       "drawVerified": "2026-12-15"
+    },
+    {
+      "id": "G034",
+      "brand": "Pen’Up 3D",
+      "name": "Pen’Up 3D - 1 soggiorno in famiglia e 11 regali",
+      "start": "2026-12-04",
+      "end": "2026-12-27",
+      "timeLimit": "20:00",
+      "prize": "1 soggiorno per max 4 persone fino a €1.500; 10 Pack Completi da €99,99 e 1 anno di filamento.",
+      "kind": "Estrazione gratuita via social",
+      "how": "Instagram: seguire @penup3d e commentare il post del concorso taggando 2 account reali; Facebook: seguire pagina o Mi piace e commentare, senza tag.",
+      "limits": "1 partecipazione complessiva per persona, max 1 premio per nucleo anche con fase acquisto. Account personale; Instagram pubblico, esclusi account creati per giochi.",
+      "where": "Italia e altri Paesi ammessi",
+      "site": "https://penup3d.com/it/pages/concorso-di-natale-su-instagram-e-facebook-in-palio-1-soggiorno-in-famiglia-e-11-regali",
+      "source": "https://penup3d.com/it/pages/concorso-di-natale-su-instagram-e-facebook-in-palio-1-soggiorno-in-famiglia-e-11-regali",
+      "draw": "27/12/2026 ORE 21:00",
+      "notes": "Regolamento ufficiale verificato; nessun acquisto, distinto da C180.",
+      "verified": "2026-12-13",
+      "origin": "Ricontrollo Soldissimi 7–13/12/2026 (inclusi concorsi precedenti ancora validi)",
+      "drawSource": "https://penup3d.com/it/pages/concorso-di-natale-su-instagram-e-facebook-in-palio-1-soggiorno-in-famiglia-e-11-regali",
+      "drawVerified": "2026-12-13"
     }
   ],
-  "checkedAt": "2026-12-27",
-  "revision": "2026-12-27T11:51:22.071Z",
-  "checkScope": "Ricerca mirata e verifica regolamenti ufficiali sui nuovi concorsi, scadenze e 8 portali. Copertura parziale: alcuni indici non aggiornati o non consultabili integralmente; backfill 120 giorni e volantini non esauriti.",
+  "checkedAt": "2026-12-29",
+  "revision": "2026-12-29T11:04:27.000Z",
+  "checkScope": "Checkpoint 1: scadenze catalogo e prime fonti, copertura parziale.",
   "pending": [
     {
       "id": "R02",
@@ -9059,155 +9065,57 @@
   ],
   "radarPolicy": "Solo concorsi trovati da ricerca autonoma su fonte primaria e non individuati nei principali portali di concorsi controllati; confronto documentato con data e siti. Non usare Radar come lista da verificare. Fonte assente/non verificata -> pending/freePending.",
   "sourceAudit": {
-    "checkedOn": "2026-12-27",
-    "window": "2026-12-13/2026-12-27 (ricerca mirata, parziale)",
-    "scope": "Ricerca mirata e verifica regolamenti ufficiali sui nuovi concorsi, scadenze e 8 portali. Copertura parziale: alcuni indici non aggiornati o non consultabili integralmente; backfill 120 giorni e volantini non esauriti.",
+    "checkedOn": "2026-12-29",
+    "window": "2026-12-15/2026-12-29 (parziale)",
+    "scope": "Checkpoint 1: scadenze catalogo e prime fonti, copertura parziale.",
     "sources": [
       {
-        "domain": "soldissimi.it",
+        "domain": "Soldissimi",
         "urls": [
           "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/",
-          "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21011606-coca-cola-kebhouze-scade-10-gennaio-2027",
-          "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/21010695-monster-lidl-scade-20-gennaio",
           "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms"
         ],
-        "status": "indici e thread mirati; visibilità del forum incompleta"
+        "status": "parziale: indici non integralmente visibili"
       },
       {
-        "domain": "dimmicosacerchi.it",
+        "domain": "DimmiCosaCerchi",
         "urls": [
           "https://www.dimmicosacerchi.it/concorsi-a-premi/con-acquisto",
           "https://www.dimmicosacerchi.it/concorsi-a-premi/gratuiti",
-          "https://www.dimmicosacerchi.it/tag/concorsi-tigota",
-          "https://www.dimmicosacerchi.it/concorso-pam-perte-plus.html",
-          "https://www.dimmicosacerchi.it/concorso-duck-mr-muscle-oust.html",
-          "https://www.dimmicosacerchi.it/concorso-infasil.html"
+          "https://www.dimmicosacerchi.it/tag/concorsi-tigota"
         ],
-        "status": "articoli attuali e collegamenti; paginazione non interamente attuale"
+        "status": "parziale"
       },
       {
-        "domain": "vincimi.it",
+        "domain": "Vincimi",
         "urls": [
-          "https://www.vincimi.it/",
-          "https://www.vincimi.it/estrazione-finale/concorso-pink-lady-2026-2027/",
-          "https://www.vincimi.it/instant-win/concorso-autogrill-coca-cola-2026-2027/"
+          "https://www.vincimi.it/"
         ],
-        "status": "homepage e articoli"
-      },
-      {
-        "domain": "tentalafortuna.com",
-        "urls": [
-          "https://www.tentalafortuna.com/concorsi-a-premi/"
-        ],
-        "status": "ricerca mirata e indice"
-      },
-      {
-        "domain": "scontrinofelice.it",
-        "urls": [
-          "https://www.scontrinofelice.it/concorsi-con-acquisto/",
-          "https://www.scontrinofelice.it/concorsi-gratuiti/"
-        ],
-        "status": "categorie, paginazione con reindirizzamento"
-      },
-      {
-        "domain": "campioniomaggiogratuiti.it",
-        "urls": [
-          "https://www.campioniomaggiogratuiti.it/",
-          "https://www.campioniomaggiogratuiti.it/concorsi-a-premi/concorsi-con-acquisto/",
-          "https://www.campioniomaggiogratuiti.it/concorsi-a-premi/concorsi-gratuiti/"
-        ],
-        "status": "indice e ricerca mirata"
-      },
-      {
-        "domain": "omaggiomania.com",
-        "urls": [
-          "https://www.omaggiomania.com/concorsi-a-premi/",
-          "https://www.omaggiomania.com/concorsi-a-premi/concorsi-gratuiti/"
-        ],
-        "status": "indice e ricerca mirata"
-      },
-      {
-        "domain": "viveregratis.it",
-        "urls": [
-          "https://www.viveregratis.it/categoria/concorsi"
-        ],
-        "status": "indice e ricerca mirata"
+        "status": "parziale"
       },
       {
         "domain": "fonti primarie",
         "urls": [
-          "https://storage.googleapis.com/bucket-standard-assets/sportitsnowit2026/docs/regolamento.pdf",
-          "https://provaairwick.it/assets/pdf/regolamento.pdf",
-          "https://it.coca-colahellenic.com/content/dam/cch/it/documents/prodotti-e-promozioni/promozioni/2026/2026%20COCA-COLA%20-%20KINLEY%20FESTIVE%20TI%20PORTA%20AD%20IBIZA%20co%20instant%20win%20WhatsApp%20OCRTag%2026.10.2026%20DEF.pdf.downloadasset.pdf",
-          "https://storage.googleapis.com/all-project-public-images/26275/regolamento.pdf",
-          "https://www.sibeg.it/wp-content/uploads/2026/11/2026-AUTOGRILL-DA-AUTOGRILL-PROVA-A-VINCERE-CON-MONSTER-co-instant-win-WhatsApp-OCRtag-16.10.2026-DEF.pdf",
-          "https://www.abbinamentoperfetto.vileda.it/assets/pdf/regolamento.pdf",
-          "https://swisspower.it/pages/regolamento-del-concorso",
-          "https://www.infasil.it/media/2395/new-regolamento-conc-2246-infasil-e%C3%AC-sempre-lora-di-sentirsi-bene_-1.pdf",
-          "https://api.atlas.promo/resources/code/ZAHH1QLPTX9FGYD114H2V42ZOHFLQU3V2PBJOSYCXL8BXQTX79OLZ2FW69S47Q36NOIIYBNDVAS46KAPN72N5REN3H7IZCTZIMK0AHKD5PZU8OQKMHGX8FDKQZOHDDRQCJOSYCVB018Z9D0ZWHSI5AYZYWL9IUNSXAM9HMNDWGI8K7AVIWZ9D3A5X77FKK5ZHI1OBKULE91H8R491CN71KSAZ3I9S7PTYDZU7HSH1STREMXTAYZ2EPF0QPBIKAS/file",
-          "https://www.sibeg.it/wp-content/uploads/2026/11/2026-AUTOGRILL-DA-AUTOGRILL-PROVA-A-VINCERE-IL-TROLLEY-co-instant-win-estraz.-finale-WhatsApp-OCRtag-05.11.2026-DEF.pdf",
-          "https://it.coca-colahellenic.com/content/dam/cch/it/documents/prodotti-e-promozioni/promozioni/2026/2026%20COCA-COLA%20-%20VINCI%20CON%20COCA-COLA%20E%20KEBHOUZE%20-%20CHRISTMAS%20co%20instant%20win%20WhatsApp%20OCRtag%2006.11.2026%20DEF.pdf.downloadasset.pdf",
-          "https://www.lidl.it/static/assets/Lidl_Regolamento_Lidl_YEARLY_WRAPPED_2026_Def-2616043.pdf",
-          "https://dam.cloud.mediaset.net/asset/cad8fdec-01bc-4228-8d21-0c040eebf62b/MediasetInfinity_PASSalCINEMA_13-11-26.pdf",
-          "https://mediasetprogrammi.zendesk.com/hc/it/article_attachments/41446085283741",
-          "https://www.quellidellacolazione.it/pdf/regolamento_biglietti_cinema_argento.pdf",
-          "https://images.samsung.com/is/content/samsung/assets/it/offer/samsung-promozioni/samsung-winter-magic-2026/Regolamento_samsung-winter-magic-2026.pdf",
-          "https://engage.juventus.com/contest/xmas/doc/terms_and_conditions_IT.pdf",
-          "https://concorsi.casapop.eu/regolamento.html",
-          "https://www.mela-pinklady.com/app/uploads/2026/12/REGLEMENT_CRM_IT_Joy-of-being-together-1.pdf"
+          "https://www.promozionitaliane.it/concorsopurina2026/",
+          "https://www.unprimodapremio.it/assets/pdf/regolamento.pdf",
+          "https://horsegarage.it/pages/regolamento-concorso-a-premi",
+          "https://www.promozionitaliane.it/ilmioricordo/documenti/regolamento",
+          "https://penup3d.com/pages/reglement-jeu-concours-noel",
+          "https://penup3d.com/it/pages/concorso-di-natale-su-instagram-e-facebook-in-palio-1-soggiorno-in-famiglia-e-11-regali",
+          "https://www.ilviaggiatorgoloso.it/it/regolamento/regolamento-24-giorni-vincenti"
         ],
-        "status": "Regolamenti ufficiali identificati e letti; singoli dettagli non accertati dichiarati nelle schede."
+        "status": "parziale: controllo scadenze, PDF Poiatti screenshot non disponibile"
       }
     ],
-    "added": [
-      "C187",
-      "C188",
-      "C189",
-      "C190",
-      "C191",
-      "C192",
-      "C193",
-      "C194",
-      "C195",
-      "C196",
-      "C197",
-      "G040",
-      "G041",
-      "G042",
-      "G043",
-      "G044",
-      "G045",
-      "G046",
-      "G047"
-    ],
+    "added": [],
     "archived": [
-      "C060",
-      "C061",
-      "C062",
-      "C063",
-      "C064",
-      "C065",
-      "C066",
-      "C157",
-      "C163",
-      "C170",
-      "C179",
-      "C183",
-      "C185",
-      "G017",
-      "G018",
-      "G023",
-      "G024",
-      "G025",
-      "G026",
-      "G027",
-      "G028",
-      "G029",
-      "G030",
-      "G031",
-      "G032",
-      "G035",
-      "G036"
+      "C067",
+      "C144",
+      "C068",
+      "C069",
+      "C070",
+      "C180",
+      "G034"
     ],
     "unverified": [
       "R02",
@@ -9247,11 +9155,10 @@
     ],
     "backfillWindow": "non completata",
     "gaps": [
-      "Indici Soldissimi, DMC e ScontrinoFelice non consentono scansione integrale 14 giorni; nessuna affermazione di completezza o di esclusività Radar.",
-      "Kellogg's R20 fonte primaria non accessibile; mantenuto in verifica. Superò e Pam regolamento non integralmente leggibile. Pink Lady link di gioco non accessibile nel servizio di ricerca.",
-      "Non completata scansione indipendente 120 giorni e volantini/insegne. Non vengono inventati EAN: per prodotti non presenti nelle tabelle ufficiali consultate resta il riferimento al regolamento. Nessuna modifica interfaccia o dati utente."
+      "Ricerca altre fonti e recupero storico non conclusi.",
+      "C041 e C154 conservati: termine giocata successivo alla fine acquisti."
     ],
-    "previousCheckedOn": "2026-12-20",
-    "revision": "2026-12-27T11:51:22.071Z"
+    "previousCheckedOn": "2026-12-27",
+    "revision": "2026-12-29T11:04:27.000Z"
   }
 }
