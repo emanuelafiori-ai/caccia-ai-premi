@@ -1774,6 +1774,69 @@
         "verified": "2026-12-29",
         "origin": "Ricerca multi-fonte 29/12/2026"
       }
+    },
+    {
+      "id": "C202",
+      "category": "Detergenza casa",
+      "name": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "products": "11 referenze Finish elencate nel regolamento, di cui almeno un additivo Regular/Lemon 250 ml; EAN nella lista prodotti.",
+      "qty": "2 prodotti, almeno 1 additivo",
+      "where": "Solo punti vendita Tigotà in Italia; acquisti online esclusi.",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "playEnd": "2027-02-10",
+      "prize": "1.600 gift card Tigotà da €25",
+      "kind": "Estrazione finale per posta",
+      "how": "Inviare busta entro 10/02/2027 con copia scontrino parlante, dati personali e copia documento identità fronte-retro a CONCORSO CARD TIGOTÀ FINISH – GENNAIO 2027 c/o ICTlabs, Strada dei Confini 60, 05100 Terni; ricezione entro 24/02/2027.",
+      "site": "https://www.finishinfo.it/promozioni/regolamento-tigota-gennaio-2027/",
+      "source": "https://www.finishinfo.it/promozioni/regolamento-tigota-gennaio-2027/",
+      "limits": "Più partecipazioni con scontrini diversi; possibile unica busta per uno stesso utente; multipacco conta come uno.",
+      "keep": "Conservare scontrino originale e confezioni/EAN; eventuale richiesta documenti entro 5 giorni lavorativi.",
+      "draw": "ENTRO IL 15/04/2027",
+      "drawSource": "https://www.finishinfo.it/promozioni/regolamento-tigota-gennaio-2027/",
+      "drawVerified": "2027-01-01",
+      "notes": "R24 promossa dopo verifica regolamento ufficiale gennaio 2027. Distinto da C159 dicembre 2026.",
+      "verified": "2027-01-01",
+      "origin": "Ricerca multi-fonte e verifica regolamento 01/01/2027",
+      "previousPendingId": "R24",
+      "previousPending": {
+        "id": "R24",
+        "name": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+        "where": "Tigotà",
+        "start": "2027-01-01",
+        "end": "2027-01-31",
+        "playEnd": "2027-02-10",
+        "products": "Secondo segnalazione: 2 prodotti Finish, di cui un additivo 250 ml.",
+        "prize": "1.600 gift card Tigotà da €25 secondo segnalazione",
+        "source": "https://www.campioniomaggiogratuiti.it/concorso-finish-tigota/",
+        "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE; indice aggiornato ma articolo DMC aperto mostra dicembre; fonte primaria gennaio non reperita.",
+        "notes": "Non confondere con C159; non acquistare prima della verifica.",
+        "verified": "2026-12-29",
+        "origin": "Ricerca multi-fonte 29/12/2026"
+      }
+    },
+    {
+      "id": "C203",
+      "category": "Detergenza e cura della persona",
+      "name": "Henkel - Le marche che ami ti premiano 2027",
+      "products": "Dixan, Bio Presto, Perlana, Vernel, L’Acchiappacolore, Coloreria Italiana, Grey, Pril, Nelsen, Bref, Schwarzkopf, Syoss, Palette, Got2b.",
+      "qty": "2 prodotti in unico scontrino",
+      "where": "Punti vendita fisici italiani; online solo e-commerce di insegne con negozi fisici e titolo parlante; no acquisti P.IVA.",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "prize": "10 iPhone 18 Pro 256 GB",
+      "kind": "Instant win ed estrazione riserve",
+      "how": "Registrarsi/accedere, inserire dati e caricare foto integrale leggibile del titolo d'acquisto su concorsihenkel.it.",
+      "site": "https://www.concorsihenkel.it/concorso/marche-che-ami",
+      "source": "https://www.concorsihenkel.it/brand/henkel/marche-che-ami/regolamento-marche-che-ami.pdf",
+      "limits": "1 giocata per scontrino, massimo 20 partecipazioni, un premio per consumatore.",
+      "keep": "Titolo originale fino al 28/02/2028.",
+      "draw": "RISERVE ENTRO IL 23/12/2027 per giocate non vincenti fino al 20/12",
+      "drawSource": "https://www.concorsihenkel.it/brand/henkel/marche-che-ami/regolamento-marche-che-ami.pdf",
+      "drawVerified": "2027-01-01",
+      "notes": "Regolamento 27/001: periodo acquisti fino al 31/12/2027; riserve per giocate fino al 20/12.",
+      "verified": "2027-01-01",
+      "origin": "Ricerca multi-fonte e verifica regolamento 01/01/2027"
     }
   ],
   "archived": [
@@ -7921,6 +7984,105 @@
       "note": "Allegato 1, sezione e-commerce.",
       "contestId": "C195",
       "origin": "Regolamento ufficiale 27/12/2026"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Additivo Regular",
+      "format": "250 ml",
+      "ean": "8000580204869",
+      "note": "OBBLIGATORIO: almeno un additivo",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Additivo Regular",
+      "format": "250 ml",
+      "ean": "8002910024925",
+      "note": "OBBLIGATORIO: almeno un additivo",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Additivo Lemon",
+      "format": "250 ml",
+      "ean": "8002910024949",
+      "note": "OBBLIGATORIO: almeno un additivo",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Ultimate Gel Lemon",
+      "format": "900 ml (L)",
+      "ean": "8050624487802",
+      "note": "",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Ultimate Gel Fresh",
+      "format": "900 ml (L)",
+      "ean": "8050624487819",
+      "note": "",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Ultimate Gel Antiodor",
+      "format": "900 ml (L)",
+      "ean": "8050624488038",
+      "note": "",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Quantum All in One 77 Lemon",
+      "format": "XXL",
+      "ean": "8002910066970",
+      "note": "",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Ultimate All in One 70 Lemon",
+      "format": "XXL",
+      "ean": "8002910067137",
+      "note": "",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Ultimate Plus All in One 65 Lemon",
+      "format": "XXL",
+      "ean": "8002910069018",
+      "note": "",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Ultimate Plus All in One 65 Fresh",
+      "format": "XXL",
+      "ean": "8002910069032",
+      "note": "",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
+    },
+    {
+      "contest": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
+      "product": "Finish Power Gel Lemon",
+      "format": "600 ml (XL)",
+      "ean": "8002910060121",
+      "note": "",
+      "contestId": "C202",
+      "origin": "Regolamento ufficiale 01/01/2027"
     }
   ],
   "radar": [],
@@ -8240,6 +8402,26 @@
       "origin": "Ricerca multi-fonte 29/12/2026",
       "drawSource": "https://static.leevia.com/campaigns/4082/regulations/original/altakarpos-3hwqf6_58d88e93a8091b9ca8c7e8fea2c83dfc_u3upx9.pdf",
       "drawVerified": "2026-12-29"
+    },
+    {
+      "id": "G051",
+      "brand": "SVR",
+      "name": "LittleXmasJoys - SVR e Motel a Miio",
+      "start": "2026-12-21",
+      "end": "2027-01-03",
+      "prize": "3 premi ciascuno composto da una gift card SVR €200 e una Motel a Miio €200",
+      "kind": "Social Instagram, estrazione gratuita",
+      "how": "Sul profilo @laboratoiresvr_italia individuare il post del concorso e commentare con #LittleXmasJoys; verificare istruzioni del post.",
+      "limits": "Una partecipazione, un premio; account pubblico durante l'iniziativa, maggiorenni residenti e domiciliati in Italia.",
+      "where": "Italia, Instagram",
+      "site": "https://www.instagram.com/laboratoiresvr_italia/",
+      "source": "https://it.svr.com/pages/regolamento-integrale-del-concorso-a-premi-denominato-little-xmas-joys",
+      "draw": "ENTRO IL 31/03/2027",
+      "drawSource": "https://it.svr.com/pages/regolamento-integrale-del-concorso-a-premi-denominato-little-xmas-joys",
+      "drawVerified": "2027-01-01",
+      "notes": "Nessun acquisto; regolamento ufficiale consultato.",
+      "verified": "2027-01-01",
+      "origin": "Ricerca multi-fonte e verifica regolamento 01/01/2027"
     }
   ],
   "freeRadar": [
@@ -8898,11 +9080,45 @@
       "origin": "Recupero manuale del monitoraggio del 15/12/2026",
       "drawSource": "https://storage.googleapis.com/regolamenti/regolamento_26268.pdf",
       "drawVerified": "2026-12-15"
+    },
+    {
+      "id": "G052",
+      "brand": "Generali Italia",
+      "name": "Trova l’impronta - fase gratuita 2026",
+      "start": "2026-10-21",
+      "end": "2026-12-21",
+      "prize": "Premi instant win e premi di periodo differenziati secondo categoria di partecipante.",
+      "kind": "Instant win e estrazioni di periodo",
+      "how": "Registrazione sul minisito o app MyGenerali; giochi/quiz, impronte.",
+      "limits": "Iscrizione unica; condizioni diverse per clienti e non clienti.",
+      "where": "Italia",
+      "site": "https://iniziative.generali.it/trovalimpronta/it/login",
+      "source": "https://iniziative.generali.it/trovalimpronta/regolamento.pdf",
+      "notes": "Fase gratuita di registrazione/gioco conclusa 21/12/2026. La fase fino al 31/01/2027 per nuova polizza non è gratuita; non presentare come gioco attuale.",
+      "verified": "2027-01-01",
+      "origin": "Ricerca multi-fonte e verifica regolamento 01/01/2027"
+    },
+    {
+      "id": "G053",
+      "brand": "Ubisoft",
+      "name": "Missione Natale 2026",
+      "start": "2026-12-16",
+      "end": "2026-12-20",
+      "prize": "4 premi tematici Assassin’s Creed, Rayman, Rainbow Six Siege e Just Dance, secondo articolo.",
+      "kind": "Social Instagram, estrazione",
+      "how": "Post Instagram @ubisoftitalia, hashtag del gioco e tag amico, secondo articolo.",
+      "limits": "Secondo articolo, una partecipazione per post.",
+      "where": "Instagram; UE, UK, Svizzera secondo articolo.",
+      "site": "https://www.instagram.com/ubisoftitalia/",
+      "source": "https://www.dimmicosacerchi.it/concorso-ubisoft.html",
+      "notes": "REGOLAMENTO UFFICIALE DA VERIFICARE: documento Drive individuato ma testo non leggibile. Scaduto secondo articolo; conservato nello storico, non giocabile.",
+      "verified": "2027-01-01",
+      "origin": "Recupero segnalazione 01/01/2027"
     }
   ],
   "checkedAt": "2027-01-01",
-  "revision": "2027-01-01T16:39:07.995Z",
-  "checkScope": "Checkpoint 1: riconciliazione scadenze catalogo e verifica mirata regolamenti; ricognizione estesa ancora da completare.",
+  "revision": "2027-01-01T16:41:47.705Z",
+  "checkScope": "Scadenze, scansione parziale degli otto portali, regolamenti mirati, recupero ottobre; copertura parziale.",
   "pending": [
     {
       "id": "R02",
@@ -9053,19 +9269,17 @@
       "verified": "2026-12-27"
     },
     {
-      "id": "R24",
-      "name": "Finish + Tigotà - Card Tigotà Finish gennaio 2027",
-      "where": "Tigotà",
-      "start": "2027-01-01",
+      "id": "R28",
+      "name": "Goleador - maglie Tacchettee e proiettori Epson (ottobre 2026)",
+      "start": "2026-10-19",
       "end": "2027-01-31",
-      "playEnd": "2027-02-10",
-      "products": "Secondo segnalazione: 2 prodotti Finish, di cui un additivo 250 ml.",
-      "prize": "1.600 gift card Tigotà da €25 secondo segnalazione",
-      "source": "https://www.campioniomaggiogratuiti.it/concorso-finish-tigota/",
-      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE; indice aggiornato ma articolo DMC aperto mostra dicembre; fonte primaria gennaio non reperita.",
-      "notes": "Non confondere con C159; non acquistare prima della verifica.",
-      "verified": "2026-12-29",
-      "origin": "Ricerca multi-fonte 29/12/2026"
+      "products": "Secondo articolo: 6 Goleador Monopezzi integri, fotografati.",
+      "prize": "105 maglie Tacchettee e 15 proiettori Epson",
+      "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-goleador/",
+      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: link dell'articolo punta a PDF maggio/luglio 2026, non alla distinta iniziativa ottobre.",
+      "notes": "Recupero lacuna ottobre; non acquistare prima della verifica.",
+      "verified": "2027-01-01",
+      "origin": "Ricognizione ottobre 01/01/2027"
     }
   ],
   "freePending": [
@@ -9275,13 +9489,32 @@
       "notes": "Scadenza indicata dall'aggregatore.",
       "verified": "2026-12-29",
       "origin": "Ricerca multi-fonte 29/12/2026"
+    },
+    {
+      "id": "RG028",
+      "name": "Tupperware - Borse a sorpresa",
+      "source": "https://www.scontrinofelice.it/concorsi-gratuiti/concorso-gratuito-tupperware/",
+      "status": "Articolo 29/12; estrazione riportata 06/01/2027, termine partecipazione non indicato.",
+      "pending": "REGOLAMENTO UFFICIALE DA VERIFICARE; post Facebook non accessibile.",
+      "verified": "2027-01-01",
+      "reviewReason": "Fonte secondaria; scadenza effettiva non confermata."
+    },
+    {
+      "id": "RG029",
+      "name": "Vegavero + air up - Giveaway Instagram",
+      "end": "2027-01-04",
+      "source": "https://www.scontrinofelice.it/concorsi-gratuiti/concorso-gratuito-vegavero/",
+      "status": "Segnalato fino al 04/01/2027 ore 10:00.",
+      "pending": "REGOLAMENTO UFFICIALE DA VERIFICARE; Instagram non accessibile.",
+      "verified": "2027-01-01",
+      "reviewReason": "Fonte secondaria; nessuna promozione negli attivi senza regolamento."
     }
   ],
   "radarPolicy": "Solo concorsi trovati da ricerca autonoma su fonte primaria e non individuati nei principali portali di concorsi controllati; confronto documentato con data e siti. Non usare Radar come lista da verificare. Fonte assente/non verificata -> pending/freePending.",
   "sourceAudit": {
     "checkedOn": "2027-01-01",
-    "window": "Checkpoint scadenze fino al 31/12/2026; finestra di ricerca 19/12/2026–01/01/2027 ancora da completare.",
-    "scope": "Checkpoint 1: riconciliazione scadenze catalogo e verifica mirata regolamenti; ricognizione estesa ancora da completare.",
+    "window": "19/12/2026–01/01/2027 (parziale)",
+    "scope": "Scadenze, scansione parziale degli otto portali, regolamenti mirati, recupero ottobre; copertura parziale.",
     "sources": [
       {
         "domain": "GitHub catalogo e protocollo",
@@ -9325,9 +9558,112 @@
           "https://vinciunannodisaikebon.it/storage/app/media/regolamento-saikebon.pdf"
         ],
         "status": "bloccato: regolamento precedentemente letto al 29/12; scadenza già presente"
+      },
+      {
+        "domain": "Soldissimi",
+        "urls": [
+          "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/acquista-e-vinci/",
+          "https://www.soldissimi.it/forum/forum/concorsi-a-premi-gioca-e-vinci-con-noi/concorsi-a-premio-gratuiti-e-via-sms"
+        ],
+        "status": "parziale: indice e categorie visibili ma thread non integralmente esposti"
+      },
+      {
+        "domain": "DimmiCosaCerchi",
+        "urls": [
+          "https://www.dimmicosacerchi.it/concorsi-a-premi/con-acquisto",
+          "https://www.dimmicosacerchi.it/concorsi-a-premi/gratuiti",
+          "https://www.dimmicosacerchi.it/tag/concorsi-tigota",
+          "https://www.dimmicosacerchi.it/concorso-gratuito-generali.html",
+          "https://www.dimmicosacerchi.it/concorso-ubisoft.html",
+          "https://www.dimmicosacerchi.it/vinci-card-tigota-con-finish.html"
+        ],
+        "status": "parziale: indici e articoli"
+      },
+      {
+        "domain": "Vincimi",
+        "urls": [
+          "https://www.vincimi.it/",
+          "https://www.vincimi.it/instant-win/concorso-henkel-2027-vinci-iphone-18-pro/"
+        ],
+        "status": "parziale: homepage e Henkel"
+      },
+      {
+        "domain": "Tenta la Fortuna",
+        "urls": [
+          "https://www.tentalafortuna.com/concorsi-a-premi/"
+        ],
+        "status": "parziale: indice non esaurito"
+      },
+      {
+        "domain": "Scontrino Felice",
+        "urls": [
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/",
+          "https://www.scontrinofelice.it/concorsi-gratuiti/",
+          "https://www.scontrinofelice.it/concorsi-gratuiti/concorso-gratuito-tupperware/",
+          "https://www.scontrinofelice.it/concorsi-gratuiti/giveaway-svr/",
+          "https://www.scontrinofelice.it/concorsi-gratuiti/concorso-gratuito-vegavero/",
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-goleador/"
+        ],
+        "status": "parziale: categorie e quattro articoli"
+      },
+      {
+        "domain": "Campioni Omaggio Gratuiti",
+        "urls": [
+          "https://www.campioniomaggiogratuiti.it/concorsi-a-premi/concorsi-con-acquisto/",
+          "https://www.campioniomaggiogratuiti.it/concorsi-a-premi/concorsi-gratuiti/"
+        ],
+        "status": "parziale: indici"
+      },
+      {
+        "domain": "OmaggioMania",
+        "urls": [
+          "https://www.omaggiomania.com/concorsi-a-premi/"
+        ],
+        "status": "parziale: indice"
+      },
+      {
+        "domain": "VivereGratis",
+        "urls": [
+          "https://www.viveregratis.it/categoria/concorsi",
+          "https://www.viveregratis.it/gratis/finish-x-tigota-con-2-prodotti-a-gennaio-2027-estrazione-di-1-600-gift-card-da-25"
+        ],
+        "status": "parziale: indice e Finish"
+      },
+      {
+        "domain": "Tigotà",
+        "urls": [
+          "https://www.tigota.it/"
+        ],
+        "status": "parziale: homepage, volantino non esaurito"
+      },
+      {
+        "domain": "Regolamenti ufficiali",
+        "urls": [
+          "https://www.finishinfo.it/promozioni/regolamento-tigota-gennaio-2027/",
+          "https://www.concorsihenkel.it/brand/henkel/marche-che-ami/regolamento-marche-che-ami.pdf",
+          "https://www.concorsihenkel.it/concorso/marche-che-ami",
+          "https://it.svr.com/pages/regolamento-integrale-del-concorso-a-premi-denominato-little-xmas-joys",
+          "https://iniziative.generali.it/trovalimpronta/regolamento.pdf"
+        ],
+        "status": "ok: regolamenti Finish gennaio, Henkel, SVR e Generali letti"
+      },
+      {
+        "domain": "Regolamenti/post non accessibili",
+        "urls": [
+          "https://goleadoritalia.it/wp-content/uploads/2026/05/Regolamento-concorso-GOLEADOR-2026.pdf",
+          "https://drive.google.com/file/d/1IQBXRUZagL8D5LCtVXcri3PCSXXUmN6P/view",
+          "https://www.instagram.com/vegavero.italia/"
+        ],
+        "status": "bloccato o edizione discordante; post Tupperware Facebook non accessibile"
       }
     ],
-    "added": [],
+    "added": [
+      "C202",
+      "C203",
+      "G051",
+      "G052",
+      "G053"
+    ],
     "archived": [
       "C147",
       "C071",
@@ -9383,7 +9719,7 @@
       "R21",
       "R22",
       "R23",
-      "R24",
+      "R28",
       "RG001",
       "RG002",
       "RG003",
@@ -9405,13 +9741,23 @@
       "RG024",
       "RG025",
       "RG026",
-      "RG027"
+      "RG027",
+      "RG028",
+      "RG029"
     ],
-    "backfillWindow": "04/09/2026–01/01/2027: non ancora completato",
+    "backfillWindow": "04/09/2026–01/01/2027 parziale; Goleador ottobre recuperato come R28; Generali e Ubisoft archiviate, con riserva sul regolamento Ubisoft.",
     "gaps": [
-      "Ricognizioni aggregatori, volantini gennaio, paginazione e storico 120 giorni da completare. Le scadenze non riaperte singolarmente sono quelle già registrate nel catalogo; possibili proroghe ancora da verificare."
+      "Paginazione e sezioni giornalieri/social/Avvento/premi certi non esaurite; volantini gennaio da completare.",
+      "Ricognizione 120 giorni per tutte le fonti non completata; Goleador ottobre resta in verifica.",
+      "Proroghe delle scadenze non riaperte singolarmente da verificare; C159/C160 restano fonti secondarie. Non identificate scoperte Radar esclusive."
     ],
     "previousCheckedOn": "2026-12-29",
-    "revision": "2027-01-01T16:39:07.995Z"
+    "revision": "2027-01-01T16:41:47.705Z",
+    "promoted": [
+      {
+        "from": "R24",
+        "to": "C202"
+      }
+    ]
   }
 }
