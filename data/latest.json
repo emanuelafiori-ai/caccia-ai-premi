@@ -1837,6 +1837,30 @@
       "notes": "Regolamento 27/001: periodo acquisti fino al 31/12/2027; riserve per giocate fino al 20/12.",
       "verified": "2027-01-01",
       "origin": "Ricerca multi-fonte e verifica regolamento 01/01/2027"
+    },
+    {
+      "id": "C204",
+      "category": "Bevande / energy drink",
+      "name": "Monster Energy - Mugello Experience 2027",
+      "products": "Una lattina Monster Energy 500 ml, qualsiasi gusto.",
+      "qty": "1 lattina; massimo 4 possibilità per documento",
+      "where": "Punti vendita fisici ed e-commerce con rivenditore avente sede in Italia (esclusa Sicilia); Italia e San Marino. Scontrino parlante; scontrini digitali non validi.",
+      "start": "2026-12-31",
+      "end": "2027-03-31",
+      "prize": "1 Mugello Experience per 2 maggiorenni (28–30 maggio 2027), viaggio, 3 notti in hotel, hospitality, paddock e incontro atleti; €8.000.",
+      "kind": "Estrazione finale",
+      "how": "Registrazione/login su concorsimonsterenergy.it; inserire numero, data, ora, importo totale e numero lattine (max 4). Acquisti online consegnati entro 31/03/2027.",
+      "site": "https://concorsimonsterenergy.it/",
+      "limits": "Un documento = una partecipazione, fino a 4 possibilità per lattine acquistate. Nuovi documenti ammessi.",
+      "keep": "Originale del documento fino al 21/05/2027; in caso di vincita spedire entro 5 giorni con copia documento d’identità, ricezione entro 15 giorni.",
+      "draw": "ENTRO IL 07/04/2027",
+      "drawSource": "https://storage.googleapis.com/all-project-public-images/26278/regolamento.pdf",
+      "drawVerified": "2027-01-01",
+      "source": "https://storage.googleapis.com/all-project-public-images/26278/regolamento.pdf",
+      "notes": "Non cumulabile con altre manifestazioni sugli stessi prodotti. Distinto da C190 Lidl, C191 Autogrill e C088 PC Gaming. Segnalazione: https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-monster-energy/",
+      "verified": "2027-01-01",
+      "origin": "Verifica mirata su segnalazione utente 01/01/2027",
+      "verification": "Regolamento ufficiale edizione 2026–2027 verificato"
     }
   ],
   "archived": [
@@ -9117,7 +9141,7 @@
     }
   ],
   "checkedAt": "2027-01-01",
-  "revision": "2027-01-01T16:41:47.705Z",
+  "revision": "2027-01-01T19:27:34.720Z",
   "checkScope": "Scadenze, scansione parziale degli otto portali, regolamenti mirati, recupero ottobre; copertura parziale.",
   "pending": [
     {
@@ -9280,6 +9304,69 @@
       "notes": "Recupero lacuna ottobre; non acquistare prima della verifica.",
       "verified": "2027-01-01",
       "origin": "Ricognizione ottobre 01/01/2027"
+    },
+    {
+      "id": "R29",
+      "name": "Rio Mare - Più gusto, meno spreco 2027",
+      "start": "2027-01-01",
+      "end": "2027-03-31",
+      "products": "Secondo articolo: €5 di prodotti Rio Mare al netto di sconti e promozioni.",
+      "where": "Punti vendita aderenti che pubblicizzano l'iniziativa e relativi e-commerce secondo articolo.",
+      "prize": "Secondo articolo: 50 forni a microonde Create da 23 l con grill, €129,95 cad.",
+      "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-rio-mare/",
+      "site": "https://piugustomenospreco.riomare.it/",
+      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: il PDF collegato restituisce edizione gennaio–marzo 2026 con premio diverso.",
+      "notes": "Articolo del 01/01/2027 letto passando dall’indice corrente. Non acquistare prima di verificare PDF 2027. URL PDF discordante: https://piugustomenospreco.riomare.it/regolamento.pdf",
+      "verified": "2027-01-01",
+      "origin": "Segnalazione utente 01/01/2027"
+    },
+    {
+      "id": "R30",
+      "name": "Lenor - Lenor ti regala una coppia di federe 2027",
+      "start": "2027-01-01",
+      "end": "2027-04-09",
+      "products": "1 ammorbidente Lenor + 1 profumatore Lenor in unico scontrino.",
+      "prize": "2 coppie di federe Caleffi al giorno (198 complessive secondo articolo).",
+      "where": "Punti vendita fisici e online secondo articolo; verificare regolamento.",
+      "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-lenor/",
+      "site": "https://promozioni.pgperte.it/2026_1206p_procter_iw_lenor_01012027_09042027/",
+      "regulation": "https://promozioni.pgperte.it/2026_1206p_procter_iw_lenor_01012027_09042027/regolamento.php",
+      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: landing P&G conferma periodo, soglia e premi; regolamento integrale non accessibile.",
+      "notes": "Non acquistare prima della verifica del regolamento, soprattutto limiti e referenze.",
+      "verified": "2027-01-01",
+      "origin": "Segnalazione utente 01/01/2027"
+    },
+    {
+      "id": "R31",
+      "name": "Viakal - Vinci un anno di Viakal 2027",
+      "start": "2027-01-01",
+      "end": "2027-03-31",
+      "products": "1 Viakal Classico + 1 Viakal Express in unico scontrino, referenze indicate nell’articolo.",
+      "prize": "90 forniture annuali: 4 flaconi da 500 ml (2 litri), valore medio €13,60 secondo articolo.",
+      "where": "Punti vendita fisici secondo articolo; online esclusi secondo articolo.",
+      "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-viakal/",
+      "site": "https://promozioni.pgperte.it/2026_1184p_procter_iw_viakal_01012027_31032027/",
+      "regulation": "https://promozioni.pgperte.it/2026_1184p_procter_iw_viakal_01012027_31032027/regolamento.php",
+      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: landing P&G conferma periodo, soglia e premi; regolamento integrale non accessibile.",
+      "notes": "Non acquistare prima di verifica regolamento; EAN non inseriti finché non confermati dalla fonte primaria.",
+      "verified": "2027-01-01",
+      "origin": "Segnalazione utente 01/01/2027"
+    },
+    {
+      "id": "R32",
+      "name": "Oral-B - Concorso Oral-B 2027",
+      "start": "2027-01-01",
+      "end": "2027-06-30",
+      "products": "€15 prodotti Oral-B in unico scontrino.",
+      "prize": "26 voucher pulizia dentale fino a €100; estrazione finale €1.000 in buoni spesa digitali.",
+      "where": "GDO e drugstore con relativi e-commerce secondo articolo.",
+      "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-oral-b/",
+      "site": "https://promozioni.pgperte.it/2026_0165p_procter_iw_oralb_01012027_30062027/",
+      "regulation": "https://promozioni.pgperte.it/2026_0165p_procter_iw_oralb_01012027_30062027/regolamento.php",
+      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: landing P&G conferma date, soglia e premi; regolamento integrale non accessibile.",
+      "notes": "Ulteriore candidato trovato nell’indice del 01/01/2027. Non acquistare prima della verifica.",
+      "verified": "2027-01-01",
+      "origin": "Verifica mirata indice Scontrino Felice 01/01/2027"
     }
   ],
   "freePending": [
@@ -9655,6 +9742,43 @@
           "https://www.instagram.com/vegavero.italia/"
         ],
         "status": "bloccato o edizione discordante; post Tupperware Facebook non accessibile"
+      },
+      {
+        "domain": "Scontrino Felice",
+        "urls": [
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/",
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-rio-mare/",
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-lenor/",
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-viakal/",
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-henkel/",
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-monster-energy/",
+          "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-oral-b/"
+        ],
+        "status": "ok per i sei articoli correnti trovati tramite link dall'indice/related; apertura diretta iniziale di quattro URL riportava copie storiche discordanti"
+      },
+      {
+        "domain": "Monster Energy (regolamento Coca-Cola HBC Italia)",
+        "urls": [
+          "https://storage.googleapis.com/all-project-public-images/26278/regolamento.pdf"
+        ],
+        "status": "ok: PDF ufficiale 31/12/2026–31/03/2027, Mugello Experience"
+      },
+      {
+        "domain": "P&G Per Te",
+        "urls": [
+          "https://promozioni.pgperte.it/2026_1206p_procter_iw_lenor_01012027_09042027/",
+          "https://promozioni.pgperte.it/2026_1184p_procter_iw_viakal_01012027_31032027/",
+          "https://promozioni.pgperte.it/2026_0165p_procter_iw_oralb_01012027_30062027/"
+        ],
+        "status": "parziale: tre landing ufficiali 2027 confermate, regolamenti integrali non accessibili"
+      },
+      {
+        "domain": "Rio Mare",
+        "urls": [
+          "https://piugustomenospreco.riomare.it/",
+          "https://piugustomenospreco.riomare.it/regolamento.pdf"
+        ],
+        "status": "parziale: landing non esposta; PDF restituito con date/premi della precedente edizione 2026"
       }
     ],
     "added": [
@@ -9662,7 +9786,8 @@
       "C203",
       "G051",
       "G052",
-      "G053"
+      "G053",
+      "C204"
     ],
     "archived": [
       "C147",
@@ -9743,20 +9868,83 @@
       "RG026",
       "RG027",
       "RG028",
-      "RG029"
+      "RG029",
+      "R29",
+      "R30",
+      "R31",
+      "R32"
     ],
     "backfillWindow": "04/09/2026–01/01/2027 parziale; Goleador ottobre recuperato come R28; Generali e Ubisoft archiviate, con riserva sul regolamento Ubisoft.",
     "gaps": [
       "Paginazione e sezioni giornalieri/social/Avvento/premi certi non esaurite; volantini gennaio da completare.",
       "Ricognizione 120 giorni per tutte le fonti non completata; Goleador ottobre resta in verifica.",
-      "Proroghe delle scadenze non riaperte singolarmente da verificare; C159/C160 restano fonti secondarie. Non identificate scoperte Radar esclusive."
+      "Proroghe delle scadenze non riaperte singolarmente da verificare; C159/C160 restano fonti secondarie. Non identificate scoperte Radar esclusive.",
+      "Regolamenti ufficiali Rio Mare, Lenor, Viakal, Oral-B da acquisire. Questa integrazione non sostituisce la ricognizione multi-fonte e storica del precedente controllo."
     ],
     "previousCheckedOn": "2026-12-29",
-    "revision": "2027-01-01T16:41:47.705Z",
+    "revision": "2027-01-01T19:27:34.720Z",
     "promoted": [
       {
         "from": "R24",
         "to": "C202"
+      }
+    ],
+    "followUps": [
+      {
+        "checkedOn": "2027-01-01",
+        "window": "31/12/2026–01/01/2027, approfondimento mirato su segnalazione utente",
+        "sources": [
+          {
+            "domain": "Scontrino Felice",
+            "urls": [
+              "https://www.scontrinofelice.it/concorsi-con-acquisto/",
+              "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-rio-mare/",
+              "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-lenor/",
+              "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-viakal/",
+              "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-henkel/",
+              "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-monster-energy/",
+              "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-oral-b/"
+            ],
+            "status": "ok per i sei articoli correnti trovati tramite link dall'indice/related; apertura diretta iniziale di quattro URL riportava copie storiche discordanti"
+          },
+          {
+            "domain": "Monster Energy (regolamento Coca-Cola HBC Italia)",
+            "urls": [
+              "https://storage.googleapis.com/all-project-public-images/26278/regolamento.pdf"
+            ],
+            "status": "ok: PDF ufficiale 31/12/2026–31/03/2027, Mugello Experience"
+          },
+          {
+            "domain": "P&G Per Te",
+            "urls": [
+              "https://promozioni.pgperte.it/2026_1206p_procter_iw_lenor_01012027_09042027/",
+              "https://promozioni.pgperte.it/2026_1184p_procter_iw_viakal_01012027_31032027/",
+              "https://promozioni.pgperte.it/2026_0165p_procter_iw_oralb_01012027_30062027/"
+            ],
+            "status": "parziale: tre landing ufficiali 2027 confermate, regolamenti integrali non accessibili"
+          },
+          {
+            "domain": "Rio Mare",
+            "urls": [
+              "https://piugustomenospreco.riomare.it/",
+              "https://piugustomenospreco.riomare.it/regolamento.pdf"
+            ],
+            "status": "parziale: landing non esposta; PDF restituito con date/premi della precedente edizione 2026"
+          }
+        ],
+        "verifiedIds": [
+          "C204",
+          "C203"
+        ],
+        "pendingIds": [
+          "R29",
+          "R30",
+          "R31",
+          "R32"
+        ],
+        "gaps": [
+          "Regolamenti ufficiali Rio Mare, Lenor, Viakal, Oral-B da acquisire. Questa integrazione non sostituisce la ricognizione multi-fonte e storica del precedente controllo."
+        ]
       }
     ]
   }
