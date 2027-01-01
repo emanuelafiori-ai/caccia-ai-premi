@@ -1861,6 +1861,46 @@
       "verified": "2027-01-01",
       "origin": "Verifica mirata su segnalazione utente 01/01/2027",
       "verification": "Regolamento ufficiale edizione 2026–2027 verificato"
+    },
+    {
+      "id": "C205",
+      "category": "Conserve ittiche",
+      "name": "Rio Mare - Più gusto, meno spreco – seconda edizione 2027",
+      "products": "Tutti i prodotti della linea Rio Mare.",
+      "qty": "Almeno €5 in unico scontrino, al netto di sconti e promozioni.",
+      "where": "Italia e Repubblica di San Marino: punti vendita aderenti che pubblicizzano il concorso; anche e-commerce con vendita e spedizione da rivenditore con documento fiscale italiano.",
+      "start": "2027-01-01",
+      "end": "2027-03-31",
+      "prize": "50 forni a microonde Create 23 L con funzione grill/forno 1000 W, €129,95 cad.",
+      "kind": "Instant win + eventuale estrazione di recupero",
+      "how": "Registrazione sul sito; inserire data, ora, importo totale, numero scontrino e RT; caricare foto fronte/retro se necessario (max 10 MB). Per e-commerce ricevuta/fattura di acquisto, non sola conferma ordine; campo ora non previsto.",
+      "site": "https://piugustomenospreco.riomare.it/",
+      "limits": "Una giocata per scontrino, massimo 3 giocate al giorno con documenti diversi, un premio per persona. Sistema attivo 09:00–21:00.",
+      "keep": "Conservare documento originale e confezioni/EAN. ATTENZIONE: par. 11 del PDF 2027 riporta erroneamente '31/07/2026' per la conservazione; il termine effettivo è da chiarire con il promotore. Non eliminare lo scontrino; in caso di vincita convalidare entro 5 giorni con documento d'identità.",
+      "draw": "ENTRO IL 31/05/2027",
+      "drawSource": "https://piugustomenospreco.riomare.it/regolamento.pdf",
+      "drawVerified": "2027-01-01",
+      "source": "https://piugustomenospreco.riomare.it/regolamento.pdf",
+      "notes": "Regolamento seconda edizione 2027, 6 pagine, aperto visivamente dal link Regolamento della landing ufficiale (la copia indicizzata del PDF era l'edizione 2026). Non cumulabile con altre promozioni sugli stessi prodotti. Distinto da C047.",
+      "verified": "2027-01-01",
+      "origin": "Verifica mirata su segnalazione utente 01/01/2027",
+      "verification": "PDF ufficiale 2027 verificato visivamente; refuso nell'anno di conservazione segnalato",
+      "previousPendingId": "R29",
+      "previousPending": {
+        "id": "R29",
+        "name": "Rio Mare - Più gusto, meno spreco 2027",
+        "start": "2027-01-01",
+        "end": "2027-03-31",
+        "products": "Secondo articolo: €5 di prodotti Rio Mare al netto di sconti e promozioni.",
+        "where": "Punti vendita aderenti che pubblicizzano l'iniziativa e relativi e-commerce secondo articolo.",
+        "prize": "Secondo articolo: 50 forni a microonde Create da 23 l con grill, €129,95 cad.",
+        "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-rio-mare/",
+        "site": "https://piugustomenospreco.riomare.it/",
+        "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: il PDF collegato restituisce edizione gennaio–marzo 2026 con premio diverso.",
+        "notes": "Articolo del 01/01/2027 letto passando dall’indice corrente. Non acquistare prima di verificare PDF 2027. URL PDF discordante: https://piugustomenospreco.riomare.it/regolamento.pdf",
+        "verified": "2027-01-01",
+        "origin": "Segnalazione utente 01/01/2027"
+      }
     }
   ],
   "archived": [
@@ -9141,7 +9181,7 @@
     }
   ],
   "checkedAt": "2027-01-01",
-  "revision": "2027-01-01T19:27:34.720Z",
+  "revision": "2027-01-01T19:29:31.618Z",
   "checkScope": "Scadenze, scansione parziale degli otto portali, regolamenti mirati, recupero ottobre; copertura parziale.",
   "pending": [
     {
@@ -9304,21 +9344,6 @@
       "notes": "Recupero lacuna ottobre; non acquistare prima della verifica.",
       "verified": "2027-01-01",
       "origin": "Ricognizione ottobre 01/01/2027"
-    },
-    {
-      "id": "R29",
-      "name": "Rio Mare - Più gusto, meno spreco 2027",
-      "start": "2027-01-01",
-      "end": "2027-03-31",
-      "products": "Secondo articolo: €5 di prodotti Rio Mare al netto di sconti e promozioni.",
-      "where": "Punti vendita aderenti che pubblicizzano l'iniziativa e relativi e-commerce secondo articolo.",
-      "prize": "Secondo articolo: 50 forni a microonde Create da 23 l con grill, €129,95 cad.",
-      "source": "https://www.scontrinofelice.it/concorsi-con-acquisto/concorso-rio-mare/",
-      "site": "https://piugustomenospreco.riomare.it/",
-      "reviewReason": "REGOLAMENTO UFFICIALE DA VERIFICARE: il PDF collegato restituisce edizione gennaio–marzo 2026 con premio diverso.",
-      "notes": "Articolo del 01/01/2027 letto passando dall’indice corrente. Non acquistare prima di verificare PDF 2027. URL PDF discordante: https://piugustomenospreco.riomare.it/regolamento.pdf",
-      "verified": "2027-01-01",
-      "origin": "Segnalazione utente 01/01/2027"
     },
     {
       "id": "R30",
@@ -9779,6 +9804,21 @@
           "https://piugustomenospreco.riomare.it/regolamento.pdf"
         ],
         "status": "parziale: landing non esposta; PDF restituito con date/premi della precedente edizione 2026"
+      },
+      {
+        "domain": "Rio Mare",
+        "urls": [
+          "https://piugustomenospreco.riomare.it/",
+          "https://piugustomenospreco.riomare.it/regolamento.pdf"
+        ],
+        "status": "ok: PDF seconda edizione 2027 aperto dal sito, 6 pagine lette nei passaggi pertinenti; refuso data di conservazione rilevato"
+      },
+      {
+        "domain": "P&G Per Te",
+        "urls": [
+          "https://promozioni.pgperte.it/2026_1206p_procter_iw_lenor_01012027_09042027/regolamento.php"
+        ],
+        "status": "bloccato: browser non ha aperto il regolamento Lenor (ERR_BLOCKED_BY_CLIENT); nessun aggiramento"
       }
     ],
     "added": [
@@ -9787,7 +9827,8 @@
       "G051",
       "G052",
       "G053",
-      "C204"
+      "C204",
+      "C205"
     ],
     "archived": [
       "C147",
@@ -9869,7 +9910,6 @@
       "RG027",
       "RG028",
       "RG029",
-      "R29",
       "R30",
       "R31",
       "R32"
@@ -9879,14 +9919,18 @@
       "Paginazione e sezioni giornalieri/social/Avvento/premi certi non esaurite; volantini gennaio da completare.",
       "Ricognizione 120 giorni per tutte le fonti non completata; Goleador ottobre resta in verifica.",
       "Proroghe delle scadenze non riaperte singolarmente da verificare; C159/C160 restano fonti secondarie. Non identificate scoperte Radar esclusive.",
-      "Regolamenti ufficiali Rio Mare, Lenor, Viakal, Oral-B da acquisire. Questa integrazione non sostituisce la ricognizione multi-fonte e storica del precedente controllo."
+      "Regolamenti ufficiali integrali Lenor, Viakal e Oral-B ancora non acquisiti; chiarire termine di conservazione Rio Mare presso promotore."
     ],
     "previousCheckedOn": "2026-12-29",
-    "revision": "2027-01-01T19:27:34.720Z",
+    "revision": "2027-01-01T19:29:31.618Z",
     "promoted": [
       {
         "from": "R24",
         "to": "C202"
+      },
+      {
+        "from": "R29",
+        "to": "C205"
       }
     ],
     "followUps": [
@@ -9944,6 +9988,38 @@
         ],
         "gaps": [
           "Regolamenti ufficiali Rio Mare, Lenor, Viakal, Oral-B da acquisire. Questa integrazione non sostituisce la ricognizione multi-fonte e storica del precedente controllo."
+        ]
+      },
+      {
+        "checkedOn": "2027-01-01",
+        "window": "Integrazione verifiche ufficiali segnalazione utente",
+        "sources": [
+          {
+            "domain": "Rio Mare",
+            "urls": [
+              "https://piugustomenospreco.riomare.it/",
+              "https://piugustomenospreco.riomare.it/regolamento.pdf"
+            ],
+            "status": "ok: PDF seconda edizione 2027 aperto dal sito, 6 pagine lette nei passaggi pertinenti; refuso data di conservazione rilevato"
+          },
+          {
+            "domain": "P&G Per Te",
+            "urls": [
+              "https://promozioni.pgperte.it/2026_1206p_procter_iw_lenor_01012027_09042027/regolamento.php"
+            ],
+            "status": "bloccato: browser non ha aperto il regolamento Lenor (ERR_BLOCKED_BY_CLIENT); nessun aggiramento"
+          }
+        ],
+        "verifiedIds": [
+          "C205"
+        ],
+        "pendingIds": [
+          "R30",
+          "R31",
+          "R32"
+        ],
+        "gaps": [
+          "Regolamenti ufficiali integrali Lenor, Viakal e Oral-B ancora non acquisiti; chiarire termine di conservazione Rio Mare presso promotore."
         ]
       }
     ]
